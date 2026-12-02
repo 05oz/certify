@@ -21,7 +21,9 @@ message: >-
   doi:10.5281/zenodo.21910159); Part M (certified ZEFOZ brackets)
   v0.13.0 doi:10.5281/zenodo.21898996; Part N (circuit-level distances of the
   Kishony–Fowler colour-code circuit, d = 3 to 15) v0.16.0
-  doi:10.5281/zenodo.23792064; Part O (k(3,6) >= 73) v0.19.0 (this
+  doi:10.5281/zenodo.23792064; Part O (k(3,6) >= 73) v0.19.0
+  doi:10.5281/zenodo.24550669; Part P (minimum distances of 5G NR LDPC
+  codes of base graph 1, a check of arXiv:2607.04716) v0.20.0 (this
   release). Correction rounds: v0.14.0
   doi:10.5281/zenodo.21922469; v0.15.0 doi:10.5281/zenodo.21933031;
   v0.18.0 doi:10.5281/zenodo.24547538.
@@ -42,16 +44,17 @@ message: >-
   {Delta_2 = 0} is an apparent branch locus. No other claim depended on
   it. v0.1.2 supersedes v0.1.0 and v0.1.1 on this point only; see
   paper/ERRATUM-v0.1.2.md and the scripts in scripts/erratum-check/.
-  For Parts B–O, credit statements are in the README and in each note.
+  For Parts B–P, credit statements are in the README and in each note.
 type: software
 title: >-
   Certify: replayable certificates for machine-checked mathematics,
-  Parts A through O (algebraic geometry, quantum code distances and
+  Parts A through P (algebraic geometry, quantum code distances and
   logical error rates, tournament and oriented-graph Ramsey results,
   combinatorial designs, an exact MPS eigenstate, Kelmans path packings,
   certified demagnetization tensors and a bound on their asymptotic
-  truncation error, certified ZEFOZ brackets, and circuit-level distances
-  of a colour-code syndrome-extraction circuit)
+  truncation error, certified ZEFOZ brackets, circuit-level distances
+  of a colour-code syndrome-extraction circuit, and minimum distances of
+  5G NR LDPC codes)
 authors:
   - family-names: Kirtchakov
     given-names: Daniel
@@ -126,9 +129,12 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24547538"
     description: "v0.18.0: correction round for Parts A, B, D, E, G, H, I, J and K"
+  - type: doi
+    value: "10.5281/zenodo.24550669"
+    description: "Part O, v0.19.0: an explicit oriented graph gives k(3,6) >= 73 (Erdős Problem #112)"
 repository-code: "https://github.com/05oz/certify"
-date-released: "2026-11-26"
-version: "0.19.0"  # Part O: k(3,6) >= 73 (Erdős Problem #112)
+date-released: "2026-12-02"
+version: "0.20.0"  # Part P: minimum distances of 5G NR LDPC codes of base graph 1
 license: Apache-2.0
 keywords:
   - Jacobian conjecture
@@ -155,6 +161,9 @@ keywords:
   - demagnetization tensor
   - micromagnetics
   - asymptotic expansion
+  - LDPC code
+  - 5G NR
+  - quasi-cyclic code
 references:
   - type: generic
     title: A counterexample to the Jacobian conjecture in dimension three

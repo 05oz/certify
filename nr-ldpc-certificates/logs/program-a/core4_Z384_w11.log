@@ -1,0 +1,23 @@
+claim: complete list of the codewords of weight <= 11 of C(E[4],384)
+this script sha256 5b31440c91f764a9b5a92e4581102f9abcc928cf829ef11f3f16466680ac755b
+table sha256 188e5c37425d31eb88bf6bec71d3207a8ed43a662ccac96df0fc14b41239bdd2 (as expected) ; convention poly
+length 9984, 1536 checks ; rank of the unpunctured 4-row matrix 1536 (of 1536 rows) ; rank of the 2Z columns of blocks 1, 2: 768 (of 768)
+largest column weight 4 ; per block row of checks at most [1, 1, 1, 1] ones per column
+search: 4255945 nodes ; closed by cap 0, row 304845, no candidate 3006026, cover 459316, dead check 12 ; cpu 56.1 s
+every listed word was re-summed, completed to a full word of the unpunctured code where needed, and tested against its original rows
+  weight  1: 0 codewords (0 anchored words listed)
+  weight  2: 0 codewords (0 anchored words listed)
+  weight  3: 0 codewords (0 anchored words listed)
+  weight  4: 0 codewords (0 anchored words listed)
+  weight  5: 0 codewords (0 anchored words listed)
+  weight  6: 0 codewords (0 anchored words listed)
+  weight  7: 0 codewords (0 anchored words listed)
+  weight  8: 0 codewords (0 anchored words listed)
+  weight  9: 0 codewords (0 anchored words listed)
+  weight 10: 0 codewords (0 anchored words listed)
+  weight 11: 768 codewords (2 anchored words listed)
+RESULT: minimum distance of C(E[4],384) is exactly 11 (768 codewords of that weight)
+expected 768 codewords of weight 11: agrees
+wrote 2 listed words to logs/words_core4_Z384_w11.txt
+exit status 0
+nice -n 15 python3 -I lowweight_search.py bg1_ls1_rows0-5.txt core4 384 11     55.42s user 0.86s system 86% cpu 1:04.80 total

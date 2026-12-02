@@ -1,0 +1,2 @@
+# C'(E[4],192), weight <= 9, convention poly; block:exponents with blocks from 1; anchor block, weight, bits in blocks 1-2 of the full word
+8 9 1  8:0 21:129 22:180 24:75,100,142 25:75,139,142

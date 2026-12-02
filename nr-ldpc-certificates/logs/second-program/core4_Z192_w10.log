@@ -1,0 +1,64 @@
+# start 2026-11-17 05:28:04 EST
+# binary sha256 ec32658f49486ba9eacfe7d9a84231a77189d3aa1bcb3086a05dfc75bf5c8cbc ; matrix core4.tri sha256 b5ee6c45757912fe7f73827342e7c886a02f415e92d54d62d5f6fe5bc9dd2ccf
+# command: nice -n 15 ./qcdfs core4.tri 192 10 -d -1 -o cw_core4_Z192_w10.txt
+# qcdfs matfile=core4.tri Z=192 wmax=10 dir=-1 pmode=2 NR=4 NB=26 monomials=76 maxrowdeg=19 maxcolw=4
+# block column weights: 4 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2
+# allowed blocks: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+ANCHOR 0 nodes 389538 pruned_cap 616 pruned_row 159069 pruned_cov 207969 dead 0 cpu 0.22
+ANCHOR 1 nodes 802820 pruned_cap 32103 pruned_row 293162 pruned_cov 429436 dead 0 cpu 0.41
+TALLY 1 10 1 1
+ANCHOR 2 nodes 634961 pruned_cap 25417 pruned_row 252239 pruned_cov 317036 dead 0 cpu 0.32
+ANCHOR 3 nodes 376157 pruned_cap 10669 pruned_row 132706 pruned_cov 207759 dead 0 cpu 0.18
+ANCHOR 4 nodes 291637 pruned_cap 6970 pruned_row 85178 pruned_cov 179311 dead 0 cpu 0.14
+ANCHOR 5 nodes 240039 pruned_cap 6481 pruned_row 50924 pruned_cov 165245 dead 0 cpu 0.11
+TALLY 5 10 1 1
+ANCHOR 6 nodes 148109 pruned_cap 2268 pruned_row 44516 pruned_cov 89847 dead 0 cpu 0.07
+ANCHOR 7 nodes 124065 pruned_cap 1546 pruned_row 36175 pruned_cov 76163 dead 0 cpu 0.06
+ANCHOR 8 nodes 95313 pruned_cap 1024 pruned_row 24882 pruned_cov 61149 dead 0 cpu 0.04
+ANCHOR 9 nodes 73901 pruned_cap 1074 pruned_row 18808 pruned_cov 47046 dead 0 cpu 0.03
+ANCHOR 10 nodes 46860 pruned_cap 410 pruned_row 12612 pruned_cov 29093 dead 1 cpu 0.02
+ANCHOR 11 nodes 34431 pruned_cap 216 pruned_row 7412 pruned_cov 23041 dead 0 cpu 0.02
+ANCHOR 12 nodes 22163 pruned_cap 68 pruned_row 3914 pruned_cov 15596 dead 0 cpu 0.01
+ANCHOR 13 nodes 16776 pruned_cap 65 pruned_row 2573 pruned_cov 12013 dead 0 cpu 0.01
+ANCHOR 14 nodes 8844 pruned_cap 34 pruned_row 1731 pruned_cov 5818 dead 0 cpu 0.00
+ANCHOR 15 nodes 5262 pruned_cap 3 pruned_row 717 pruned_cov 3704 dead 0 cpu 0.00
+ANCHOR 16 nodes 3659 pruned_cap 0 pruned_row 403 pruned_cov 2609 dead 0 cpu 0.00
+ANCHOR 17 nodes 2387 pruned_cap 3 pruned_row 251 pruned_cov 1651 dead 0 cpu 0.00
+ANCHOR 18 nodes 1017 pruned_cap 0 pruned_row 153 pruned_cov 612 dead 0 cpu 0.00
+ANCHOR 19 nodes 548 pruned_cap 2 pruned_row 105 pruned_cov 277 dead 1 cpu 0.00
+ANCHOR 20 nodes 247 pruned_cap 0 pruned_row 38 pruned_cov 118 dead 0 cpu 0.00
+ANCHOR 21 nodes 59 pruned_cap 0 pruned_row 9 pruned_cov 19 dead 0 cpu 0.00
+ANCHOR 22 nodes 11 pruned_cap 0 pruned_row 0 pruned_cov 0 dead 2 cpu 0.00
+ANCHOR 23 nodes 1 pruned_cap 0 pruned_row 0 pruned_cov 1 dead 0 cpu 0.00
+ANCHOR 24 nodes 1 pruned_cap 0 pruned_row 0 pruned_cov 1 dead 0 cpu 0.00
+ANCHOR 25 nodes 1 pruned_cap 0 pruned_row 0 pruned_cov 1 dead 0 cpu 0.00
+TOTAL nodes 3318807 cpu 1.63
+COUNT 1 0   (anchored representatives found: 0)
+COUNT 2 0   (anchored representatives found: 0)
+COUNT 3 0   (anchored representatives found: 0)
+COUNT 4 0   (anchored representatives found: 0)
+COUNT 5 0   (anchored representatives found: 0)
+COUNT 6 0   (anchored representatives found: 0)
+COUNT 7 0   (anchored representatives found: 0)
+COUNT 8 0   (anchored representatives found: 0)
+COUNT 9 0   (anchored representatives found: 0)
+COUNT 10 384   (anchored representatives found: 2)
+        1.99 real         1.61 user         0.03 sys
+             1654784  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 371  page reclaims
+                   2  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                3202  involuntary context switches
+          5941622016  instructions retired
+          2955116067  cycles elapsed
+             1311008  peak memory footprint
+# exit 0 end 2026-11-17 05:28:06 EST

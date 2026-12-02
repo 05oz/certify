@@ -1,0 +1,43 @@
+claim: complete list of the codewords of weight <= 8 of C'(E[4],192)
+this script sha256 5b31440c91f764a9b5a92e4581102f9abcc928cf829ef11f3f16466680ac755b
+table sha256 188e5c37425d31eb88bf6bec71d3207a8ed43a662ccac96df0fc14b41239bdd2 (as expected) ; convention poly
+length 4608, 384 checks ; rank of the unpunctured 4-row matrix 768 (of 768 rows) ; rank of the 2Z columns of blocks 1, 2: 384 (of 384)
+derived rows: zero on every column of blocks 1, 2: True ; rank 384 (of 384) ; kernel of the derived rows = C': True
+largest column weight 7 ; per block row of checks at most [4, 4] ones per column
+  anchor block 3: 3699340 nodes, 0 words so far, cpu 50.0 s
+  anchor block 4: 3246860 nodes, 0 words so far, cpu 101.7 s
+  anchor block 5: 2685213 nodes, 0 words so far, cpu 136.5 s
+  anchor block 6: 2174858 nodes, 0 words so far, cpu 167.8 s
+  anchor block 7: 1862934 nodes, 0 words so far, cpu 196.7 s
+  anchor block 8: 1478776 nodes, 0 words so far, cpu 221.1 s
+  anchor block 9: 1136954 nodes, 0 words so far, cpu 239.8 s
+  anchor block 10: 585216 nodes, 0 words so far, cpu 249.2 s
+  anchor block 11: 527056 nodes, 0 words so far, cpu 257.7 s
+  anchor block 12: 419182 nodes, 0 words so far, cpu 264.6 s
+  anchor block 13: 282708 nodes, 0 words so far, cpu 269.2 s
+  anchor block 14: 212927 nodes, 0 words so far, cpu 272.6 s
+  anchor block 15: 170419 nodes, 0 words so far, cpu 275.3 s
+  anchor block 16: 86170 nodes, 0 words so far, cpu 276.7 s
+  anchor block 17: 57132 nodes, 0 words so far, cpu 277.6 s
+  anchor block 18: 37906 nodes, 0 words so far, cpu 278.1 s
+  anchor block 19: 22110 nodes, 0 words so far, cpu 278.5 s
+  anchor block 20: 11350 nodes, 0 words so far, cpu 278.6 s
+  anchor block 21: 6334 nodes, 0 words so far, cpu 278.7 s
+  anchor block 22: 3955 nodes, 0 words so far, cpu 278.8 s
+  anchor block 23: 819 nodes, 0 words so far, cpu 278.8 s
+  anchor block 24: 236 nodes, 0 words so far, cpu 278.8 s
+  anchor block 25: 8 nodes, 0 words so far, cpu 278.8 s
+  anchor block 26: 1 nodes, 0 words so far, cpu 278.8 s
+search: 18708464 nodes ; closed by cap 7432, row 21707, no candidate 15337569, cover 1216521, dead check 1 ; cpu 278.8 s
+every listed word was re-summed, completed to a full word of the unpunctured code where needed, and tested against its original rows
+  weight  1: 0 codewords (0 anchored words listed)
+  weight  2: 0 codewords (0 anchored words listed)
+  weight  3: 0 codewords (0 anchored words listed)
+  weight  4: 0 codewords (0 anchored words listed)
+  weight  5: 0 codewords (0 anchored words listed)
+  weight  6: 0 codewords (0 anchored words listed)
+  weight  7: 0 codewords (0 anchored words listed)
+  weight  8: 0 codewords (0 anchored words listed)
+RESULT: no nonzero codeword of weight <= 8 in C'(E[4],192), so its minimum distance is at least 9
+exit status 0
+exit 0

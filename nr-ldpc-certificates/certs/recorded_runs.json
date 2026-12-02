@@ -1,0 +1,1204 @@
+{
+ "about": "Recorded runs of the exhaustive searches. program A = lowweight_search.py (this directory; logs under logs/program-a/). second = qcdfs.c (../nr-ldpc-scripts/; logs under logs/second-program/). 'counts' lists the nonzero numbers of codewords by weight up to wmax; 'nodes' is the number of search nodes, added over the files. check_logs.py compares the logs with these entries. A log is a record of a run, not a proof.",
+ "runs": [
+  {
+   "id": "A-core4-192-w10",
+   "program": "A",
+   "code": "C(E[4],192)",
+   "kind": "core4",
+   "q": 192,
+   "wmax": 10,
+   "files": [
+    "core4_Z192_w10.log"
+   ],
+   "counts": {
+    "10": 384
+   },
+   "nodes": 1239977,
+   "shows": "d(C(E[4],192)) = 10"
+  },
+  {
+   "id": "A-core4-384-w11",
+   "program": "A",
+   "code": "C(E[4],384)",
+   "kind": "core4",
+   "q": 384,
+   "wmax": 11,
+   "files": [
+    "core4_Z384_w11.log"
+   ],
+   "counts": {
+    "11": 768
+   },
+   "nodes": 4255945,
+   "shows": "d(C(E[4],384)) = 11"
+  },
+  {
+   "id": "A-punct4-96-w8",
+   "program": "A",
+   "code": "C'(E[4],96)",
+   "kind": "punct4",
+   "q": 96,
+   "wmax": 8,
+   "files": [
+    "control_punct4_Z96_w8.log"
+   ],
+   "counts": {
+    "6": 96,
+    "7": 96,
+    "8": 768
+   },
+   "nodes": 36804315,
+   "shows": "d(C'(E[4],96)) = 6; the complete list to weight 8, input of the lift to 192"
+  },
+  {
+   "id": "A-punct4-192-w8",
+   "program": "A",
+   "code": "C'(E[4],192)",
+   "kind": "punct4",
+   "q": 192,
+   "wmax": 8,
+   "files": [
+    "punct4_Z192_w8.log"
+   ],
+   "counts": {},
+   "nodes": 18708464,
+   "shows": "no nonzero word of weight 8 or less in C'(E[4],192)"
+  },
+  {
+   "id": "A-punct4-192-w8-std",
+   "program": "A",
+   "code": "C'(E[4],192)",
+   "kind": "punct4",
+   "q": 192,
+   "wmax": 8,
+   "files": [
+    "punct4_Z192_w8_std.log"
+   ],
+   "counts": {},
+   "nodes": 18396005,
+   "shows": "the same in the standard's matrix convention",
+   "convention": "std"
+  },
+  {
+   "id": "A-punct4-192-w9",
+   "program": "A",
+   "code": "C'(E[4],192)",
+   "kind": "punct4",
+   "q": 192,
+   "wmax": 9,
+   "files": [
+    "punct4_Z192_w9_a3-4.log",
+    "punct4_Z192_w9_a5-7.log",
+    "punct4_Z192_w9_a8-26.log"
+   ],
+   "counts": {
+    "9": 192
+   },
+   "nodes": 210807920,
+   "shows": "d(C'(E[4],192)) = 9 with exactly 192 words of weight 9; input of the lift to 384"
+  },
+  {
+   "id": "A-punct4-384-w9",
+   "program": "A",
+   "code": "C'(E[4],384)",
+   "kind": "punct4",
+   "q": 384,
+   "wmax": 9,
+   "files": [
+    "punct4_Z384_w9_a3-4.log",
+    "punct4_Z384_w9_a5-7.log",
+    "punct4_Z384_w9_a8-26.log"
+   ],
+   "counts": {},
+   "nodes": 124377428,
+   "shows": "no nonzero word of weight 9 or less in C'(E[4],384)"
+  },
+  {
+   "id": "A-core6-384-w12",
+   "program": "A",
+   "code": "C(E[6],384)",
+   "kind": "core6",
+   "q": 384,
+   "wmax": 12,
+   "files": [
+    "core6_Z384_w12.log"
+   ],
+   "counts": {},
+   "nodes": 6733942,
+   "shows": "no nonzero word of weight 12 or less in C(E[6],384)"
+  },
+  {
+   "id": "A-core6-384-w13",
+   "program": "A",
+   "code": "C(E[6],384)",
+   "kind": "core6",
+   "q": 384,
+   "wmax": 13,
+   "files": [
+    "core6_Z384_w13.log"
+   ],
+   "counts": {
+    "13": 384
+   },
+   "nodes": 28103052,
+   "shows": "d(C(E[6],384)) = 13 with exactly 384 words of weight 13"
+  },
+  {
+   "id": "A-punct4-24-w7",
+   "program": "A",
+   "code": "C'(E[4],24)",
+   "kind": "punct4",
+   "q": 24,
+   "wmax": 7,
+   "files": [
+    "control_punct4_Z24_w7.log"
+   ],
+   "counts": {
+    "5": 240,
+    "6": 4084,
+    "7": 57336
+   },
+   "nodes": 15107573,
+   "shows": "control: deeper spectrum of C'(E[4],24)"
+  },
+  {
+   "id": "A-punct4-48-w8",
+   "program": "A",
+   "code": "C'(E[4],48)",
+   "kind": "punct4",
+   "q": 48,
+   "wmax": 8,
+   "files": [
+    "control_punct4_Z48_w8.log"
+   ],
+   "counts": {
+    "5": 96,
+    "6": 288,
+    "7": 2544,
+    "8": 27456
+   },
+   "nodes": 116350876,
+   "shows": "control: deeper spectrum of C'(E[4],48)"
+  },
+  {
+   "id": "S-core6-3-w8",
+   "program": "second",
+   "code": "C(E[6],3)",
+   "kind": "core6",
+   "q": 3,
+   "wmax": 8,
+   "matrix": "core6.tri",
+   "monomials": 87,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "files": [
+    "core6_Z3_w8.log"
+   ],
+   "counts": {
+    "2": 9,
+    "3": 6,
+    "4": 297,
+    "5": 1317,
+    "6": 21895,
+    "7": 102864,
+    "8": 1181970
+   },
+   "nodes": 18007074,
+   "shows": "the printed row q = 3 of Table 2 is the spectrum of C(E[6],3)"
+  },
+  {
+   "id": "S-core6-6-w6",
+   "program": "second",
+   "code": "C(E[6],6)",
+   "kind": "core6",
+   "q": 6,
+   "wmax": 6,
+   "matrix": "core6.tri",
+   "monomials": 87,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "files": [
+    "core6_Z6_w6.log"
+   ],
+   "counts": {
+    "2": 6,
+    "4": 87,
+    "5": 288,
+    "6": 5122
+   },
+   "nodes": 144881,
+   "shows": "the printed row q = 6 of Table 2 is the spectrum of C(E[6],6)"
+  },
+  {
+   "id": "S-core4-12-w5",
+   "program": "second",
+   "code": "C(E[4],12)",
+   "kind": "core4",
+   "q": 12,
+   "wmax": 5,
+   "matrix": "core4.tri",
+   "monomials": 76,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "files": [
+    "core4_Z12_w5.log"
+   ],
+   "counts": {
+    "4": 90,
+    "5": 372
+   },
+   "nodes": 17942,
+   "shows": "control: Table 2, row q = 12"
+  },
+  {
+   "id": "S-core4-24-w5",
+   "program": "second",
+   "code": "C(E[4],24)",
+   "kind": "core4",
+   "q": 24,
+   "wmax": 5,
+   "matrix": "core4.tri",
+   "monomials": 76,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "files": [
+    "core4_Z24_w5.log"
+   ],
+   "counts": {
+    "5": 96
+   },
+   "nodes": 5015,
+   "shows": "control: Table 2, row q = 24"
+  },
+  {
+   "id": "S-core4-48-w7",
+   "program": "second",
+   "code": "C(E[4],48)",
+   "kind": "core4",
+   "q": 48,
+   "wmax": 7,
+   "matrix": "core4.tri",
+   "monomials": 76,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "files": [
+    "core4_Z48_w7.log"
+   ],
+   "counts": {
+    "6": 144,
+    "7": 96
+   },
+   "nodes": 150221,
+   "shows": "control: d(C(E[4],48)) = 6"
+  },
+  {
+   "id": "S-core4-96-w6",
+   "program": "second",
+   "code": "C(E[4],96)",
+   "kind": "core4",
+   "q": 96,
+   "wmax": 6,
+   "matrix": "core4.tri",
+   "monomials": 76,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "files": [
+    "core4_Z96_w6.log"
+   ],
+   "counts": {
+    "6": 96
+   },
+   "nodes": 6542,
+   "shows": "control: d(C(E[4],96)) = 6"
+  },
+  {
+   "id": "S-core4-192-w10",
+   "program": "second",
+   "code": "C(E[4],192)",
+   "kind": "core4",
+   "q": 192,
+   "wmax": 10,
+   "matrix": "core4.tri",
+   "monomials": 76,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "files": [
+    "core4_Z192_w10.log"
+   ],
+   "counts": {
+    "10": 384
+   },
+   "nodes": 3318807,
+   "shows": "d(C(E[4],192)) = 10"
+  },
+  {
+   "id": "S-core4-384-w11",
+   "program": "second",
+   "code": "C(E[4],384)",
+   "kind": "core4",
+   "q": 384,
+   "wmax": 11,
+   "matrix": "core4.tri",
+   "monomials": 76,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "files": [
+    "core4_Z384_w11.log"
+   ],
+   "counts": {
+    "11": 768
+   },
+   "nodes": 7325203,
+   "shows": "d(C(E[4],384)) = 11"
+  },
+  {
+   "id": "S-core5-384-w11",
+   "program": "second",
+   "code": "C(E[5],384)",
+   "kind": "core5",
+   "q": 384,
+   "wmax": 11,
+   "matrix": "core5.tri",
+   "monomials": 79,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "files": [
+    "core5_Z384_w11.log"
+   ],
+   "counts": {
+    "11": 384
+   },
+   "nodes": 5591948,
+   "shows": "d(C(E[5],384)) = 11"
+  },
+  {
+   "id": "S-core6-384-w12",
+   "program": "second",
+   "code": "C(E[6],384)",
+   "kind": "core6",
+   "q": 384,
+   "wmax": 12,
+   "matrix": "core6.tri",
+   "monomials": 87,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "files": [
+    "core6_Z384_w12.log"
+   ],
+   "counts": {},
+   "nodes": 11133066,
+   "shows": "no nonzero word of weight 12 or less in C(E[6],384)"
+  },
+  {
+   "id": "S-core6-384-w13",
+   "program": "second",
+   "code": "C(E[6],384)",
+   "kind": "core6",
+   "q": 384,
+   "wmax": 13,
+   "matrix": "core6.tri",
+   "monomials": 87,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "files": [
+    "core6_Z384_w13.log"
+   ],
+   "counts": {
+    "13": 384
+   },
+   "nodes": 51123935,
+   "shows": "d(C(E[6],384)) = 13"
+  },
+  {
+   "id": "S-punct4-24-w5",
+   "program": "second",
+   "code": "C'(E[4],24)",
+   "kind": "punct4",
+   "q": 24,
+   "wmax": 5,
+   "matrix": "punct4.tri",
+   "monomials": 136,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "files": [
+    "punct4_Z24_w5.log"
+   ],
+   "counts": {
+    "5": 240
+   },
+   "nodes": 550077,
+   "shows": "Table 3, row q = 24"
+  },
+  {
+   "id": "S-punct4-48-w5",
+   "program": "second",
+   "code": "C'(E[4],48)",
+   "kind": "punct4",
+   "q": 48,
+   "wmax": 5,
+   "matrix": "punct4.tri",
+   "monomials": 138,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "files": [
+    "punct4_Z48_w5.log"
+   ],
+   "counts": {
+    "5": 96
+   },
+   "nodes": 260734,
+   "shows": "d(C'(E[4],48)) = 5"
+  },
+  {
+   "id": "S-punct4-96-w6",
+   "program": "second",
+   "code": "C'(E[4],96)",
+   "kind": "punct4",
+   "q": 96,
+   "wmax": 6,
+   "matrix": "punct4.tri",
+   "monomials": 140,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "files": [
+    "punct4_Z96_w6.log"
+   ],
+   "counts": {
+    "6": 96
+   },
+   "nodes": 1717092,
+   "shows": "d(C'(E[4],96)) = 6"
+  },
+  {
+   "id": "S-S7-48-w14",
+   "program": "second",
+   "code": "C(E[4],48)",
+   "kind": "core4",
+   "q": 48,
+   "wmax": 14,
+   "matrix": "core4.tri",
+   "monomials": 76,
+   "allowed_blocks_from_0": [
+    4,
+    7,
+    8,
+    14,
+    17,
+    24,
+    25
+   ],
+   "files": [
+    "S7_Z48_w14.log"
+   ],
+   "counts": {
+    "8": 48,
+    "12": 96,
+    "14": 1584
+   },
+   "nodes": 651199,
+   "shows": "inside the blocks {5,8,9,15,18,25,26}: lightest word of weight 8 at q = 48"
+  },
+  {
+   "id": "S-S7-96-w14",
+   "program": "second",
+   "code": "C(E[4],96)",
+   "kind": "core4",
+   "q": 96,
+   "wmax": 14,
+   "matrix": "core4.tri",
+   "monomials": 76,
+   "allowed_blocks_from_0": [
+    4,
+    7,
+    8,
+    14,
+    17,
+    24,
+    25
+   ],
+   "files": [
+    "S7_Z96_w14.log"
+   ],
+   "counts": {
+    "14": 960
+   },
+   "nodes": 238263,
+   "shows": "inside the same blocks: lightest word of weight 14 at q = 96"
+  },
+  {
+   "id": "S-S7-192-w14",
+   "program": "second",
+   "code": "C(E[4],192)",
+   "kind": "core4",
+   "q": 192,
+   "wmax": 14,
+   "matrix": "core4.tri",
+   "monomials": 76,
+   "allowed_blocks_from_0": [
+    4,
+    7,
+    8,
+    14,
+    17,
+    24,
+    25
+   ],
+   "files": [
+    "S7_Z192_w14.log"
+   ],
+   "counts": {
+    "14": 1920
+   },
+   "nodes": 155503,
+   "shows": "inside the same blocks: lightest word of weight 14 at q = 192"
+  },
+  {
+   "id": "S-punct4-24-w7",
+   "program": "second",
+   "code": "C'(E[4],24)",
+   "kind": "punct4",
+   "q": 24,
+   "wmax": 7,
+   "matrix": "punct4.tri",
+   "monomials": 136,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "files": [
+    "punct4_Z24_w7.log"
+   ],
+   "counts": {
+    "5": 240,
+    "6": 4084,
+    "7": 57336
+   },
+   "nodes": 232682465,
+   "shows": "control: deeper spectrum of C'(E[4],24), the numbers of program A"
+  },
+  {
+   "id": "S-punct4-96-w8",
+   "program": "second",
+   "code": "C'(E[4],96)",
+   "kind": "punct4",
+   "q": 96,
+   "wmax": 8,
+   "matrix": "punct4.tri",
+   "monomials": 140,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "files": [
+    "punct4_Z96_w8.log"
+   ],
+   "counts": {
+    "6": 96,
+    "7": 96,
+    "8": 768
+   },
+   "nodes": 386772980,
+   "shows": "d(C'(E[4],96)) = 6; the complete list to weight 8, the input of the lift to 192, as program A lists it"
+  },
+  {
+   "id": "S-punct4-48-w8",
+   "program": "second",
+   "code": "C'(E[4],48)",
+   "kind": "punct4",
+   "q": 48,
+   "wmax": 8,
+   "matrix": "punct4.tri",
+   "monomials": 138,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "files": [
+    "punct4_Z48_w8.log"
+   ],
+   "counts": {
+    "5": 96,
+    "6": 288,
+    "7": 2544,
+    "8": 27456
+   },
+   "nodes": 1122988617,
+   "shows": "control: deeper spectrum of C'(E[4],48), the numbers of program A"
+  },
+  {
+   "id": "S-punct4-384-w9",
+   "program": "second",
+   "code": "C'(E[4],384)",
+   "kind": "punct4",
+   "q": 384,
+   "wmax": 9,
+   "matrix": "punct4.tri",
+   "monomials": 140,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "files": [
+    "punct4_Z384_w9_s0of4.log",
+    "punct4_Z384_w9_s1of4.log",
+    "punct4_Z384_w9_s2of4.log",
+    "punct4_Z384_w9_s3of4.log"
+   ],
+   "counts": {},
+   "nodes": 1178884335,
+   "shows": "no nonzero word of weight 9 or less in C'(E[4],384)"
+  },
+  {
+   "id": "S-punct4-192-w9",
+   "program": "second",
+   "code": "C'(E[4],192)",
+   "kind": "punct4",
+   "q": 192,
+   "wmax": 9,
+   "matrix": "punct4.tri",
+   "monomials": 140,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "files": [
+    "punct4_Z192_w9_s0of4.log",
+    "punct4_Z192_w9_s1of4.log",
+    "punct4_Z192_w9_s2of4.log",
+    "punct4_Z192_w9_s3of4.log"
+   ],
+   "counts": {
+    "9": 192
+   },
+   "nodes": 2313423934,
+   "shows": "d(C'(E[4],192)) = 9 with exactly 192 words of weight 9"
+  },
+  {
+   "id": "S-punct4-48-w7-split",
+   "program": "second",
+   "code": "C'(E[4],48)",
+   "kind": "punct4",
+   "q": 48,
+   "wmax": 7,
+   "matrix": "punct4.tri",
+   "monomials": 138,
+   "allowed_blocks_from_0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "files": [
+    "punct4_Z48_w7_s0of4.log",
+    "punct4_Z48_w7_s1of4.log",
+    "punct4_Z48_w7_s2of4.log",
+    "punct4_Z48_w7_s3of4.log"
+   ],
+   "counts": {
+    "5": 96,
+    "6": 288,
+    "7": 2544
+   },
+   "nodes": 63361529,
+   "shows": "control of the split option (-s k/4:3) used for the two runs above: the four parts together give the counts of the unsplit runs"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+claim: complete list of the codewords of weight <= 7 of C'(E[4],24)
+this script sha256 5b31440c91f764a9b5a92e4581102f9abcc928cf829ef11f3f16466680ac755b
+table sha256 188e5c37425d31eb88bf6bec71d3207a8ed43a662ccac96df0fc14b41239bdd2 (as expected) ; convention poly
+length 576, 48 checks ; rank of the unpunctured 4-row matrix 96 (of 96 rows) ; rank of the 2Z columns of blocks 1, 2: 48 (of 48)
+derived rows: zero on every column of blocks 1, 2: True ; rank 48 (of 48) ; kernel of the derived rows = C': True
+largest column weight 7 ; per block row of checks at most [4, 4] ones per column
+search: 15107573 nodes ; closed by cap 97991, row 90530, no candidate 7822953, cover 1359070, dead check 3 ; cpu 103.3 s
+every listed word was re-summed, completed to a full word of the unpunctured code where needed, and tested against its original rows
+  weight  1: 0 codewords (0 anchored words listed)
+  weight  2: 0 codewords (0 anchored words listed)
+  weight  3: 0 codewords (0 anchored words listed)
+  weight  4: 0 codewords (0 anchored words listed)
+  weight  5: 240 codewords (11 anchored words listed)
+  weight  6: 4084 codewords (181 anchored words listed)
+  weight  7: 57336 codewords (2626 anchored words listed)
+RESULT: minimum distance of C'(E[4],24) is exactly 5 (240 codewords of that weight)
+expected 0 codewords of weight 1: agrees
+expected 0 codewords of weight 2: agrees
+expected 0 codewords of weight 3: agrees
+expected 0 codewords of weight 4: agrees
+expected 240 codewords of weight 5: agrees
+expected 4084 codewords of weight 6: agrees
+expected 57336 codewords of weight 7: agrees
+exit status 0
+exit 0

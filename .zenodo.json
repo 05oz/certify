@@ -1,8 +1,8 @@
 {
-  "title": "Certify v0.19.0: Part O, an explicit oriented graph gives k(3,6) >= 73 (Erdős Problem #112)",
-  "description": "<p>Part O of Certify. An explicit Cayley digraph on Z_24 x Z_3 with 25 generators has no three pairwise non-adjacent vertices and no transitive tournament on six vertices, so k(3,6) = r(I_3, L_6) &gt;= 73 (Erdős Problem #112). The largest published lower bound found is 71 (T. S. Orden, Zenodo, 2026-11-20, doi:10.5281/zenodo.24390891). The first property has a short proof by hand; the second is checked on the whole graph by two independently written standard-library programs, and by vertex-transitivity it is a check of a 25-vertex subdigraph. Every check ran on one machine.</p><p>The release also records two graphs for k(7,3) &gt;= 39 and k(8,3) &gt;= 47. Those bounds are Orden's, published first; the two graphs are his up to explicit relabellings, which a shipped script checks.</p><p>Files: k36/note.pdf (paper), k36/note.md and k36/note.tex, k36/certificates/ (three JSON arc lists), k36/scripts/ (four standard-library scripts). This version also adds the DOI of v0.18.0 to the README and CITATION.cff.</p>",
+  "title": "Certify v0.20.0: Part P, minimum distances of the 4-, 5- and 6-layer 5G NR LDPC codes of base graph 1, a check of arXiv:2607.04716 with replayable files",
+  "description": "This release adds a note and checkable files on the minimum distances of the quasi-cyclic LDPC codes of 5G NR, base graph 1, set index 1 (3GPP TS 38.212, Table 5.3.2-2), for 4, 5 and 6 parity layers. It checks entries of V. R. Danilko, I. Yu. Mogilnykh and Ya. A. Tikhomolov, \"Minimum distances of LDPC codes in 5G standard\", arXiv:2607.04716v1 (6 July 2026), in that paper's notation: C(E[j],q) is the code of the first j layers with circulant size q, and C'(E[j],q) is the same code with the leftmost 2q bits punctured. Values obtained: d(C'(E[4],48)) = 5 (printed 6); d(C'(E[4],96)) = 6 (as printed; the printed derivation uses the value 6 at q = 48); d(C(E[4],192)) = 10 (printed 8); d(C'(E[4],192)) = 9 (printed 7 to 8); d(C(E[4],384)) = 11 (printed 8 to 14); d(C'(E[4],384)) = 10 (printed 7 to 14); d(C(E[5],384)) = 11; d(C(E[6],384)) = 13; 10 <= d(C'(E[5],384)) <= 11; and 10 <= d(C'(E[6],384)) <= 13 for the [9984, 8448] code of the paper's abstract (printed 8 to 14). The exact value for that code is open. Also: rows q = 3 and q = 6 of the paper's Table 2 are the low-weight spectra of the 6-layer code, not of the 4-layer code; the 240 words of weight 5 of the punctured code at q = 24 have ten block supports, not four; on the block set {5,8,9,15,18,25,26} the lightest word has weight 8 at q = 48 and 14 at q = 96 and 192; and the count 276 of Section 4.2 comes out as 271. Every number of codewords in the paper's Table 3 is reproduced. Kinds of evidence: every upper bound is an explicit codeword, checked from the definition of the code by a standard-library script; every lower bound is an exhaustive search that a reader can repeat with the program in the release, made by two programs that share no code, and is not a machine-checked proof object; the step from 4 to 5 and 6 layers is a short written argument, which for the lower bound 10 is the paper's own inequality (7). A single entry point runs the fast checks in about one minute and verifies the stored logs of the searches that take minutes to hours; a tamper battery of 41 controls ships with it. The table of TS 38.212 is not stored: a script builds the 6 x 28 part that is used from the ETSI text or from a public transcription, and every checker tests its SHA-256. Credit: the problem, the methods, the notation and the tables are those of Danilko, Mogilnykh and Tikhomolov; the paper's submitting author was informed of the first part of these results in private on 10 November 2026. No priority and no method is claimed. The values were not found in the sources read, as of 2026-11-17; the dated record SWEEP-RECORD-NR-LDPC-2026-11-17.md lists what was searched, what was read in full, and adjacent works that were not read. Not claimed: any code with more than six layers, the other set indices, base graph 2, and the simulation and early-termination results of the paper. Computations carried out with Claude (Anthropic), directed by the author.",
   "upload_type": "software",
-  "publication_date": "2026-11-26",
+  "publication_date": "2026-12-02",
   "creators": [
     {
       "name": "Kirtchakov, Daniel",
@@ -12,11 +12,13 @@
   ],
   "license": "Apache-2.0",
   "keywords": [
-    "Erdos problem 112",
-    "oriented Ramsey number",
-    "transitive tournament",
-    "Cayley digraph",
     "certified computation",
-    "replayable certificates"
+    "LDPC code",
+    "5G NR",
+    "quasi-cyclic code",
+    "minimum distance",
+    "exhaustive search",
+    "error-correcting code",
+    "machine-checked mathematics"
   ]
 }

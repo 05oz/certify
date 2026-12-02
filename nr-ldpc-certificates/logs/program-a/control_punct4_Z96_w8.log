@@ -1,0 +1,24 @@
+claim: complete list of the codewords of weight <= 8 of C'(E[4],96)
+this script sha256 5b31440c91f764a9b5a92e4581102f9abcc928cf829ef11f3f16466680ac755b
+table sha256 188e5c37425d31eb88bf6bec71d3207a8ed43a662ccac96df0fc14b41239bdd2 (as expected) ; convention poly
+length 2304, 192 checks ; rank of the unpunctured 4-row matrix 384 (of 384 rows) ; rank of the 2Z columns of blocks 1, 2: 192 (of 192)
+derived rows: zero on every column of blocks 1, 2: True ; rank 192 (of 192) ; kernel of the derived rows = C': True
+largest column weight 7 ; per block row of checks at most [4, 4] ones per column
+search: 36804315 nodes ; closed by cap 29493, row 65928, no candidate 28240202, cover 2927044, dead check 1 ; cpu 274.8 s
+every listed word was re-summed, completed to a full word of the unpunctured code where needed, and tested against its original rows
+  weight  1: 0 codewords (0 anchored words listed)
+  weight  2: 0 codewords (0 anchored words listed)
+  weight  3: 0 codewords (0 anchored words listed)
+  weight  4: 0 codewords (0 anchored words listed)
+  weight  5: 0 codewords (0 anchored words listed)
+  weight  6: 96 codewords (1 anchored words listed)
+  weight  7: 96 codewords (1 anchored words listed)
+  weight  8: 768 codewords (8 anchored words listed)
+RESULT: minimum distance of C'(E[4],96) is exactly 6 (96 codewords of that weight)
+expected 0 codewords of weight 5: agrees
+expected 96 codewords of weight 6: agrees
+expected 96 codewords of weight 7: agrees
+expected 768 codewords of weight 8: agrees
+wrote 10 listed words to logs/words_punct4_Z96_w8.txt
+exit status 0
+exit 0

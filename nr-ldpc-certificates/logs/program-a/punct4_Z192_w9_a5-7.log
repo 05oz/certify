@@ -1,0 +1,23 @@
+claim: complete list of the codewords of weight <= 9 of C'(E[4],192)
+this script sha256 5b31440c91f764a9b5a92e4581102f9abcc928cf829ef11f3f16466680ac755b
+table sha256 188e5c37425d31eb88bf6bec71d3207a8ed43a662ccac96df0fc14b41239bdd2 (as expected) ; convention poly
+length 4608, 384 checks ; rank of the unpunctured 4-row matrix 768 (of 768 rows) ; rank of the 2Z columns of blocks 1, 2: 384 (of 384)
+derived rows: zero on every column of blocks 1, 2: True ; rank 384 (of 384) ; kernel of the derived rows = C': True
+largest column weight 7 ; per block row of checks at most [4, 4] ones per column
+  anchor block 5: 30966695 nodes, 0 words so far, cpu 500.8 s
+  anchor block 6: 24909989 nodes, 0 words so far, cpu 814.0 s
+  anchor block 7: 21995211 nodes, 0 words so far, cpu 1115.4 s
+search: 77871895 nodes ; closed by cap 19575, row 69123, no candidate 63192357, cover 5808980, dead check 0 ; cpu 1115.4 s
+every listed word was re-summed, completed to a full word of the unpunctured code where needed, and tested against its original rows
+  weight  1: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  2: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  3: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  4: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  5: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  6: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  7: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  8: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  9: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+wrote 0 listed words to logs/words_punct4_Z192_w9_a5-7.txt
+exit status 0
+exit 0

@@ -1,0 +1,62 @@
+# start 2026-11-17 05:28:56 EST
+# binary sha256 ec32658f49486ba9eacfe7d9a84231a77189d3aa1bcb3086a05dfc75bf5c8cbc ; matrix punct4.tri sha256 f6df10b8c5607cf5407f5131dacb7d580269030b9d164523281241f1f145f744
+# command: nice -n 15 ./qcdfs punct4.tri 24 5 -d -1 -o cw_punct4_Z24_w5.txt
+# cancelled 4 monomials (pairs equal mod Z)
+# qcdfs matfile=punct4.tri Z=24 wmax=5 dir=-1 pmode=2 NR=2 NB=24 monomials=136 maxrowdeg=68 maxcolw=7
+# block column weights: 7 7 4 7 4 6 6 7 4 7 7 4 6 7 7 6 4 7 4 5 7 6 5 2
+# allowed blocks: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+ANCHOR 0 nodes 94576 pruned_cap 74446 pruned_row 2043 pruned_cov 9901 dead 0 cpu 0.28
+TALLY 0 5 2 2
+ANCHOR 1 nodes 73596 pruned_cap 58016 pruned_row 1542 pruned_cov 7060 dead 0 cpu 0.21
+TALLY 1 5 1 4
+ANCHOR 2 nodes 81399 pruned_cap 64314 pruned_row 2006 pruned_cov 8610 dead 0 cpu 0.23
+TALLY 2 5 1 2
+ANCHOR 3 nodes 51747 pruned_cap 41979 pruned_row 897 pruned_cov 4615 dead 0 cpu 0.15
+ANCHOR 4 nodes 57976 pruned_cap 43345 pruned_row 1979 pruned_cov 7419 dead 0 cpu 0.15
+TALLY 4 5 1 1
+ANCHOR 5 nodes 50905 pruned_cap 36650 pruned_row 1626 pruned_cov 7243 dead 0 cpu 0.13
+ANCHOR 6 nodes 36895 pruned_cap 27468 pruned_row 1405 pruned_cov 4937 dead 0 cpu 0.09
+ANCHOR 7 nodes 20866 pruned_cap 16473 pruned_row 431 pruned_cov 2375 dead 0 cpu 0.05
+TALLY 7 5 1 1
+ANCHOR 8 nodes 23318 pruned_cap 17207 pruned_row 1065 pruned_cov 3205 dead 0 cpu 0.06
+ANCHOR 9 nodes 15789 pruned_cap 12171 pruned_row 582 pruned_cov 2018 dead 0 cpu 0.04
+ANCHOR 10 nodes 12346 pruned_cap 8456 pruned_row 506 pruned_cov 1959 dead 0 cpu 0.03
+ANCHOR 11 nodes 9416 pruned_cap 6613 pruned_row 456 pruned_cov 1615 dead 0 cpu 0.02
+ANCHOR 12 nodes 8196 pruned_cap 5364 pruned_row 360 pruned_cov 1629 dead 0 cpu 0.02
+ANCHOR 13 nodes 3951 pruned_cap 2730 pruned_row 98 pruned_cov 722 dead 0 cpu 0.01
+ANCHOR 14 nodes 3280 pruned_cap 1949 pruned_row 185 pruned_cov 807 dead 0 cpu 0.01
+ANCHOR 15 nodes 2213 pruned_cap 1169 pruned_row 91 pruned_cov 694 dead 0 cpu 0.00
+TALLY 15 5 1 1
+ANCHOR 16 nodes 1485 pruned_cap 811 pruned_row 92 pruned_cov 430 dead 0 cpu 0.00
+ANCHOR 17 nodes 754 pruned_cap 373 pruned_row 29 pruned_cov 275 dead 0 cpu 0.00
+ANCHOR 18 nodes 672 pruned_cap 302 pruned_row 57 pruned_cov 211 dead 0 cpu 0.00
+ANCHOR 19 nodes 514 pruned_cap 159 pruned_row 71 pruned_cov 145 dead 0 cpu 0.00
+ANCHOR 20 nodes 95 pruned_cap 16 pruned_row 10 pruned_cov 56 dead 0 cpu 0.00
+ANCHOR 21 nodes 82 pruned_cap 20 pruned_row 16 pruned_cov 25 dead 0 cpu 0.00
+ANCHOR 22 nodes 5 pruned_cap 0 pruned_row 0 pruned_cov 3 dead 0 cpu 0.00
+ANCHOR 23 nodes 1 pruned_cap 0 pruned_row 0 pruned_cov 1 dead 0 cpu 0.00
+TOTAL nodes 550077 cpu 1.50
+COUNT 1 0   (anchored representatives found: 0)
+COUNT 2 0   (anchored representatives found: 0)
+COUNT 3 0   (anchored representatives found: 0)
+COUNT 4 0   (anchored representatives found: 0)
+COUNT 5 240   (anchored representatives found: 11)
+        1.64 real         1.48 user         0.02 sys
+             1409024  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 355  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                2204  involuntary context switches
+          4846062514  instructions retired
+          2778872641  cycles elapsed
+             1065248  peak memory footprint
+# exit 0 end 2026-11-17 05:28:58 EST

@@ -1,0 +1,58 @@
+# start 2026-11-17 05:29:05 EST
+# binary sha256 ec32658f49486ba9eacfe7d9a84231a77189d3aa1bcb3086a05dfc75bf5c8cbc ; matrix core4.tri sha256 b5ee6c45757912fe7f73827342e7c886a02f415e92d54d62d5f6fe5bc9dd2ccf
+# command: nice -n 15 ./qcdfs core4.tri 48 14 -d -1 -B 4,7,8,14,17,24,25
+# qcdfs matfile=core4.tri Z=48 wmax=14 dir=-1 pmode=2 NR=4 NB=26 monomials=76 maxrowdeg=19 maxcolw=4
+# block column weights: 4 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2
+# allowed blocks: 4 7 8 14 17 24 25
+ANCHOR 4 nodes 548714 pruned_cap 13820 pruned_row 186985 pruned_cov 233080 dead 23 cpu 0.18
+TALLY 4 8 1 1
+TALLY 4 12 1 1
+TALLY 4 12 2 2
+TALLY 4 14 1 8
+TALLY 4 14 2 16
+TALLY 4 14 3 24
+TALLY 4 14 4 4
+ANCHOR 7 nodes 91032 pruned_cap 1197 pruned_row 21390 pruned_cov 45243 dead 6 cpu 0.03
+TALLY 7 14 1 2
+TALLY 7 14 3 9
+ANCHOR 8 nodes 10606 pruned_cap 71 pruned_row 1583 pruned_cov 5532 dead 0 cpu 0.00
+TALLY 8 14 3 6
+ANCHOR 14 nodes 814 pruned_cap 3 pruned_row 23 pruned_cov 418 dead 0 cpu 0.00
+TALLY 14 14 3 3
+ANCHOR 17 nodes 31 pruned_cap 0 pruned_row 0 pruned_cov 8 dead 0 cpu 0.00
+ANCHOR 24 nodes 1 pruned_cap 0 pruned_row 0 pruned_cov 1 dead 0 cpu 0.00
+ANCHOR 25 nodes 1 pruned_cap 0 pruned_row 0 pruned_cov 1 dead 0 cpu 0.00
+TOTAL nodes 651199 cpu 0.22
+COUNT 1 0   (anchored representatives found: 0)
+COUNT 2 0   (anchored representatives found: 0)
+COUNT 3 0   (anchored representatives found: 0)
+COUNT 4 0   (anchored representatives found: 0)
+COUNT 5 0   (anchored representatives found: 0)
+COUNT 6 0   (anchored representatives found: 0)
+COUNT 7 0   (anchored representatives found: 0)
+COUNT 8 48   (anchored representatives found: 1)
+COUNT 9 0   (anchored representatives found: 0)
+COUNT 10 0   (anchored representatives found: 0)
+COUNT 11 0   (anchored representatives found: 0)
+COUNT 12 96   (anchored representatives found: 3)
+COUNT 13 0   (anchored representatives found: 0)
+COUNT 14 1584   (anchored representatives found: 72)
+        0.25 real         0.21 user         0.00 sys
+             1474560  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 359  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 323  involuntary context switches
+           987680393  instructions retired
+           405013427  cycles elapsed
+             1130784  peak memory footprint
+# exit 0 end 2026-11-17 05:29:06 EST

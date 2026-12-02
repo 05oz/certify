@@ -1,0 +1,39 @@
+claim: complete list of the codewords of weight <= 9 of C'(E[4],192)
+this script sha256 5b31440c91f764a9b5a92e4581102f9abcc928cf829ef11f3f16466680ac755b
+table sha256 188e5c37425d31eb88bf6bec71d3207a8ed43a662ccac96df0fc14b41239bdd2 (as expected) ; convention poly
+length 4608, 384 checks ; rank of the unpunctured 4-row matrix 768 (of 768 rows) ; rank of the 2Z columns of blocks 1, 2: 384 (of 384)
+derived rows: zero on every column of blocks 1, 2: True ; rank 384 (of 384) ; kernel of the derived rows = C': True
+largest column weight 7 ; per block row of checks at most [4, 4] ones per column
+  anchor block 8: 15732775 nodes, 1 words so far, cpu 251.3 s
+  anchor block 9: 11687619 nodes, 1 words so far, cpu 457.5 s
+  anchor block 10: 5633032 nodes, 1 words so far, cpu 533.4 s
+  anchor block 11: 5218910 nodes, 1 words so far, cpu 595.5 s
+  anchor block 12: 3709421 nodes, 1 words so far, cpu 638.8 s
+  anchor block 13: 2388401 nodes, 1 words so far, cpu 671.8 s
+  anchor block 14: 1783834 nodes, 1 words so far, cpu 696.3 s
+  anchor block 15: 1226837 nodes, 1 words so far, cpu 711.9 s
+  anchor block 16: 595929 nodes, 1 words so far, cpu 719.6 s
+  anchor block 17: 378734 nodes, 1 words so far, cpu 723.6 s
+  anchor block 18: 235027 nodes, 1 words so far, cpu 726.1 s
+  anchor block 19: 120452 nodes, 1 words so far, cpu 727.5 s
+  anchor block 20: 55994 nodes, 1 words so far, cpu 728.2 s
+  anchor block 21: 29055 nodes, 1 words so far, cpu 728.6 s
+  anchor block 22: 16218 nodes, 1 words so far, cpu 728.8 s
+  anchor block 23: 2973 nodes, 1 words so far, cpu 728.8 s
+  anchor block 24: 558 nodes, 1 words so far, cpu 728.8 s
+  anchor block 25: 10 nodes, 1 words so far, cpu 728.8 s
+  anchor block 26: 1 nodes, 1 words so far, cpu 728.8 s
+search: 48815780 nodes ; closed by cap 13886, row 67218, no candidate 38363149, cover 4180951, dead check 3 ; cpu 728.8 s
+every listed word was re-summed, completed to a full word of the unpunctured code where needed, and tested against its original rows
+  weight  1: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  2: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  3: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  4: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  5: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  6: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  7: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  8: 0 codewords with lowest block among the anchors used (0 anchored words listed)
+  weight  9: 192 codewords with lowest block among the anchors used (1 anchored words listed)
+wrote 1 listed words to logs/words_punct4_Z192_w9_a8-26.txt
+exit status 0
+exit 0

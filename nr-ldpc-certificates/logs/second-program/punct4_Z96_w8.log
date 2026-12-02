@@ -1,0 +1,67 @@
+# start 2026-11-17 11:06:11 EST
+# binary sha256 ec32658f49486ba9eacfe7d9a84231a77189d3aa1bcb3086a05dfc75bf5c8cbc ; matrix punct4.tri sha256 f6df10b8c5607cf5407f5131dacb7d580269030b9d164523281241f1f145f744
+# command: nice -n 15 ./qcdfs punct4.tri 96 8 -d -1 -o cw_punct4_Z96_w8_r2.txt
+# qcdfs matfile=punct4.tri Z=96 wmax=8 dir=-1 pmode=2 NR=2 NB=24 monomials=140 maxrowdeg=70 maxcolw=7
+# block column weights: 7 7 6 7 4 6 6 7 4 7 7 4 6 7 7 6 4 7 4 7 7 6 5 2
+# allowed blocks: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+ANCHOR 0 nodes 86891970 pruned_cap 59372841 pruned_row 1797945 pruned_cov 24031055 dead 0 cpu 154.24
+TALLY 0 8 1 1
+ANCHOR 1 nodes 69818212 pruned_cap 46991219 pruned_row 2092437 pruned_cov 19299270 dead 0 cpu 119.03
+TALLY 1 6 1 1
+ANCHOR 2 nodes 58518732 pruned_cap 37610162 pruned_row 1391379 pruned_cov 18254151 dead 0 cpu 93.66
+TALLY 2 8 1 1
+ANCHOR 3 nodes 44081101 pruned_cap 29154089 pruned_row 1141829 pruned_cov 12776225 dead 0 cpu 65.75
+TALLY 3 8 1 2
+ANCHOR 4 nodes 41569680 pruned_cap 25186073 pruned_row 1523701 pruned_cov 13863973 dead 0 cpu 57.81
+ANCHOR 5 nodes 28921730 pruned_cap 17485948 pruned_row 1002174 pruned_cov 9697461 dead 0 cpu 38.82
+TALLY 5 8 1 1
+ANCHOR 6 nodes 21183593 pruned_cap 12756179 pruned_row 693088 pruned_cov 7162120 dead 0 cpu 27.07
+TALLY 6 7 1 1
+ANCHOR 7 nodes 10223998 pruned_cap 5710229 pruned_row 232721 pruned_cov 3992303 dead 0 cpu 12.30
+TALLY 7 8 1 1
+ANCHOR 8 nodes 10051980 pruned_cap 5462118 pruned_row 554975 pruned_cov 3724161 dead 0 cpu 11.18
+ANCHOR 9 nodes 5878302 pruned_cap 3038127 pruned_row 306373 pruned_cov 2343223 dead 1 cpu 6.58
+TALLY 9 8 1 1
+ANCHOR 10 nodes 3480763 pruned_cap 1739725 pruned_row 144765 pruned_cov 1474608 dead 0 cpu 3.93
+ANCHOR 11 nodes 2430873 pruned_cap 1129208 pruned_row 60462 pruned_cov 1148508 dead 0 cpu 2.83
+ANCHOR 12 nodes 1756874 pruned_cap 794793 pruned_row 43738 pruned_cov 844525 dead 0 cpu 2.06
+ANCHOR 13 nodes 785587 pruned_cap 322758 pruned_row 17055 pruned_cov 410021 dead 0 cpu 0.92
+ANCHOR 14 nodes 544148 pruned_cap 201707 pruned_row 24902 pruned_cov 289694 dead 0 cpu 0.64
+ANCHOR 15 nodes 334614 pruned_cap 101950 pruned_row 8676 pruned_cov 204034 dead 0 cpu 0.31
+ANCHOR 16 nodes 165165 pruned_cap 50039 pruned_row 4292 pruned_cov 99614 dead 0 cpu 0.13
+TALLY 16 8 1 1
+ANCHOR 17 nodes 62010 pruned_cap 17678 pruned_row 1045 pruned_cov 38451 dead 0 cpu 0.05
+ANCHOR 18 nodes 45774 pruned_cap 13011 pruned_row 6198 pruned_cov 21980 dead 0 cpu 0.03
+ANCHOR 19 nodes 24641 pruned_cap 6558 pruned_row 1618 pruned_cov 13343 dead 0 cpu 0.02
+ANCHOR 20 nodes 2732 pruned_cap 345 pruned_row 138 pruned_cov 1847 dead 0 cpu 0.00
+ANCHOR 21 nodes 492 pruned_cap 22 pruned_row 20 pruned_cov 331 dead 0 cpu 0.00
+ANCHOR 22 nodes 8 pruned_cap 0 pruned_row 0 pruned_cov 5 dead 0 cpu 0.00
+ANCHOR 23 nodes 1 pruned_cap 0 pruned_row 0 pruned_cov 1 dead 0 cpu 0.00
+TOTAL nodes 386772980 cpu 597.35
+COUNT 1 0   (anchored representatives found: 0)
+COUNT 2 0   (anchored representatives found: 0)
+COUNT 3 0   (anchored representatives found: 0)
+COUNT 4 0   (anchored representatives found: 0)
+COUNT 5 0   (anchored representatives found: 0)
+COUNT 6 96   (anchored representatives found: 1)
+COUNT 7 96   (anchored representatives found: 1)
+COUNT 8 768   (anchored representatives found: 8)
+      600.75 real       595.49 user         1.85 sys
+             1556480  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 401  page reclaims
+                   2  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   5  voluntary context switches
+              301958  involuntary context switches
+       3736028870919  instructions retired
+       2325303503425  cycles elapsed
+             1212704  peak memory footprint
+# exit 0 end 2026-11-17 11:16:11 EST
