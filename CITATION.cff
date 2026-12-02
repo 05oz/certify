@@ -23,8 +23,11 @@ message: >-
   Kishony–Fowler colour-code circuit, d = 3 to 15) v0.16.0
   doi:10.5281/zenodo.23792064; Part O (k(3,6) >= 73) v0.19.0
   doi:10.5281/zenodo.24550669; Part P (minimum distances of 5G NR LDPC
-  codes of base graph 1, a check of arXiv:2607.04716) v0.20.0 (this
-  release). Correction rounds: v0.14.0
+  codes of base graph 1, a check of arXiv:2607.04716) v0.20.0
+  doi:10.5281/zenodo.24737984; Part Q (HQC v5.1 for fixed messages: the tie
+  rule of its inner decoder, and a certified lower bound in Model 2 on the
+  probability that more than t1 inner blocks fail) v0.21.0 (this release).
+  Correction rounds: v0.14.0
   doi:10.5281/zenodo.21922469; v0.15.0 doi:10.5281/zenodo.21933031;
   v0.18.0 doi:10.5281/zenodo.24547538.
   The concept DOI below resolves to the latest version. For Part A,
@@ -44,17 +47,18 @@ message: >-
   {Delta_2 = 0} is an apparent branch locus. No other claim depended on
   it. v0.1.2 supersedes v0.1.0 and v0.1.1 on this point only; see
   paper/ERRATUM-v0.1.2.md and the scripts in scripts/erratum-check/.
-  For Parts B–P, credit statements are in the README and in each note.
+  For Parts B–Q, credit statements are in the README and in each note.
 type: software
 title: >-
   Certify: replayable certificates for machine-checked mathematics,
-  Parts A through P (algebraic geometry, quantum code distances and
+  Parts A through Q (algebraic geometry, quantum code distances and
   logical error rates, tournament and oriented-graph Ramsey results,
   combinatorial designs, an exact MPS eigenstate, Kelmans path packings,
   certified demagnetization tensors and a bound on their asymptotic
   truncation error, certified ZEFOZ brackets, circuit-level distances
-  of a colour-code syndrome-extraction circuit, and minimum distances of
-  5G NR LDPC codes)
+  of a colour-code syndrome-extraction circuit, minimum distances of
+  5G NR LDPC codes, and for HQC v5.1 a certified lower bound on the
+  probability that more than t1 inner blocks fail)
 authors:
   - family-names: Kirtchakov
     given-names: Daniel
@@ -132,9 +136,12 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24550669"
     description: "Part O, v0.19.0: an explicit oriented graph gives k(3,6) >= 73 (Erdős Problem #112)"
+  - type: doi
+    value: "10.5281/zenodo.24737984"
+    description: "Part P, v0.20.0: minimum distances of 5G NR LDPC codes of base graph 1, a check of arXiv:2607.04716"
 repository-code: "https://github.com/05oz/certify"
 date-released: "2026-12-02"
-version: "0.20.0"  # Part P: minimum distances of 5G NR LDPC codes of base graph 1
+version: "0.21.0"  # Part Q: HQC v5.1, fixed messages, a certified lower bound in Model 2 on more than t1 inner-block failures
 license: Apache-2.0
 keywords:
   - Jacobian conjecture
@@ -164,6 +171,10 @@ keywords:
   - LDPC code
   - 5G NR
   - quasi-cyclic code
+  - HQC
+  - post-quantum cryptography
+  - decryption failure rate
+  - Reed-Muller code
 references:
   - type: generic
     title: A counterexample to the Jacobian conjecture in dimension three

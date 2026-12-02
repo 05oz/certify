@@ -1,0 +1,201 @@
+# SWEEP RECORD: the failure rate of HQC v5.1 for fixed messages, the tie rule of FindPeaks, and delta (2026-11-10 to 2026-12-02)
+
+This is the dated record of what was searched and read before the note `hqc-dfr-paper/note.md`, and of what was
+not read. The note makes no statement of novelty. This record supports only its statement that the observations
+were not found in the sources read, as of 2026-12-02.
+
+**Exact objects.** (1) The step from Section 6.1 to Section 6.2.2 of the HQC specification, Version 5.1
+(2026/11/09): Tables 8 and 16, Proposition 6.1.4, Lemma 6.2, Definition 6.2.1, the sentence that the failure
+condition "does not depend on the message m", Theorem 6.4. (2) The tie rule of dRM.Decode.FindPeaks (smallest
+index wins) and its effect on the failure probability of a fixed message. (3) The probability, in Model 2, that
+more than t1 inner blocks fail for a fixed message, compared with Table 8.
+
+All web reads were GET requests to public pages and public interfaces. No query contained a message or a value of
+the note; some queries named the topic (for example "HQC tie-breaking").
+
+## 0. Local corpus (PROTOCOL 18), read on 2026-11-17
+
+- The program's own unreleased work of 2026-08-05 on Version 5.0 of the specification (a copy kept in the work
+  archive of 2026-11-10): an exact re-evaluation of the failure-rate bound under Model 1, which already noted that a
+  deterministic tie rule resolves a two-way tie with probability 1/2 only on average over the encoded message, and
+  that Version 5.0 did not write that argument down. Version 5.1 writes it down (Section 6.1.5, Lemma 6.2). That
+  work made no statement about fixed messages and computed nothing in Model 2. Recorded in
+  `hqc-dfr-paper/PROVENANCE.md`.
+- NIST IR 8545 (March 2025), the status report on the fourth round, from the same archive (SHA-256 d802f484...):
+  its HQC section calls the failure-rate analysis a heuristic upper bound and notes the independence assumption
+  (footnote 2); footnote 3, in the BIKE section, defines the delta-correctness of a KEM as an average over keys and
+  messages. It does not mention ties, worst-case messages or a maximum over messages (word search, 2026-11-17).
+- The live folder of the program: the records of 2026-11-10 and 2026-11-11 named in sections 1 to 4 below.
+- The SSD archive of the program was not mounted during the build (2026-11-17, 11:37 to 12:37 EST). It was
+  mounted later that day; Engine 2 listed its files whose names contain "hqc" and read the folder of the
+  unreleased work of 2026-08-05 described above. Nothing else on it was searched.
+
+## 1. 2026-11-10: verification of the reading
+
+- The specification, Version 5.1, edition of 2026-11-09, from pqc-hqc.org (2,027,078 bytes, SHA-256
+  45be0bc1...71b2f); Sections 3.5, 6.1 and 6.2 read in full; Version 5.0 (2025-08-22) read at the passages on
+  ties, failure rate and correctness. In Version 5.0 the proof of the inner bound says that the decoder chooses at
+  random between the two closest codewords; Section 6.1.5 is not there. The sentence of Section 6.2.2 on message
+  independence is the same in both versions. (Re-checked on 2026-11-17 in the local text of Version 5.0, file
+  `hqc_specifications_2025_08_22.pdf` of 876,126 bytes, SHA-256 174186cb...406d: no Section 6.1.5 and no mention of tie-breaking; the
+  proof of the inner bound says the decoder "chooses at random between the two closest codewords"; the sentence
+  "does not depend on the message m" is in its Section 6.2.2.)
+- The public repository gitlab.com/pqc-hqc/hqc (project 73349269): tags, branches, commits, issues and merge
+  requests through the public interface; the reference files src/ref/reed_muller.c, reed_solomon.c, hqc.c, the
+  parameter headers, src/common/hqc-kem.c and code.c, and the AVX2 reed_muller.c, read (not compiled or run).
+  Mirrors read: PQClean and liboqs copies of the reference Reed-Muller decoder (same strict comparison).
+- NIST CSRC: no draft of FIPS 207 (the draft and final addresses return "Page Not Found").
+- Papers read as text: Hoevelmanns, Huelsing and Majenz, arXiv:2203.10182; Aragon, Gaborit and Zémor (HQC-RMRS),
+  arXiv:2005.10741, at the tie passage; the journal version of Glabush, Hoevelmanns and Stebila (ePrint
+  2025/343, IACR Communications in Cryptology 3(1)); Annechini, Barenghi and Pelosi, ePrint 2026/795, from an
+  open repository copy. The pqc-forum thread "Update of HQC" (2025). The public audit notes of
+  github.com/bigDSanalyst/pq-verify (AUDITS.md, which names the lowest-index tie rule).
+- Blocked, and left alone: the PDF pages of eprint.iacr.org (bot challenge), mediatum.ub.tum.de (bot check),
+  web.archive.org (rate limit).
+- Found: the general principle (a failure rate equals delta when failure does not depend on the message) and
+  average-case notions in the literature; no source that states the message dependence of the HQC decoder's
+  failure through its tie rule.
+
+## 2. 2026-11-10: the referee of the second round
+
+- Read: Drucker, Gueron, Kostic and Persichetti, IJCM:CST 6(4) 2021 (NSF Public Access Repository copy),
+  sections 1 and 2; the doctoral thesis of K. Hoevelmanns (Bochum, 2020), section 1.1.3; Glabush, Hoevelmanns and
+  Stebila, first version (February 2025, author's site) and the published version; Hoevelmanns, Huelsing and
+  Majenz (arXiv:2203.10182); Aragon, Gaborit and Zémor (tie passage); Annechini, Barenghi and Pelosi (ePrint
+  2026/795, keyword search); the full public issue list (49) and merge request list (18) of the HQC repository;
+  pqc-forum search result lists for HQC, HQC DFR, HQC decryption failure rate and HQC tie-breaking (no result for
+  the last), and eight threads dated 2025-04-02 to 2026-11-08; arXiv listings and four abstracts; a HAL listing.
+- Not opened: the original paper of Hofheinz, Hoevelmanns and Kiltz (ePrint 2017/604, TCC 2017); ePrint
+  2025/2259, 2026/461 and 2026/656 (bot challenges at eprint.iacr.org, www.iacr.org and link.springer.com;
+  rate limit at web.archive.org). Two long forum threads were read only in part. Comments on the repository's
+  issues need a login and were not read; eight issue numbers are absent from the public list.
+- Found: the principle is public (Drucker, Gueron, Kostic and Persichetti 2021, "message-agnostic"; Hoevelmanns
+  2020). The HQC-specific point was not found in any source read.
+
+## 3. 2026-11-10: the outbound gate of the private message
+
+- The specification downloaded again: byte-identical. The repository through its public interface (49 issues, 18
+  merge requests; project last active 2026-11-10 09:57 UTC). Items opened or updated since 2026-11-09: issue 56
+  and merge request 20 (the search width of the AVX2 find_peaks, an aliasing fix, a constant-time mask; the tie
+  rule and the reference decoder are not touched), issue 57 (build support), issues 55 and 11 (compiler-induced
+  constant-time issues), issue 51 (XOF domain separation, and a check against the FIPS 207 draft "once it is
+  public"). Issue 46 (2026-10-13) and issue 39 report defects of the AVX2 find_peaks; issue 46 quotes a report
+  that says "The reference decoder (src/ref) has neither" and "I have not estimated the effect on the decryption
+  failure rate". None of these concerns ties in the reference decoder, message dependence or delta.
+- NIST CSRC: no FIPS 207 draft and no open comment period for HQC.
+
+## 4. 2026-11-11: the referee of the second phase (before the certified computation)
+
+- Searched as possible earlier holders of the result: the specification itself; the abstract of Bitzer et al.
+  (ePrint 2025/2259, EUROCRYPT 2026; the specification's reference [11]); the abstract of Annechini et al. (ePrint
+  2026/795); the repository's issues 51, 55, 56, 57 and 11 and merge request 20; pq-verify pull request 48 (ports
+  the lowest-index rule and says it did not estimate the effect on the failure rate); the pqc-forum thread of
+  April 2025 on the salt and implicit rejection (a different issue).
+- Not read in full: ePrint 2025/2259, 2026/461, 2026/656, and the PQCrypto 2026 paper of Mesnard, Tillich and
+  Vasseur (the specification's reference [35]).
+
+## 5. 2026-11-17: recency check (09:14 to 09:30 UTC) and this build
+
+- pqc-hqc.org index, resources and team pages: byte-identical to the copies of 2026-11-10; one specification
+  file, dated 2026-11-09. Headers of the specification: content-length 2027078, the same entity tag and
+  Last-Modified as on 2026-11-10.
+- The repository: last activity 2026-11-10T09:57:39Z; tags v5.1.0 and v5.0.0 only; 49 issues, none created or
+  updated after 2026-11-10 09:57 UTC; merge request 20 open and not merged; main and next-release at 06567ccb.
+- pqc-forum (30 newest threads): the thread "Update of HQC" last active on 2026-10-15; no HQC thread since.
+- IACR ePrint search: HQC papers submitted after 2026-11-01 are 2026/2782 and 2026/2767 (implementation);
+  "decryption failure" after 2026-11-01: 2026/2751 and 2026/2730 (lattice schemes). Abstracts only.
+- arXiv: nothing on the HQC failure rate since 2026-11-04.
+- pq-verify releases 2.17.3 to 2.19.0: HQC only in housekeeping lines.
+- NIST: no FIPS 207 draft (CSRC addresses return 404; no Federal Register notice).
+- Read in full for the note: the specification, Sections 3.5 to 3.7, 4.1, 6.1 and 6.2; Drucker, Gueron, Kostic
+  and Persichetti (2021), the copy in the NSF Public Access Repository saved on 2026-11-10; the reference file src/ref/reed_muller.c of
+  release v5.1.0 (copy of 2026-11-10, SHA-256 944cd1fc...bd24).
+- Result: nothing found in the sources read, as of 2026-11-17. No edition of the specification after 9 November,
+  no changelog entry, no issue or post on ties, delta or message dependence, and no public statement by the HQC
+  team or by NIST on worst-case messages or on the tie rule, other than Section 6.1.5 of the specification itself.
+
+## 6. Not read, and what the note does about it
+
+| source | why not read | what the note does |
+|---|---|---|
+| Bitzer et al., ePrint 2025/2259 (EUROCRYPT 2026), reference [11] of the specification: Model 2, the fundamental decoding domain, the assumption of a translation-invariant decoder | bot challenge at eprint.iacr.org; abstract only | uses Model 2 and Equation (9) as the specification states them; cites neither paper; says so in section 6 |
+| Mesnard, Tillich and Vasseur, PQCrypto 2026, reference [35] (ePrint 2025/2218) | the PDF not reachable without a bot check; the ePrint abstract page was read on 2026-11-17 (no mention of ties, fixed messages or delta) | the same |
+| ePrint 2026/461 and 2026/656 | bot challenge; search summaries only | not cited |
+| Hofheinz, Hoevelmanns and Kiltz (TCC 2017), the source of Definition 6.2.1 | bot challenges | the note uses Definition 6.2.1 as the specification states it |
+| Dawson and Sankoff (1967), the inequality of step 3 of section 4 | not looked up | the note proves the inequality in one line |
+| comments on the HQC repository's issues; eight issue numbers absent from the public list | need a login or are not public | none |
+
+On 2026-12-02 the first three rows were superseded by section 8: those papers were read, and the note
+now cites them.
+
+Before release: read ePrint 2025/2259, 2025/2218 (the PQCrypto 2026 paper), 2026/461, 2026/656, 2025/648 and
+2026/071, arXiv 2501.02626, and the posts of 2026 in the pqc-forum thread "Update of HQC" in full (a browser
+save by the author would pass the bot checks), check the specification's site, the repository and pqc-forum
+again, and add a dated line here.
+
+## 7. 2026-11-17: the Engine 2 referee (V6), 12:38 to 13:20 EST
+
+- Local corpus on the SSD, mounted this time: the program's unreleased note of 2026-08-05 (Version 5.0, Model 1)
+  read; it is the work of PROVENANCE's first row and says that the averaging over a uniform message is
+  available in HQC-KEM; it makes no statement about fixed messages.
+- Read in full from local copies: Annechini, Barenghi and Pelosi (ePrint 2026/795, open repository text). Its
+  model of the inner code takes the failure probability of a block as independent of the transmitted codeword
+  ("Since the error pattern is independent from the codewords of the DRM code") and says nothing on ties or
+  messages. Drucker, Gueron, Kostic and Persichetti (2021), the abstract and section 2: Definition 2.2,
+  Proposition 2.3 and Corollary 2.4 as the note cites them.
+- Web (read-only): the ePrint page of 2025/2259 (abstract; the PDF answered HTTP 403) and its TUM repository
+  copy (bot check; stopped); the ePrint abstract pages of 2025/2218, 2026/656, 2026/461, 2025/648 and 2026/071;
+  arXiv 2501.02626 (Bombar, Resch and Wiedijk, abstract) and 2603.20156 (text, keyword search); pq-verify pull
+  request 48 (states the lowest-index rule; did not estimate the effect on the failure rate); pqc-forum: no HQC
+  thread after 2026-10-15, and the thread "Update of HQC" shows only its posts of 2025 to an automated reader;
+  the HQC repository: last activity 2026-11-10 09:57 UTC; the specification file: same length, entity tag and
+  Last-Modified at 17:48 UTC.
+- Result: nothing found that states the message dependence of the HQC inner decoder's failure through its tie
+  rule, or a failure rate for a fixed or worst message. Not read in full: the items named above under "Before
+  release".
+
+## 8. 2026-12-01 and 2026-12-02: the reads before release
+
+This section answers the paragraph "Before release" of section 6. Each paper read in full or in part was saved with
+its SHA-256, and the program's records give, for each source, what was read and how fully. The ePrint PDFs of those
+papers were saved by the author in his browser on 2026-12-02; the arXiv files were fetched directly.
+
+- Read in full: Bitzer, Deneuville, Munisamy, Purtipli, Ritterhoff and Wachter-Zeh, ePrint 2025/2259 (the
+  specification's [11]); Annechini, Barenghi and Pelosi, ePrint 2026/795 (the specification's [2]); Bitzer,
+  Purtipli and Wachter-Zeh, ePrint 2026/656; Wang, Teng, Wang, Zhang, Pang, Zhao, Hu and Wang, ePrint 2026/544
+  (HARE); Bombar, Resch and Wiedijk, arXiv:2501.02626 (on 2026-12-01); Cai and Zhang, arXiv:2603.20156.
+- Read in full as prose and statements (formula lines that the text extraction broke were read as statements):
+  Mesnard, Tillich and Vasseur, ePrint 2025/2218 (the specification's [35]).
+- Read in part, the rest searched: Guan et al., ePrint 2026/461 (Sections 1, 2 and 3.4 and Appendix D.1 in
+  full); Jeon et al., ePrint 2026/071 (background and discussion in full); Baldi, Bitzer, Lilla and Santini,
+  ePrint 2025/648 (Sections 1 and 2 in full).
+- pqc-forum, read in full: "Small update regarding HQC parameters" (August and September 2026), "Update of HQC"
+  (October 2026), "Upcoming FIPS 207 - Key format" (August 2026), "HQC decryption with soft-decision RS decoder"
+  (March 2026), "Update of HQC" (August and September 2025), "HQC updates" (2020). Searched, not read in full:
+  "New plan for FN-DSA", "Same vs different modulus at different security levels", "How is HQC substantially
+  different from RLWE?". Searches of the forum: "tie HQC" and "find_peaks" (no result), "tie-breaking" (one
+  thread, of 2021, on lattices), "Reed-Muller", "DFR HQC", "FIPS 207".
+- NIST CSRC on 2026-12-02: no draft of FIPS 207 (its address returns "Page Not Found"; the list of FIPS
+  publications, drafts and finals, ends at FIPS 205).
+- The specification and the repository on 2026-12-02, 17:32 UTC: the specification file has the same length and
+  Last-Modified as on 2026-11-10, and the resources page lists one specification, Version 5.1. The repository has
+  the tags v5.1.0 and v5.0.0 only, main and next-release at 06567ccb, no merge request updated after 2026-11-17,
+  and three issues opened on 2026-11-27 under the label "performance" (58, 59 and 60), on performance work, some
+  of which, the issues say, was shared with the team privately; none of them mentions ties, delta or the message.
+- The release-day search, 2026-12-02 at 18:39 UTC: ePrint, papers on HQC submitted from 2026-11-16 on: 2026/2914
+  (Salom, Lopez, Vasseur and Zaid, a side-channel attack on the Reed-Muller decoder of HQC), 2026/2994 (Wang,
+  Wang, Li, Teng and Pang, cost estimates of decoding attacks) and 2026/3001 (Das et al., kleptographic backdoors
+  in key generation); abstracts read, full texts not read; the abstracts say nothing on ties, on delta or on the
+  failure probability of a fixed message. arXiv: no paper on HQC announced after 2026-11-17 (a search for
+  "Hamming Quasi-Cyclic", newest first).
+- Result: no source read states that the failure of an inner block, or the decryption failure, depends on the
+  message through the tie rule of the specified decoder, or gives a failure probability for a fixed or a worst
+  message. Several make the premise that section 6 of the note names: translation invariance as an assumption
+  (2025/2259, Section 2), the inner failure at a given weight as the same for every transmitted codeword
+  (2025/2218, Theorem 4.7; 2026/795, Section III-B), the analysis at the all-zero codeword with an unnamed
+  deterministic tie rule (2026/656, Sections 2.2 and 4), random tie-breaking (2026/461, Appendix D.1). The inner
+  decoder of HARE erases every tie, which makes it commute with translation by a codeword (2026/544, Algorithm 1).
+- Still not read: the full text of ePrint 2026/2914; Hofheinz, Hoevelmanns and Kiltz (TCC 2017); the find_peaks
+  side-channel papers of Paiva et al.
+  and of Dong and Guo, named in 2026/071; Maillet, Nugier and Migliore (CRYPTO 2025), named in 2026/656; the
+  comments on the repository's issues.

@@ -1,0 +1,49 @@
+{
+ "date": "2026-11-11",
+ "message_hex": "79fffc707273f77878f7787476f6f0fdf4fc7577fae16a6367e76b78fee47ee3",
+ "notes": "Message as sent to the HQC team on 2026-11-10 (SEND-HQC.txt item 3). Windows, tilt and precisions were chosen with the floating-point studies in build/ (proto_float.py, proto_dp_windows.py, proto_cwin.py). Any choice is sound: a window only drops non-negative terms and every rounding goes down.",
+ "config": {
+  "P_dp": 96,
+  "c_shift": 8,
+  "tilt": [
+   3,
+   3
+  ],
+  "block_window": [
+   160,
+   320
+  ],
+  "u_window": [
+   22036,
+   23068
+  ],
+  "dp_window": {
+   "delta": 38,
+   "Kb": 6,
+   "H0": 10,
+   "sig2": 150
+  },
+  "Q": 256,
+  "Q_hg": 256,
+  "QF": 256,
+  "P_phi": 384,
+  "KS": 2000,
+  "m_window": [
+   14214,
+   15026
+  ],
+  "c_centre": {
+   "c0": 22522,
+   "sigma0": 29240,
+   "num": 444,
+   "den": 1000,
+   "half": 480
+  }
+ },
+ "float_reference": {
+  "log2_logged_2026_11_10": -255.5487,
+  "log2_float_same_tables_no_windows": -255.5486753,
+  "kind": "floating point (numpy), not certified",
+  "sources": "inputs/hqc-c/out/step4_HQC-5.log part (c) (table 1 for block weights >= d) ; build/crosscheck_float_HQC-5.log (table 0 for block weights >= d, as certified)"
+ }
+}

@@ -2,7 +2,7 @@
 
 This file states exactly who did what, when, what this repository claims as new, how each claim is verified, and what is not claimed. It is written to be checkable: every date below is either a public timestamp controlled by someone else, or a claim of ours whose external timestamp begins only when this repository is first pushed publicly or deposited with a DOI.
 
-The repository now carries **sixteen parts**, A through P (v0.1.0 through v0.20.0, with the correction rounds v0.14.0, v0.15.0, v0.17.0 and v0.18.0; the parts index is in README.md). This file documents the provenance of the first four in detail; each later part's provenance is stated in its own paper directory's note and FIXLOG (for Parts N and P also in a `PROVENANCE.md` there), and its dated novelty sweep ships as `SWEEP-RECORD-*.md`; Part O has no FIXLOG or sweep file, and its dated prior-art record is section 6 of `k36/note.md`. Part A (v0.1.0) is the Alpöge–Keller / Dixmier–Poisson material: §§1–4 below. Part B (v0.2.0) is the quantum error-correction certificate corpus: §5 below. Part C (v0.3.0, tournament packing numbers) and Part D (v0.4.0, the [[14,3,5]] automorphism exclusion) were added on 2026-08-05: see §6 below for their release-boundary facts. They share nothing but an author, a method, and a discipline about credit.
+The repository now carries **seventeen parts**, A through Q (v0.1.0 through v0.21.0, with the correction rounds v0.14.0, v0.15.0, v0.17.0 and v0.18.0; the parts index is in README.md). This file documents the provenance of the first four in detail; each later part's provenance is stated in its own paper directory's note and FIXLOG (for Parts N, P and Q also in a `PROVENANCE.md` there), and its dated novelty sweep ships as `SWEEP-RECORD-*.md`; Part O has no FIXLOG or sweep file, and its dated prior-art record is section 6 of `k36/note.md`. Part A (v0.1.0) is the Alpöge–Keller / Dixmier–Poisson material: §§1–4 below. Part B (v0.2.0) is the quantum error-correction certificate corpus: §5 below. Part C (v0.3.0, tournament packing numbers) and Part D (v0.4.0, the [[14,3,5]] automorphism exclusion) were added on 2026-08-05: see §6 below for their release-boundary facts. They share nothing but an author, a method, and a discipline about credit.
 
 ## 1. Timeline
 
@@ -211,3 +211,15 @@ auditing it years from now:
   dates in that file.
 - The table of 3GPP TS 38.212 that defines the codes is not stored in this repository. The part pins the
   SHA-256 of the 6 x 28 part it uses and ships the script that builds it from the standard's text.
+
+---
+
+## 9. Part Q: release-boundary facts (added 2026-12-02)
+
+- Part Q (v0.21.0) checks one step of another group's document, the HQC specification, Version 5.1
+  (2026/11/09). Its dated record is `hqc-dfr-paper/PROVENANCE.md`. The HQC team was told of the observation and of
+  the messages in private on 2026-11-10, before anything was public; that file gives the SHA-256 of the message
+  body.
+- The external timestamp of every statement in Part Q begins at the release of v0.21.0, not at the internal
+  dates in that file.
+- The specification is not stored in this repository. The part cites it by its address and its SHA-256.

@@ -1,0 +1,76 @@
+tamper tests for verify_hqc_lb.py ; python 3.15.2
+
+HQC-1
+  control                OK        exit 0    3.2 s  unchanged certificate  ->  CERTIFICATE ACCEPTED
+  message_nibble         REJECTED  exit 1    3.4 s  message_hex: one hex digit changed (f570 -> f571)
+        [FAIL] cert == recomputed: rs_codeword_hex
+        [FAIL] cert == recomputed: low7
+        [FAIL] cert == recomputed: kernels_sha256
+        [FAIL] cert == recomputed: dp.R_sha256
+        ... and 12 more failed checks
+  L_num_plus_1           REJECTED  exit 1    2.9 s  results.L.num_hex: numerator of L raised by 1
+        [FAIL] cert == recomputed: L.num_hex
+  L_num_minus_1          REJECTED  exit 1    2.8 s  results.L.num_hex: numerator of L lowered by 1 (a weaker statement, still not what is recomputed)
+        [FAIL] cert == recomputed: L.num_hex
+  low7_entry             REJECTED  exit 1    2.8 s  results.low7[0]: 127 -> 126
+        [FAIL] cert == recomputed: low7
+  rs_codeword_byte       REJECTED  exit 1    2.7 s  results.rs_codeword_hex: one hex digit changed
+        [FAIL] cert == recomputed: rs_codeword_hex
+  count_Q2               REJECTED  exit 1    2.7 s  results.block_counts.Q2_hex[50]: exact pair count raised by 1
+        [FAIL] cert == recomputed: block_counts.Q2_hex
+  count_T1               REJECTED  exit 1    2.6 s  results.block_counts.T1_hex[10]: exact tie count raised by 1
+        [FAIL] cert == recomputed: block_counts.T1_hex
+  count_B1               REJECTED  exit 1    2.7 s  results.block_counts.B1_hex[70]: exact beat count lowered by 1
+        [FAIL] cert == recomputed: block_counts.B1_hex
+  Dn_hi_minus_1          REJECTED  exit 1    2.7 s  results.eq8.Dn_hi_hex: upper end of the enclosure of Pr[S_n = s] lowered by one unit
+        [FAIL] cert == recomputed: eq8.Dn_hi_hex
+  R_digest               REJECTED  exit 1    2.6 s  results.dp.R_sha256: one hex digit changed
+        [FAIL] cert == recomputed: dp.R_sha256
+  exceeds_flag           REJECTED  exit 1    2.6 s  results.L.exceeds_claim: true -> false
+        [FAIL] cert == recomputed: L.exceeds_claim
+  claim_exponent         REJECTED  exit 1    0.0 s  claim_log2: -127 -> -126
+        [FAIL] claim equals Table 8               DFR < 2^-127
+  param_t1               REJECTED  exit 1    0.0 s  params.t1: 15 -> 14
+        [FAIL] parameters equal the specification's Tables 6, 7, 8 of v5.1: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  param_w                REJECTED  exit 1    0.0 s  params.w: 67 -> 66 (the v5.0 value)
+        [FAIL] parameters equal the specification's Tables 6, 7, 8 of v5.1: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  set_name               REJECTED  exit 1    0.0 s  set: HQC-1 -> HQC-5
+        [FAIL] parameters equal the specification's Tables 6, 7, 8 of v5.1: {"k1": 32, "mult": 5, "n": 57637, "n1": 90, "t1": 29, "w": 132, "we": 150, "wr": 1
+        [FAIL] claim equals Table 8               DFR < 2^-256
+  config_u_window        REJECTED  exit 1    2.7 s  config.u_window: upper end lowered by 1 (a sound configuration, but not the one the numbers belong to)
+        [FAIL] cert == recomputed: dp.R_sha256
+        [FAIL] cert == recomputed: dp.R_sum_hex
+        [FAIL] cert == recomputed: phi0.sha256
+        [FAIL] cert == recomputed: phic.sha256
+        ... and 6 more failed checks
+  config_precision       REJECTED  exit 1    2.8 s  config.P_dp: 96 -> 104
+        [FAIL] cert == recomputed: kernels_sha256
+        [FAIL] cert == recomputed: dp.R_sha256
+        [FAIL] cert == recomputed: dp.R_sum_hex
+        [FAIL] cert == recomputed: phi0.sha256
+        ... and 2 more failed checks
+  config_tilt            REJECTED  exit 1    2.8 s  config.tilt: [11, 5] -> [12, 5]
+        [FAIL] cert == recomputed: kernels_sha256
+        [FAIL] cert == recomputed: dp.R_sha256
+        [FAIL] cert == recomputed: dp.R_sum_hex
+        [FAIL] cert == recomputed: phi0.sha256
+        ... and 6 more failed checks
+  config_tilt_invalid    REJECTED  exit 1    0.1 s  config.tilt: [11, 5] -> [32, 5] (reference probability 1, not allowed)
+        [FAIL] recomputation ran                  AssertionError: block window or reference probability out of range
+  schema                 REJECTED  exit 1    0.0 s  schema string changed
+        [FAIL] schema                             hqc-v5.1-fixed-message-lower-bound/1x
+
+HQC-5
+  control                OK        exit 0   17.4 s  unchanged certificate  ->  CERTIFICATE ACCEPTED
+  message_nibble         REJECTED  exit 1   19.2 s  message_hex: one hex digit changed (79ff -> 79fe)
+        [FAIL] cert == recomputed: rs_codeword_hex
+        [FAIL] cert == recomputed: low7
+        [FAIL] cert == recomputed: kernels_sha256
+        [FAIL] cert == recomputed: dp.R_sha256
+        ... and 12 more failed checks
+  L_num_plus_1           REJECTED  exit 1   17.5 s  results.L.num_hex: numerator of L raised by 1
+        [FAIL] cert == recomputed: L.num_hex
+  Dn_hi_minus_1          REJECTED  exit 1   17.5 s  results.eq8.Dn_hi_hex: upper end of the enclosure of Pr[S_n = s] lowered by one unit
+        [FAIL] cert == recomputed: eq8.Dn_hi_hex
+
+RESULT: every changed certificate was rejected and every unchanged one accepted
