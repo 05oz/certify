@@ -1,8 +1,8 @@
 # Certify: replayable certificates for machine-checked mathematics
 
-**Archival records (Zenodo):** all versions [doi:10.5281/zenodo.21799111](https://doi.org/10.5281/zenodo.21799111) · Part A (v0.1.x) [doi:10.5281/zenodo.21799112](https://doi.org/10.5281/zenodo.21799112), erratum (v0.1.2) [doi:10.5281/zenodo.21831894](https://doi.org/10.5281/zenodo.21831894) · Part B (v0.2.0) [doi:10.5281/zenodo.21799780](https://doi.org/10.5281/zenodo.21799780), update (v0.2.1) [doi:10.5281/zenodo.21831995](https://doi.org/10.5281/zenodo.21831995) · Part C (v0.3.0) [doi:10.5281/zenodo.21816010](https://doi.org/10.5281/zenodo.21816010) · Part D (v0.4.0) [doi:10.5281/zenodo.21816018](https://doi.org/10.5281/zenodo.21816018) · Part E (v0.5.0) [doi:10.5281/zenodo.21831896](https://doi.org/10.5281/zenodo.21831896) · Part F (v0.6.0) [doi:10.5281/zenodo.21832028](https://doi.org/10.5281/zenodo.21832028) · Part G (v0.7.0) [doi:10.5281/zenodo.21890619](https://doi.org/10.5281/zenodo.21890619) · Part H (v0.8.0) [doi:10.5281/zenodo.21895825](https://doi.org/10.5281/zenodo.21895825) · Part I (v0.9.0) [doi:10.5281/zenodo.21897011](https://doi.org/10.5281/zenodo.21897011) · Part J (v0.10.0) [doi:10.5281/zenodo.21898266](https://doi.org/10.5281/zenodo.21898266) · Part K (v0.11.0) [doi:10.5281/zenodo.21898343](https://doi.org/10.5281/zenodo.21898343) · Part L (v0.12.0) [doi:10.5281/zenodo.21898722](https://doi.org/10.5281/zenodo.21898722) · [erratum v0.12.1: doi:10.5281/zenodo.21910159](https://doi.org/10.5281/zenodo.21910159) · Part M (v0.13.0) [doi:10.5281/zenodo.21898996](https://doi.org/10.5281/zenodo.21898996) · Part N (v0.16.0) [doi:10.5281/zenodo.23792064](https://doi.org/10.5281/zenodo.23792064) · Part L correction and addendum (v0.17.0) [doi:10.5281/zenodo.24123940](https://doi.org/10.5281/zenodo.24123940) · Part O (v0.19.0) [doi:10.5281/zenodo.24550669](https://doi.org/10.5281/zenodo.24550669) · Part P (v0.20.0) [doi:10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984) · correction rounds v0.14.0 [doi:10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), v0.15.0 [doi:10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031) and v0.18.0 [doi:10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538)
+**Archival records (Zenodo):** all versions [doi:10.5281/zenodo.21799111](https://doi.org/10.5281/zenodo.21799111) · Part A (v0.1.x) [doi:10.5281/zenodo.21799112](https://doi.org/10.5281/zenodo.21799112), erratum (v0.1.2) [doi:10.5281/zenodo.21831894](https://doi.org/10.5281/zenodo.21831894) · Part B (v0.2.0) [doi:10.5281/zenodo.21799780](https://doi.org/10.5281/zenodo.21799780), update (v0.2.1) [doi:10.5281/zenodo.21831995](https://doi.org/10.5281/zenodo.21831995) · Part C (v0.3.0) [doi:10.5281/zenodo.21816010](https://doi.org/10.5281/zenodo.21816010) · Part D (v0.4.0) [doi:10.5281/zenodo.21816018](https://doi.org/10.5281/zenodo.21816018) · Part E (v0.5.0) [doi:10.5281/zenodo.21831896](https://doi.org/10.5281/zenodo.21831896) · Part F (v0.6.0) [doi:10.5281/zenodo.21832028](https://doi.org/10.5281/zenodo.21832028) · Part G (v0.7.0) [doi:10.5281/zenodo.21890619](https://doi.org/10.5281/zenodo.21890619) · Part H (v0.8.0) [doi:10.5281/zenodo.21895825](https://doi.org/10.5281/zenodo.21895825) · Part I (v0.9.0) [doi:10.5281/zenodo.21897011](https://doi.org/10.5281/zenodo.21897011) · Part J (v0.10.0) [doi:10.5281/zenodo.21898266](https://doi.org/10.5281/zenodo.21898266) · Part K (v0.11.0) [doi:10.5281/zenodo.21898343](https://doi.org/10.5281/zenodo.21898343) · Part L (v0.12.0) [doi:10.5281/zenodo.21898722](https://doi.org/10.5281/zenodo.21898722) · [erratum v0.12.1: doi:10.5281/zenodo.21910159](https://doi.org/10.5281/zenodo.21910159) · Part M (v0.13.0) [doi:10.5281/zenodo.21898996](https://doi.org/10.5281/zenodo.21898996) · Part N (v0.16.0) [doi:10.5281/zenodo.23792064](https://doi.org/10.5281/zenodo.23792064) · Part L correction and addendum (v0.17.0) [doi:10.5281/zenodo.24123940](https://doi.org/10.5281/zenodo.24123940) · Part O (v0.19.0) [doi:10.5281/zenodo.24550669](https://doi.org/10.5281/zenodo.24550669) · Part P (v0.20.0) [doi:10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984) · Part Q (v0.21.0) [doi:10.5281/zenodo.24763552](https://doi.org/10.5281/zenodo.24763552) · correction rounds v0.14.0 [doi:10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), v0.15.0 [doi:10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031), v0.18.0 [doi:10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538) and v0.21.1 (this release, a correction of Part Q)
 
-Author: Daniel Kirtchakov (Independent researcher, Half Ounce Research) — daniel@halfounce.io. Repository: https://github.com/05oz/certify. Date of this snapshot: 2026-12-02.
+Author: Daniel Kirtchakov (Independent researcher, Half Ounce Research) — daniel@halfounce.io. Repository: https://github.com/05oz/certify. Date of this snapshot: 2026-12-03.
 
 > **Part A erratum — v0.1.2 (2026-08-06).** The Theorem D fiber count of the note over the pullback of `{Δ₂ = 0}` was wrong (stated as 2). The correct set-theoretic fiber sizes are **{3, 1, 0}**; over `{Δ₂ = 0}` the fiber has **three distinct** points (an *apparent* branch locus). No other claim depended on it. v0.1.2 supersedes v0.1.0/v0.1.1 on this point only. Details and independent re-verification: [`paper/ERRATUM-v0.1.2.md`](paper/ERRATUM-v0.1.2.md), scripts in [`scripts/erratum-check/`](scripts/erratum-check/).
 
@@ -46,7 +46,7 @@ certificates and its checkers; the dated novelty sweep of each part is the `SWEE
 | N | Circuit-level distances of the Kishony–Fowler colour-code circuit, d = 3 to 15 | v0.16.0, [10.5281/zenodo.23792064](https://doi.org/10.5281/zenodo.23792064), 2026-10-29 | `colorcode-dcirc-paper/`, `colorcode-dcirc-certificates/` |
 | O | An explicit oriented graph gives k(3,6) ≥ 73 (Erdős Problem #112) | v0.19.0, [10.5281/zenodo.24550669](https://doi.org/10.5281/zenodo.24550669), 2026-11-26 | `k36/` |
 | P | Minimum distances of 5G NR LDPC codes of base graph 1, a check of arXiv:2607.04716 | v0.20.0, [10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984), 2026-12-02 | `nr-ldpc-paper/`, `nr-ldpc-certificates/`, `nr-ldpc-scripts/` |
-| Q | HQC v5.1 for fixed messages: a certified lower bound in Model 2 on the probability that more than t1 inner blocks fail | v0.21.0 (this release), 2026-12-02 | `hqc-dfr-paper/`, `hqc-dfr-certificates/` |
+| Q | HQC v5.1 for fixed messages: a certified lower bound in Model 2 on the probability that more than t1 inner blocks fail | v0.21.0, [10.5281/zenodo.24763552](https://doi.org/10.5281/zenodo.24763552), 2026-12-02; corrected in v0.21.1 (this release) | `hqc-dfr-paper/`, `hqc-dfr-certificates/` |
 | Corrections | Correction rounds across the parts, indexed in [CORRECTIONS.md](CORRECTIONS.md) | v0.14.0, [10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), 2026-08-13; v0.15.0, [10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031), 2026-08-14; v0.18.0, [10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538), 2026-11-25 | top level |
 
 Zenodo archived release v0.2.1 twice: [10.5281/zenodo.21832017](https://doi.org/10.5281/zenodo.21832017) is a
@@ -747,7 +747,7 @@ codewords in the paper's Table 3 is reproduced. Paper: [`nr-ldpc-paper/note.pdf`
   [`nr-ldpc-certificates/README.md`](nr-ldpc-certificates/README.md) gives the commands and the recorded times.
 - Decision log: [`nr-ldpc-paper/FIXLOG.md`](nr-ldpc-paper/FIXLOG.md).
 
-## Part Q: HQC v5.1 for fixed messages, the tie rule of its inner decoder, and a certified lower bound in Model 2 on the probability that more than t1 inner blocks fail (v0.21.0)
+## Part Q: HQC v5.1 for fixed messages, the tie rule of its inner decoder, and a certified lower bound in Model 2 on the probability that more than t1 inner blocks fail (v0.21.0; corrected in v0.21.1)
 
 **For two fixed messages, the probability that more than t1 inner blocks fail is above the Table 8 value of the
 HQC specification, inside the specification's own Model 2 and for its decoder pseudocode.** The HQC
@@ -766,24 +766,36 @@ attack is claimed, and HQC-3 is not decided. Paper: [`hqc-dfr-paper/note.pdf`](h
 - **Credit.** The scheme, its decoder, the tie-breaking lemma (Lemma 6.2) and the tables are the HQC team's; the
   specification credits Model 2 and Equation (9) to its references. The general point that a failure rate gives
   delta-correctness when decryption failure does not depend on the message is due to Drucker, Gueron, Kostic and
-  Persichetti (2021). No priority and no method is claimed. What was searched and read, with dates, is in
+  Persichetti (2021). The HQC decoder audit of pq-verify (N. C. Maino, October 2026) had run the HQC team's
+  reference decoder on tied blocks before this note, and its source states in general form a fact of section
+  3 (section 6 of the note); section 7.5 of the note says what it covers. No priority
+  and no method is claimed. What was searched and read, with dates, is in
   [SWEEP-RECORD-HQC-DFR-2026-11-17.md](SWEEP-RECORD-HQC-DFR-2026-11-17.md); the dated record, with the private
   notice given to the HQC team before release, is in [`hqc-dfr-paper/PROVENANCE.md`](hqc-dfr-paper/PROVENANCE.md).
 - **Kinds of evidence.** The two lower bounds are certificates: a standard-library verifier recomputes every number
-  in integer arithmetic, with every rounding in the direction that lowers L, and decides the comparison with
+  of the bound in integer arithmetic, with every rounding in the direction that lowers L, and decides the comparison with
   Table 8 as a comparison of integers. The facts about the decoder are exact and are checked again by a second,
-  separately written program. The step in the specification's text is an argument, stated in the note with its
-  citations. So far the verifier has run on one machine only (macOS; CPython 3.9, 3.14 and 3.15).
-- **Replay now:** from `hqc-dfr-certificates/`, `python3 check_all.py` (about half a minute; standard-library
-  Python 3.8 or later), or `sh check_all.sh`. The tamper battery and the rebuild of the certificates take longer;
+  separately written program, which also checks the tie rule at every offset at multiplicity 3 and the parameters
+  against values
+  the specification derives from them. The step in the specification's text is an argument, stated in the note
+  with its citations. So far the verifier has run on one machine only (macOS; CPython 3.9, 3.14 and 3.15).
+- **Replay now:** from `hqc-dfr-certificates/`, `python3 -I check_all.py` (about half a minute; standard-library
+  Python 3.9 or later), or `sh check_all.sh`. The tamper battery and the rebuild of the certificates take longer;
   [`hqc-dfr-certificates/README.md`](hqc-dfr-certificates/README.md) gives the commands and the recorded times.
+- **v0.21.1 (correction).** A review of the released files by Claude Mythos 5.2 (Anthropic) found nothing that
+  moves the numbers, but found that the checks anchored less than they appeared to and that six statements of
+  the note, the README and the verifier said more than the code did. A separate check tested each finding
+  against the code, confirming the defects and refuting three of the doubts, and the same model reviewed the
+  corrections before their release. v0.21.1 corrects the statements and hardens the checks; the certificates and the numbers are
+  unchanged. Details: section 9 of [`hqc-dfr-certificates/README.md`](hqc-dfr-certificates/README.md) and H-49 to H-54 of
+  the decision log.
 - Decision log: [`hqc-dfr-paper/FIXLOG.md`](hqc-dfr-paper/FIXLOG.md).
 
 ## Layout
 
 ```
 README.md            this file
-CORRECTIONS.md       dated index of the correction rounds (v0.14.0, v0.15.0, v0.17.0, v0.18.0)
+CORRECTIONS.md       dated index of the correction rounds (v0.14.0, v0.15.0, v0.17.0, v0.18.0, v0.21.1)
 PROVENANCE.md        timeline, what is new, how to verify, what is not claimed (§§1-4 Part A, §5 Part B)
 SWEEP-RECORD-2026-08-05.md  the pre-release prior-art record of the first public release (Part A)
 CITATION.cff         citation metadata
@@ -927,11 +939,12 @@ nr-ldpc-scripts/       tamper_demo.py (41 controls) + the second search program 
                        mk_tri.py, mk_punct_tri.py and run_qcdfs.sh)
 SWEEP-RECORD-NR-LDPC-2026-11-17.md  dated record of what was searched and read
 
-  -- Part Q: HQC v5.1, fixed messages, more than t1 inner-block failures in Model 2 (v0.21.0) --
+  -- Part Q: HQC v5.1, fixed messages, more than t1 inner-block failures in Model 2 (v0.21.0; v0.21.1) --
 hqc-dfr-paper/         note (Markdown + PDF) + FIXLOG.md + PROVENANCE.md
 hqc-dfr-certificates/  two certificates (cert/HQC-1.cert.json, cert/HQC-5.cert.json) + stdlib verifier and
-                       builder (verify_hqc_lb.py) + tie_rule_check.py (separate check of the decoder facts)
-                       + check_all.py and check_all.sh + tamper/run_tamper_tests.py (23 one-field tampers)
+                       builder (verify_hqc_lb.py) + tie_rule_check.py (separate check of the decoder facts,
+                       the tie rule at every offset and the parameters) + check_all.py and check_all.sh
+                       + tamper/run_tamper_tests.py (31 one-field tampers)
                        + build/ (the two configurations) + logs/ + SHA256SUMS
 SWEEP-RECORD-HQC-DFR-2026-11-17.md  dated record of what was searched and read
 ```
@@ -1005,7 +1018,7 @@ OS-independent by inspection but have not been independently replayed on Windows
 
 ## Citing
 
-See [CITATION.cff](CITATION.cff). Archival DOIs are minted per release on Zenodo — concept DOI for all versions [10.5281/zenodo.21799111](https://doi.org/10.5281/zenodo.21799111); Part A (v0.1.x) [10.5281/zenodo.21799112](https://doi.org/10.5281/zenodo.21799112); Part B (v0.2.0) [10.5281/zenodo.21799780](https://doi.org/10.5281/zenodo.21799780); Part B update (v0.2.1) [10.5281/zenodo.21831995](https://doi.org/10.5281/zenodo.21831995); Part C (v0.3.0) [10.5281/zenodo.21816010](https://doi.org/10.5281/zenodo.21816010); Part D (v0.4.0) [10.5281/zenodo.21816018](https://doi.org/10.5281/zenodo.21816018); Part E (v0.5.0) [10.5281/zenodo.21831896](https://doi.org/10.5281/zenodo.21831896); Part F (v0.6.0) [10.5281/zenodo.21832028](https://doi.org/10.5281/zenodo.21832028); Part G (v0.7.0) [10.5281/zenodo.21890619](https://doi.org/10.5281/zenodo.21890619); Part H (v0.8.0) [10.5281/zenodo.21895825](https://doi.org/10.5281/zenodo.21895825); Part I (v0.9.0) [10.5281/zenodo.21897011](https://doi.org/10.5281/zenodo.21897011); Part J (v0.10.0) [10.5281/zenodo.21898266](https://doi.org/10.5281/zenodo.21898266); Part K (v0.11.0) [10.5281/zenodo.21898343](https://doi.org/10.5281/zenodo.21898343); Part L (v0.12.0) [10.5281/zenodo.21898722](https://doi.org/10.5281/zenodo.21898722); Part L erratum (v0.12.1) [10.5281/zenodo.21910159](https://doi.org/10.5281/zenodo.21910159); Part M (v0.13.0) [10.5281/zenodo.21898996](https://doi.org/10.5281/zenodo.21898996); Part N (v0.16.0) [10.5281/zenodo.23792064](https://doi.org/10.5281/zenodo.23792064); Part L correction and addendum (v0.17.0) [10.5281/zenodo.24123940](https://doi.org/10.5281/zenodo.24123940); Part O (v0.19.0) [10.5281/zenodo.24550669](https://doi.org/10.5281/zenodo.24550669); Part P (v0.20.0) [10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984); correction rounds v0.14.0 [10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), v0.15.0 [10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031) and v0.18.0 [10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538); the Part A erratum (v0.1.2) is [10.5281/zenodo.21831894](https://doi.org/10.5281/zenodo.21831894). The record [10.5281/zenodo.21832017](https://doi.org/10.5281/zenodo.21832017) is a byte-identical second archive of v0.2.1; cite 10.5281/zenodo.21831995. To cite an individual result, cite its note and the matching version DOI. External timestamps for this repository's claims begin at the first public push and the Zenodo deposits — not at local file dates (see PROVENANCE.md §3).
+See [CITATION.cff](CITATION.cff). Archival DOIs are minted per release on Zenodo — concept DOI for all versions [10.5281/zenodo.21799111](https://doi.org/10.5281/zenodo.21799111); Part A (v0.1.x) [10.5281/zenodo.21799112](https://doi.org/10.5281/zenodo.21799112); Part B (v0.2.0) [10.5281/zenodo.21799780](https://doi.org/10.5281/zenodo.21799780); Part B update (v0.2.1) [10.5281/zenodo.21831995](https://doi.org/10.5281/zenodo.21831995); Part C (v0.3.0) [10.5281/zenodo.21816010](https://doi.org/10.5281/zenodo.21816010); Part D (v0.4.0) [10.5281/zenodo.21816018](https://doi.org/10.5281/zenodo.21816018); Part E (v0.5.0) [10.5281/zenodo.21831896](https://doi.org/10.5281/zenodo.21831896); Part F (v0.6.0) [10.5281/zenodo.21832028](https://doi.org/10.5281/zenodo.21832028); Part G (v0.7.0) [10.5281/zenodo.21890619](https://doi.org/10.5281/zenodo.21890619); Part H (v0.8.0) [10.5281/zenodo.21895825](https://doi.org/10.5281/zenodo.21895825); Part I (v0.9.0) [10.5281/zenodo.21897011](https://doi.org/10.5281/zenodo.21897011); Part J (v0.10.0) [10.5281/zenodo.21898266](https://doi.org/10.5281/zenodo.21898266); Part K (v0.11.0) [10.5281/zenodo.21898343](https://doi.org/10.5281/zenodo.21898343); Part L (v0.12.0) [10.5281/zenodo.21898722](https://doi.org/10.5281/zenodo.21898722); Part L erratum (v0.12.1) [10.5281/zenodo.21910159](https://doi.org/10.5281/zenodo.21910159); Part M (v0.13.0) [10.5281/zenodo.21898996](https://doi.org/10.5281/zenodo.21898996); Part N (v0.16.0) [10.5281/zenodo.23792064](https://doi.org/10.5281/zenodo.23792064); Part L correction and addendum (v0.17.0) [10.5281/zenodo.24123940](https://doi.org/10.5281/zenodo.24123940); Part O (v0.19.0) [10.5281/zenodo.24550669](https://doi.org/10.5281/zenodo.24550669); Part P (v0.20.0) [10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984); Part Q (v0.21.0) [10.5281/zenodo.24763552](https://doi.org/10.5281/zenodo.24763552); correction rounds v0.14.0 [10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), v0.15.0 [10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031), v0.18.0 [10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538) and v0.21.1 (this release); the Part A erratum (v0.1.2) is [10.5281/zenodo.21831894](https://doi.org/10.5281/zenodo.21831894). The record [10.5281/zenodo.21832017](https://doi.org/10.5281/zenodo.21832017) is a byte-identical second archive of v0.2.1; cite 10.5281/zenodo.21831995. To cite an individual result, cite its note and the matching version DOI. External timestamps for this repository's claims begin at the first public push and the Zenodo deposits — not at local file dates (see PROVENANCE.md §3).
 
 ## Contact
 

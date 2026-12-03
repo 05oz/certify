@@ -1,8 +1,8 @@
-rebuild start 2026-11-17 12:35:23 EST
-HQC-1 build exit 0: built HQC-1.cert.json : log2 L = -126.386172, margin +0.613828 bits, exceeds claim: True ; 0 internal checks failed ; 2.6 s
-HQC-5 build exit 0: built HQC-5.cert.json : log2 L = -255.548675, margin +0.451325 bits, exceeds claim: True ; 0 internal checks failed ; 17.5 s
+rebuild start 2026-12-02 23:26:00 EST
+HQC-1 build exit 0: built rebuild/HQC-1.cert.json : log2 L = -126.386172, margin +0.613828 bits, exceeds claim: True ; 0 internal checks failed ; 11.1 s
+HQC-5 build exit 0: built rebuild/HQC-5.cert.json : log2 L = -255.548675, margin +0.451325 bits, exceeds claim: True ; 0 internal checks failed ; 91.2 s
 HQC-1: fields other than info that differ: none ; fields of info that differ: ['build_seconds', 'timings']
 HQC-5: fields other than info that differ: none ; fields of info that differ: ['build_seconds', 'timings']
 RESULT: rebuilt certificates equal the shipped ones except the build times under info
 compare exit 0
-rebuild end 2026-11-17 12:35:43 EST
+rebuild end 2026-12-02 23:27:43 EST

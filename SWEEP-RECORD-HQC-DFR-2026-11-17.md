@@ -185,8 +185,8 @@ papers were saved by the author in his browser on 2026-12-02; the arXiv files we
 - The release-day search, 2026-12-02 at 18:39 UTC: ePrint, papers on HQC submitted from 2026-11-16 on: 2026/2914
   (Salom, Lopez, Vasseur and Zaid, a side-channel attack on the Reed-Muller decoder of HQC), 2026/2994 (Wang,
   Wang, Li, Teng and Pang, cost estimates of decoding attacks) and 2026/3001 (Das et al., kleptographic backdoors
-  in key generation); abstracts read, full texts not read; the abstracts say nothing on ties, on delta or on the
-  failure probability of a fixed message. arXiv: no paper on HQC announced after 2026-11-17 (a search for
+  in key generation); abstracts read, full texts not read at the time of the search; the abstracts say nothing on
+  ties, on delta or on the failure probability of a fixed message. arXiv: no paper on HQC announced after 2026-11-17 (a search for
   "Hamming Quasi-Cyclic", newest first).
 - Result: no source read states that the failure of an inner block, or the decryption failure, depends on the
   message through the tie rule of the specified decoder, or gives a failure probability for a fixed or a worst
@@ -195,7 +195,59 @@ papers were saved by the author in his browser on 2026-12-02; the arXiv files we
   (2025/2218, Theorem 4.7; 2026/795, Section III-B), the analysis at the all-zero codeword with an unnamed
   deterministic tie rule (2026/656, Sections 2.2 and 4), random tie-breaking (2026/461, Appendix D.1). The inner
   decoder of HARE erases every tie, which makes it commute with translation by a codeword (2026/544, Algorithm 1).
-- Still not read: the full text of ePrint 2026/2914; Hofheinz, Hoevelmanns and Kiltz (TCC 2017); the find_peaks
+- Read after the release-day search, on 2026-12-02 before the release of v0.21.0, and recorded here in v0.21.1:
+  the full text of ePrint 2026/2914 (Salom, Lopez, Vasseur and Zaid). It shows FindPeaks with its strict
+  comparison and does not discuss ties; its Proposition 1 works below d/2, where no tie can occur; its Section 6.2
+  models the failure of an inner block by the block's weight only, another instance of the premise named above.
+  It does not state that a failure depends on the message through the tie rule. The result above stands.
+- Still not read: Hofheinz, Hoevelmanns and Kiltz (TCC 2017); the find_peaks
   side-channel papers of Paiva et al.
   and of Dong and Guo, named in 2026/071; Maillet, Nugier and Migliore (CRYPTO 2025), named in 2026/656; the
   comments on the repository's issues.
+
+## 9. 2026-12-03: prior work on the implementations, found after the release of v0.21.0
+
+While preparing the test of question 7.5 on 2026-12-03, from about 04:00 UTC, the public interface of
+gitlab.com/pqc-hqc/hqc was read again: the titles of the issues (50) and merge requests (18) that it lists (issue
+numbers reach at least 60 and merge request numbers at least 20, so some items are not listed), and the texts of
+issues 39, 46, 51 and 56 and of merge request 20 with its diff (issue 51, opened 2026-11-06, lists mismatches
+between the code and the specification, such as the domain separation of the XOF and the names of functions, and
+says nothing of the decoder). Their comments, which the public API does not
+serve without a login, were read the same day in a browser signed in to GitLab. Issue 46 (opened 2026-10-13)
+tracks two defects in the AVX2 find_peaks, reported by N. C. Maino, who found them with pq-verify; the second of them, a strict aliasing
+violation, was already recorded in issue 39 (opened 2026-09-24). Merge request 20 (opened and last updated
+2026-11-09, open and not merged) changes the width at which the peak search starts and the sign lookup. The
+check of 2026-12-02 had looked at what was new after 2026-11-17, so issues 39, 46, 51 and 56 and merge request
+20, all present on 2026-12-02, had not been read.
+
+- pq-verify (N. C. Maino, github.com/bigDSanalyst/pq-verify, MIT; version 2.21.0 of 2026-11-28,
+  doi:10.5281/zenodo.24634847, checked on Zenodo), read at commit d695f19872 of 2026-12-01: `pq_verify/hqc.py`
+  and `pq_verify/hqc_audit.py` in full (both last changed on 2026-10-19), the section "HQC decoder audit" of
+  AUDITS.md in full, the HQC entry of version 2.12.0 (2026-10-16) in CHANGELOG.md, the HQC passages of LIMITS.md,
+  the lines of README.md that name HQC, and the sources pinned in `pq_verify/vectors/HQC_MANIFEST.json`. Its HQC
+  audit runs the HQC team's compiled decoders against an exact maximum-likelihood decoder that breaks ties to the
+  lowest index. For each parameter set its suite holds, among other blocks, 12 built at distance d/2 from two
+  codewords and four at equal distance from their 14 nearest codewords; the team's reference decoder agrees on
+  every block at v5.0.0 (f46e542) and at next-release 71090d4. Of the first AVX2 defect it says that its effect
+  on the decryption failure rate was not estimated.
+- The comments: issue 46 has one, by T. Ahmadieh (2026-11-06), which estimates the effect of the first AVX2 defect
+  on the decryption failure rate under honest noise as negligible and points to code and a draft paper
+  (github.com/Tarekswd/PHOENIX-PQ; the draft of 2026-11-15, `paper/main.tex` at commit bef6354ee1, read in full).
+  The draft treats implementations; its model of the defect weights ties 1/2, and it does not discuss the tie rule
+  or whether a failure depends on the message. Issues 39, 51 and 56 and merge request 20 have no comments.
+- The files `src/ref/reed_muller.c` and `src/x86_64/avx256/reed_muller.c` at commit 71090d4, fetched through the
+  public API on 2026-12-03, have the SHA-256 of the files of v5.1.0 (944cd1fc...bd24 and 15332a0a...f374); the
+  headers that the reference file includes are those of v5.1.0 apart from two lines of each `parameters.h` on the
+  outer code (PARAM_DELTA renamed PARAM_T; PARAM_FFT removed); `hqc-kem.h`, which `parameters.h` includes, was
+  not compared.
+- Not read: the HQC mailing list on which issue 46 says the report was made (not searched); the patch and
+  REPORT.md that the report names; the rest of pq-verify's README.md; pq-verify at its archived version 2.21.0;
+  the code of PHOENIX-PQ that the comment names (`experiments/hqc-dfr/`) and the works its draft cites; its report
+  `reports/hqc-findpeaks-dfr.md` was searched, not read in full; `hqc-kem.h`.
+- Result: the question of section 7.5 of the note had been tested in part, publicly, before v0.21.0. One passage
+  of pq-verify states part of section 3 of the note: on blocks with more than one nearest codeword, "the
+  lowest-index rule then picks by numbering, which no symmetry respects" (`pq_verify/hqc.py`, function `tied`, a
+  commit of 2026-10-19), and adding a codeword is one of its symmetries. The passages read do not state that the
+  failure of an inner block or the decryption failure depends on the message, and give no failure probability
+  for a fixed message; in that form the result of section 8 stands. The note now cites the audit (FIXLOG H-52 to
+  H-54).

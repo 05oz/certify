@@ -1,5 +1,6 @@
-start 2026-11-17 12:32:54 EST
-12:32  up 2 days, 15:35, 1 user, load averages: 4.43 7.57 9.40
+start 2026-12-02 23:20:27 EST
+23:20  up 20:48, 1 user, load averages: 2.19 7.47 7.82
+commit b08766a of the v0.21.1 work clone (git archive; not a public commit)
 build/config_HQC-1.json: OK
 build/config_HQC-5.json: OK
 cert/HQC-1.cert.json: OK
@@ -9,13 +10,13 @@ check_all.sh: OK
 tamper/run_tamper_tests.py: OK
 tie_rule_check.py: OK
 verify_hqc_lb.py: OK
-checks done 2026-11-17 12:33:29 EST
-12:33  up 2 days, 15:35, 1 user, load averages: 5.40 7.47 9.29
-end 2026-11-17 12:35:23 EST
-12:35  up 2 days, 15:37, 1 user, load averages: 4.21 6.57 8.73
+checks done 2026-12-02 23:20:27 EST
+23:20  up 20:48, 1 user, load averages: 2.19 7.47 7.82
+end 2026-12-02 23:27:43 EST
+23:27  up 20:55, 1 user, load averages: 17.28 10.88 8.96
 Python 3.15.2
 Python 3.14.7
 Python 3.9.6
 Apple M4
 26.2
-      23
+      31

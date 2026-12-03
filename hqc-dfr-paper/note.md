@@ -3,14 +3,15 @@
 **Daniel Kirtchakov**
 Independent researcher (`05oz`), Half Ounce Research; no institutional affiliation. daniel@halfounce.io, halfounce.io, ORCID [0009-0009-5213-4098](https://orcid.org/0009-0009-5213-4098)
 
-*Part Q of Certify (v0.21.0).*
+*Part Q of Certify (v0.21.1, which corrects v0.21.0; the changes are listed before the references).*
 
 > **Computation and authorship.** The computations, the programs, the checks and this note were
 > produced by **Claude** (Anthropic), directed by the author, on one Apple laptop. The lower bounds
 > of section 4 are certificates that a standard-library Python program recomputes in integer
 > arithmetic from the parameters, the message and a configuration. The facts about the decoder in
-> section 3 are checked by a second, separately written program. The repository README states what
-> each check proves, under which conditions, and what was not checked.
+> section 3 are checked by a second, separately written program, which ports the same pseudocode.
+> The repository README states what each check proves, under which conditions, and what was not
+> checked.
 
 ## Abstract
 
@@ -111,7 +112,9 @@ different low 7 bits, the decoder returns the one with the smallest low 7 bits.
 
 The function find_peaks of the reference implementation [Ref] uses the same strict comparison, and
 its comment says that the smaller position is taken among equal peaks. We read that file; we did not
-compile or run it.
+compile or run it. The HQC decoder audit of pq-verify [Mai26] has run builds of the reference decoder on tied
+blocks, one of them at a commit where this file is byte for byte the same; section 7.5 says what it
+covers.
 
 **Which ties a block loses.** Let the byte sent have low 7 bits a, and let the received block be at
 equal minimal distance from the codeword sent and from exactly one other codeword, whose low 7 bits
@@ -123,6 +126,7 @@ another: the repository gives a pattern e of weight d/2, inside the support of t
 for which the block is decoded correctly when 0x00 is sent and to 0x00 when 0x7F is sent. In
 particular dRM.Decode is not translation invariant: for c the codeword of 0x7F, a translation
 invariant decoder would map c + e to 0x7F, since it maps e to 0x00, but dRM.Decode maps c + e to 0x00.
+The source of pq-verify states this fact in general form (section 6).
 
 **Lemma 1.** Let the error e of a block have a law that is invariant under every permutation
 p -> A p of the 128 positions, A an invertible 7 x 7 matrix over F2, applied alike to every copy.
@@ -150,9 +154,12 @@ transitively on the nonzero vectors of F2^7, so, given T and w(e) = j, the index
 The average of a/127 over a uniform byte is exactly 1/2, the factor of Proposition 6.1.4 and
 Lemma 6.2. For a uniform message that factor is right on average; for a fixed message, block i
 contributes a_i/127 instead. Lemma 6.2 is correct as stated; its hypothesis is what fails for a fixed
-message. The repository checks Lemma 1 by enumeration of every error pattern on four small codes
-RM(1,m) with repetition (m = 2, 3, 4), with a control in which the opposite tie rule gives the
-fraction (15-a)/15.
+message. The repository checks the analogue of Lemma 1 on four small codes RM(1,m) with repetition
+(m = 2, 3, 4), by enumeration of every error pattern, for a decoder written in the check that keeps
+the first strict maximum as FindPeaks does, with a control in which the opposite tie rule gives the
+fraction (15-a)/15. On the decoder ported from the pseudocode it checks that each of the 16256 exact
+two-way ties constructed between two codewords of RM(1,7) with multiplicity 3, one for every ordered
+pair of distinct low 7 bits, is decoded to the smaller index.
 
 **The event of Equation (9) depends on the message.** Take the two messages of section 4, whose code
 symbols all have low 7 bits at least 97. Let E put the pattern e above into t1 + 1 of the n1 inner
@@ -231,9 +238,11 @@ parameter set and a verifier, `verify_hqc_lb.py`, that uses the Python standard 
 verifier recomputes every number from the parameter tuple, the message and the configuration
 written in the certificate, compares it with the certificate, and decides L > 2^-127 or L > 2^-256 as
 a comparison of integers. A self-test checks its building blocks against exact rationals and
-exhaustive enumeration on small cases, and 23 certificates with one field changed are all rejected.
-One command, `python3 check_all.py`, replays the self-test, both certificates and the separate check
-of section 3; on the author's laptop it takes about half a minute. Before
+exhaustive enumeration on small cases, and 31 certificates with one field changed are all rejected.
+One command, `python3 -I check_all.py`, first checks the files against the list of their SHA-256
+values shipped with them, whose own SHA-256 the README gives, and then replays the self-test, both
+certificates and the separate check of section 3; on the author's laptop it takes about half a
+minute. Before
 this release a separate floating-point computation of the same quantity, written in a review session
 that had not written the verifier, gave values 1.67 x 10^-7 bits (HQC-1) and 1.72 x 10^-7 bits (HQC-5)
 above L; its results are recorded in `FIXLOG.md`, and its code is not part of the repository.
@@ -269,16 +278,23 @@ return m. So we do not show that delta exceeds the Table 8 value.
   Model 2 misses.
 - Nothing about the reference or the optimized implementation, or about any deployed code. They were
   not compiled or run; whether the C code resolves ties as the pseudocode does is untested here.
+  Section 7.5 says what the HQC decoder audit of pq-verify [Mai26] has tested on the reference decoder,
+  and that the optimized (AVX2) decoder of release v5.1.0 has a reported defect in its peak search, so
+  condition (iii) does not hold for it.
 - Nothing about HQC-3 (section 7), and nothing about messages other than the two above.
 - No statement that these observations are new; section 6 says what was read.
 
 **What would overturn the values.** Each comparison with Table 8 survives any correction that lowers
 L by less than the factors above. These would change the values or their meaning: a reference
-decoder that resolves ties or orders the Hadamard coefficients differently from the pseudocode; a
+decoder that resolves ties or orders the Hadamard coefficients differently from the pseudocode (on the
+tied blocks of its suite the audit [Mai26] obtained the lowest-index answer from builds of v5.0.0 and
+of commit 71090d4; section 7.5); a
 reading of Definition 6.1.2 or of the three steps of Section 6.1.4 other than the one the verifier
 implements; an error in the verifier that lets a rounding go up or a count be too large; a
-transcription error in the parameters or the generator polynomials, which the verifier checks
-against their roots; a revised specification.
+transcription error in the generator polynomials, which the verifier checks against their roots, or
+in the parameters, which the two programs transcribe separately and which the second program also
+checks against the specification's rule for n and the values it prints in Tables 12 and 15; a
+revised specification.
 
 ## 6. Credit and context
 
@@ -304,11 +320,19 @@ it, with ties "broken by a fixed deterministic rule" [BPW26, Sections 2.2 and 4]
 tie model explicitly: when several codewords are nearest, one of them "is randomly selected" [GLJ+26,
 Appendix D.1, proof of Theorem 2]. These premises are exact for a decoder that is translation invariant
 or that breaks ties at random. The decoder of Section 3.5 of the specification is neither (section 3),
-and none of these works discusses its tie rule.
+and none of these works discusses its tie rule. The HQC decoder audit of pq-verify, by N. C. Maino
+[Mai26], tests implementations rather than the failure rate: it compares the answers of the HQC team's
+compiled decoders with those of an exact maximum-likelihood decoder that breaks ties to the lowest
+index, as FindPeaks does (section 7.5). Its symmetry check, whose symmetries include adding a
+codeword, skips blocks with more than one nearest codeword, and its source gives the reason: there "the
+lowest-index rule then picks by numbering, which no symmetry respects" [Mai26, `pq_verify/hqc.py`,
+function `tied`, committed on 19 October 2026]. This states in general form the fact that section 3 shows
+by an example as the failure of translation invariance, and it was public before this note. The audit
+draws from it no statement about the failure rate or about fixed messages.
 
 We make no statement on whether these observations appear elsewhere. The repository holds a dated
 record of what was searched, what was read in full and what was not
-(`SWEEP-RECORD-HQC-DFR-2026-11-17.md`, brought up to date on 2 December 2026), and of the private
+(`SWEEP-RECORD-HQC-DFR-2026-11-17.md`, brought up to date on 3 December 2026), and of the private
 notice given to the HQC team before this note (`hqc-dfr-paper/PROVENANCE.md`). On 2 December 2026 the
 specification still stood at the edition of 9 November 2026.
 
@@ -355,8 +379,46 @@ proof of Theorem 1], are the same for every message. That way changes the decode
 and the parameters. Which of these ways, if any, suits a constant-time implementation is a question
 for the designers.
 
-**7.5.** Does the reference implementation agree with the pseudocode on ties? The cheapest test is to
-build it, encode the two messages above, and decode one constructed two-way tie.
+**7.5.** Does the reference implementation agree with the pseudocode on ties? Others have tested the
+tie rule of the compiled reference decoder on a sample. The HQC decoder audit of pq-verify [Mai26] runs
+the HQC team's compiled decoders and compares each answer with that of an exact maximum-likelihood
+decoder that breaks ties to the lowest index, the rule of FindPeaks. Its recorded runs of the team's
+reference decoder, at release v5.0.0 (commit f46e542) and at commit 71090d4, which the audit places on
+the team's next-release branch, agree with it on every block of its suite for HQC-1, HQC-3 and HQC-5
+[Mai26, AUDITS.md, section "HQC decoder audit"]. Among the blocks of the suite are, for each
+parameter set, 12 built at distance d/2 from two codewords (three for the pairs 0x00 and 0x7F, 0x80
+and 0x01, and 0x7F and 0x80, and nine for pairs drawn from a seeded stream) and four at equal distance
+from their 14 nearest codewords [Mai26, `pq_verify/hqc.py`, function `rm_cases`]. At commit 71090d4
+the file `src/ref/reed_muller.c` is the file [Ref] of release v5.1.0 (same SHA-256). Of the headers
+it includes, `reed_muller.h` and `data_structures.h` are the same and `parameters.h` differs, for each
+parameter set, in two lines on the outer code; `hqc-kem.h`, which `parameters.h` includes, was not
+compared (3 December 2026). Not tested by the audit, and not by us: a build of release v5.1.0 itself;
+every constructed two-way tie rather than 12 per parameter set; constructed two-way ties at distances
+other than d/2; and blocks of the two messages above. T. Ahmadieh [Ahm26] ran decoders of v5.1.0, the
+reference decoder among them, on simulated decryption noise and on built blocks, and compared the
+team's decoders with one another, not with a decoder written from the specification; those tests do
+not single out tied blocks.
+
+The same audit reports two defects in the team's optimized (AVX2) decoder, in release v5.0.0 and at
+commit 71090d4, that the reference decoder does not have. First, when the absolute values of two or
+more Hadamard coefficients exceed the width from which its peak search starts (64 at multiplicity 3,
+128 at multiplicity 5), it returns the lowest index among them rather than the index of the largest
+value, so that some blocks inside the unique-decoding radius decode to the farther codeword. The audit
+states that 40 800 random and noisy blocks did not trigger it and that its effect on the decryption
+failure rate was not estimated; in a comment of 6 November 2026 on issue 46 and a draft paper
+[Ahm26], T. Ahmadieh estimates that effect, under honest noise, as negligible. Second, the sign lookup
+breaks the strict aliasing rule: under GCC 13.3 at -O2 the top bit of every decoded byte is set, while
+the code works at -O3, which the audit names as the team's CMake default, and with clang 18. N. C.
+Maino reported both to the HQC team, with a patch, on 9 October 2026 [Mai26], and the team tracks the
+report as issue 46 of its repository (https://gitlab.com/pqc-hqc/hqc/-/issues/46, opened on 13
+October 2026). The second defect was already recorded in issue 39 of that repository, opened on 24
+September 2026; according to [Ahm26], the same pattern had been fixed earlier in PQClean, a record we
+have not read. Merge request 20, opened and last updated on 9 November 2026, makes the two changes
+that the report describes; on 3 December 2026 it was open and not merged, in the milestone v5.1.1, with
+a review requested. The file `src/x86_64/avx256/reed_muller.c` of release v5.1.0 is byte for byte
+that of commit 71090d4 and contains both defective lines; we read it and did not compile or run it.
+[Ahm26] reproduces both defects in builds of v5.1.0: the first on blocks built like the example of the
+report, the second under GCC 13.3 at -O2 and -Os.
 
 **7.6.** The specification compares Model 2 with simulations (Table 15; Figure 5, whose axes are cut
 at probability 2^-24). How well does Model 2 describe real HQC errors at the weights that carry the
@@ -368,16 +430,42 @@ The specification checked here is the work of the HQC team. This note exists bec
 of version 5.1 writes out the tie-breaking argument and its hypothesis precisely enough to be checked
 step by step.
 
+The corrections of version 0.21.1 follow a review of the released note, checker README and programs
+by Claude Mythos 5.2 (Anthropic), made on 3 December 2026 (UTC) on the files of version 0.21.0, and
+further reviews by the same model, of the corrections and of the citations added after version
+0.21.0, before their release. Each finding of the first review was checked
+against the code before any change.
+
+## Changes in version 0.21.1
+
+Version 0.21.0 (2 December 2026, doi:10.5281/zenodo.24763552) is replaced by this version. The
+argument, the certificates and the numbers are unchanged. Changed in this note: the box at the head
+(the second program ports the same pseudocode); in section 3, the sentence on the check of Lemma 1 (it
+checks the analogue of Lemma 1 for a decoder written in the check), with a check of the ported
+decoder on every constructed two-way tie at multiplicity 3; in section 4, the number of changed
+certificates (31) and the command; in section 5, the sentence on transcription errors (the parameters
+are also checked against the specification's rule for n and its Tables 12 and 15). After v0.21.0 we
+found that the HQC decoder audit of pq-verify [Mai26] had tested the HQC team's reference decoder on
+tied blocks in October 2026, and that its source states in general form a fact of section 3; sections
+3, 5, 6 and 7.5 and the references now cite it; section 7.5 also cites HQC issues 39 and 46, merge
+request 20 and [Ahm26] on the optimized decoder, and says what is not yet tested. The programs
+changed as section 9 of the README of
+`hqc-dfr-certificates/` lists: the checks are tied to the files listed in `SHA256SUMS`, the tie rule is
+checked at every offset at multiplicity 3, the parameters against values the specification derives from them, and a certificate
+must have exactly the fields and the types that the builder writes.
+
 ## References
 
 - **[HQC]** P. Gaborit, C. Aguilar-Melchor, N. Aragon, S. Bettaieb, L. Bidoux, O. Blazy, J.-C. Deneuville, E. Persichetti, G. Zémor, J. Bos, A. Dion, J. Lacan, J.-M. Robert, P. Véron, P. L. Barreto, S. Ghosh, S. Gueron, T. Güneysu, R. Misoczki, J. Richter-Brockmann, N. Sendrier, J.-P. Tillich and V. Vasseur, *Hamming Quasi-Cyclic (HQC)*, specification Version 5.1 (2026/11/09), https://pqc-hqc.org/doc/hqc_specifications_v5.1.pdf, 72 pages, SHA-256 45be0bc16b6a44836a5f6d9f7bafbaf39e368d0bceac6aa1fea64d1320471b2f. Sections 3.5 to 3.7, 4.1, 6.1 and 6.2 read in full.
 - **[DGKP21]** N. Drucker, S. Gueron, D. Kostic and E. Persichetti, *On the applicability of the Fujisaki-Okamoto transformation to the BIKE KEM*, International Journal of Computer Mathematics: Computer Systems Theory 6(4) (2021) 364-374, doi:10.1080/23799927.2021.1930176. Read in full (the copy in the NSF Public Access Repository).
 - **[Ref]** HQC reference implementation, file `src/ref/reed_muller.c`, repository gitlab.com/pqc-hqc/hqc, release v5.1.0, SHA-256 of the file 944cd1fcea047b1d0da32a02d63e15969d7546511925862ceec58c417a46bd24. Read; not compiled or run.
 - **[ABP26]** A. Annechini, A. Barenghi and G. Pelosi, *On the Decoding Failure Rate of HQC*, IACR Cryptology ePrint Archive, Paper 2026/795 (ISIT 2026). Reference [2] of the specification. Read in full.
+- **[Ahm26]** T. Ahmadieh, *Implementation Defects in HQC's Optimized Decoder: Reproduction, Downstream Exposure, and Decryption-Failure Impact*, draft of 15 November 2026, https://github.com/Tarekswd/PHOENIX-PQ (file `paper/main.tex` at commit bef6354ee1), and the author's comment of 6 November 2026 on issue 46 of gitlab.com/pqc-hqc/hqc. Both read in full on 3 December 2026.
 - **[BDMPRW25]** S. Bitzer, J.-C. Deneuville, E. Munisamy, B. Purtipli, S. Ritterhoff and A. Wachter-Zeh, *HQC Beyond the Standard: Ciphertext Compression and Refined DFR Analysis*, IACR Cryptology ePrint Archive, Paper 2025/2259 (EUROCRYPT 2026). Reference [11] of the specification. Read in full.
 - **[BPW26]** S. Bitzer, B. Purtipli and A. Wachter-Zeh, *Improved Codes and Decoders for HQC*, IACR Cryptology ePrint Archive, Paper 2026/656. Read in full.
 - **[BRW25]** M. Bombar, N. Resch and E. Wiedijk, *On the Independence Assumption in Quasi-Cyclic Code-Based Cryptography*, arXiv:2501.02626v1 (2025). Read in full.
 - **[GLJ+26]** C. Guan, L. Luo, H. Jiang, J. Hou, T. Yu, H. Wang, K. Li and L. Qu, *Compact HQC with new (un)balance*, IACR Cryptology ePrint Archive, Paper 2026/461. The parts on the inner decoder read in full (Sections 1, 2 and 3.4, Appendix D.1); the rest searched.
+- **[Mai26]** N. C. Maino, *pq-verify: Independent verification for post-quantum cryptography implementations*, version 2.21.0 (28 November 2026), doi:10.5281/zenodo.24634847, https://github.com/bigDSanalyst/pq-verify. Its HQC decoder audit was added in version 2.12.0 (16 October 2026). Read on 3 December 2026 at commit d695f19872 of 1 December 2026, which is later than the archived version 2.21.0: `pq_verify/hqc.py` and `pq_verify/hqc_audit.py` (last changed on 19 October 2026), the section "HQC decoder audit" of AUDITS.md in full, and the HQC part of the entry of version 2.12.0 in CHANGELOG.md. Read the same day: issues 39, 46 and 56 and merge request 20 of gitlab.com/pqc-hqc/hqc, with their comments.
 - **[MTV25]** A. Mesnard, J.-P. Tillich and V. Vasseur, *The Syndrome Weight Distribution in Quasi-Cyclic Codes, Applications to BIKE and HQC*, IACR Cryptology ePrint Archive, Paper 2025/2218 (PQCrypto 2026). Reference [35] of the specification. Prose and statements read in full.
 - **[Per26]** R. Perlner (NIST), message of 29 September 2026 in the thread "New plan for FN-DSA", pqc-forum mailing list, https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/7z-y5qp-W2Y. The quoted passage read; the thread searched.
 - **[Rob26]** A. Robinson for the FIPS 207 Project Team (NIST), message of 9 September 2026 in the thread "Small update regarding HQC parameters", pqc-forum mailing list, https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/9CFqM7dvf4g. The thread read in full.

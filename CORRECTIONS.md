@@ -1,3 +1,19 @@
+# CORRECTIONS: v0.21.1 Part Q round
+
+Dated 2026-12-03 (UTC). This round corrects Part Q (v0.21.0, doi:10.5281/zenodo.24763552).
+
+**No certified value changed.** The certificates and the configurations of `hqc-dfr-certificates/` are
+byte-identical to v0.21.0, and so are the numbers. A review of the released files by Claude Mythos 5.2
+(Anthropic) found that the checks anchored less than they appeared to and that six statements said more than
+the code did; a separate check tested each of its findings against the code, and the same model reviewed the
+corrections before their release. The programs of `hqc-dfr-certificates/` are hardened and the six statements
+are corrected in place. The changes are listed in section 9 of `hqc-dfr-certificates/README.md`, in the
+section "Changes in version 0.21.1" of `hqc-dfr-paper/note.md` and in the entries from H-49 on of
+`hqc-dfr-paper/FIXLOG.md`. After v0.21.0 we also found the HQC decoder audit of pq-verify (N. C. Maino, October
+2026), which had tested the HQC team's reference decoder on tied blocks; the note now cites it (H-52 to H-54).
+
+---
+
 # CORRECTIONS: v0.18.0 correction round
 
 Written 2026-11-17, with additions of 2026-11-25 (items 1, 5 and 7). This round corrects statements in

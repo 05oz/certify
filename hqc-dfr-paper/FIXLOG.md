@@ -518,19 +518,144 @@ received on 2026-11-16. The introduction of the fix pass now says that its one r
 these changes touches `note.md`; the text of `note.pdf` is unchanged.
 Propagation: "Each paper was saved" 0 hits; "no paper since Nov 17" 0 hits; "submitted after 2026-11-16" 0 hits.
 
+**H-49. Review of the released files by Claude Mythos 5.2, and the correction v0.21.1 (2026-12-03 UTC).** After the
+release of v0.21.0 (2026-12-02, 22:48 UTC), Claude Mythos 5.2 (Anthropic) reviewed five files of the release, from
+00:45 to 01:00 UTC: the note, the checker's README, `check_all.py`, `tie_rule_check.py` and `verify_hqc_lb.py`. It ran
+nothing and had neither the certificates nor the specification. It found nothing that moves the numbers and reported
+eight defects (A1 to A8) and six doubts (B1 to B6). A separate check, by a session that wrote none of these files,
+tested every finding against the code with experiments on copies. Confirmed: A1, step 0 passed with a certificate
+rebuilt from a coarser configuration and dropped from `SHA256SUMS`, with a one-line `SHA256SUMS`, with a local
+`fractions.py`, with a stale `.pyc` and with a package named like the verifier; A2, the messages were pinned in no
+program; A5, seven floating-point fields were decisions compared to a relative 1e-9, and the verifier's docstring said
+"Integers only in every decision"; A6, the parameters were only two transcriptions compared with each other (with
+w = 68 in both, every step passed and log2 L1 became -118.21); A7, extra fields and untyped equality were accepted; A8,
+`check_all.py` printed the times of an earlier replay. A3 (ties only at offset 0x7F) was confirmed with a correction:
+the random-block comparison of steps 2 and 3 did catch the scan-order mutant. A4 (check L enumerates a decoder written
+in the check) was confirmed with a correction: as to the note, only in part, since its sentence names the small codes. B2 and B3 were confirmed and had been disclosed; B5 was answered (no hashed file changed
+after the replays of 2026-11-17); B1, B4 and B6 were refuted: the parameters, the generator polynomials and the inner
+code equal the specification, the HQC team's reference headers of v5.1.0, the specification's rule for n and its
+Tables 12 and 15, and the note compares like with like; the repository's `.gitattributes` sets `* -text`, so Git
+leaves the line endings of the hashed files unchanged on checkout, also with `core.autocrlf=true` (B6). The first round of changes followed: `check_all.py` rewritten,
+the verifier's field, type and tolerance checks and its constructed ties, checks A and T of `tie_rule_check.py`, six
+tamper cases, and the texts (the note's box, sections 3, 4, 5 and 7.5, the acknowledgment and a changes section; the
+checker README; the top-level files; the sweep record on ePrint 2026/2914, read in full on 2026-12-02 before the
+release of v0.21.0). The certificates and the configurations are byte-identical to v0.21.0. The review, the summary
+of its reasoning, the check and its evidence are kept in the author's build records; they are not in this repository.
+
+**H-50. Second review, by the same model, of the correction before its release (2026-12-03, 02:12 to 02:26 UTC).**
+Inputs: the corrected programs and README, the diffs of code and text against v0.21.0, the first review and the
+summary of the rerun attacks. It found nothing that alters L_num or the decision, judged A3, A5, A7 and A8 fixed and
+A1, A2 and A6 fixed with remainders, and named new defects: N1, the README's recorded runs were still those of the
+0.21.0 programs (the replay of v0.21.1 was still to come); N2, `check_all.sh` ran only steps 1 to 3, so it skipped the
+new checks of steps 0 and 4; N3, `-I` was advised, not enforced, so `PYTHONPATH` could put a planted module ahead of the
+standard library while every step passed; N4, dates without a zone; and overclaims ("the released ones", "every two-way
+tie", "confirmed each finding", "published numerators", the check name listed as corrected, "exact rational
+arithmetic" while check A rounded through floats). Doubts: D1, the tolerance on `L.margin_bits` was a few float steps;
+D2, a symlinked path; D3, `assert` guards vanish under `-O`; D5, a macOS `._` file would fail step 0; D6 and D7,
+records. The second round, made by a script whose replacements each had to match exactly once: all four programs refuse to run
+without `-I` or under `-O`; `check_all.sh` runs `check_all.py`; `check_all.py` resolves symlinks, flags only
+importable names, and also pins the decimals of README section 1; the verifier requires the configuration's exact keys
+and integer types, rejects repeated JSON keys, and compares floats to within max(1e-10, 1e-12 x |value|); check A
+compares exact rationals with the printed decimals; two tamper cases (31 in all); README section 1 gives the SHA-256
+of each `results.L.num_hex` and section 2 the SHA-256 of `SHA256SUMS`; the wording named above corrected. Every
+attack of the separate check and the cases of the second review that the changes address were then run against v0.21.1
+(records in the build folder, not in this repository): each is rejected or refused, or its planted code does not run;
+the unchanged certificates are accepted. Not fixed: the verifier's own constructed ties do not fix the order of every
+pair of indices (a scan that swaps indices 2 and 3 passes them); check T rejects such an order in its own port. B2 and B3 stay disclosed, not fixed: no known-answer vector, and the second route is not shipped.
+Propagation: see the table below.
+
+**H-51. Delta gate of v0.21.1 (2026-12-03 UTC).** A gate session that had made none of the changes read the change
+against v0.21.0 and ran `check_all.py`, the certificate variants A5 and A7 of the separate check, the emulation of
+the reference C code named in section 6 of the checker README, and attacks of its own. Fixed after it: the
+docstring of `check_all.py` said that `check_all.sh` runs steps 1 to 3 (it runs `check_all.py`); `check_all.py`
+printed that a rebuild differs from `cert/` only in the build times (under another interpreter `info.python` differs
+too); `check_all.py` and the tamper script imported `os` before their `-I` check, so that under CPython 3.9.6 with
+`-S` and without `-I` a planted `os.py` ran first and printed a passing result; the verifier did not see a field
+added under `results` whose value is an empty JSON object, and accepted such a certificate; step 0 did not flag a
+package made of an `__init__.pyc` only or a `.pyw` module; the tamper script gave about 2 minutes for its HQC-1
+cases, which took 58 s in the replay that the gate checked (136 s in the replay of `logs/`, made under a load
+average of up to 17). In the texts: the
+separate check confirmed two of the eight defects with corrections (A3 and A4), not one; the cases of the second
+review that were rerun are those the changes address, and the verifier's own constructed ties still do not fix the
+order of every pair of indices; only the findings of the first review were checked against the code before any
+change; the propagation table counts 27 files; section 9 of the checker README no longer says that section 7 lists
+the second route and the known-answer vectors; `CORRECTIONS.md` indexes this round. New `SHA256SUMS`, and a new
+replay (sections 2 and 3 of the checker README). No tamper case was added for the empty object (the battery keeps
+its 31 cases); the gate's attack 1 was rerun against the final files in the build records. Advisories of the gate
+taken in the same pass: the reason for
+refuting B6 added to H-49; "distinct" low 7 bits in `.zenodo.json` and the commit message; "at multiplicity 3"
+after "every offset" in the note and the top-level README; the opening paragraph of the checker README (what the
+review read, and what version 0.21.1 changes); its sentence on an accepted certificate (the contents of `date` and
+`info` are not checked); the IP boundary below (the programs changed for v0.21.1); the peak memory of the new
+replay; a guard on the push URL in the release script (not in this repository).
+
+**H-52. Prior work on the implementations, found after the release of v0.21.0 (2026-12-03 UTC).** While preparing
+the test of question 7.5, the HQC decoder audit of pq-verify [Mai26] and HQC issues 39, 46 and 56 were found
+(sweep record, section 9). In October 2026 the audit had run builds of the HQC team's reference
+decoder on blocks at equal distance from two codewords and from 14 codewords, with the answers of a decoder that
+breaks ties to the lowest index; at the later commit it audited, the reference file has the SHA-256 of the [Ref]
+file of v5.1.0. Section 7.5 had presented the question as open, and the check of 2026-12-02 had not read issues 39,
+46 and 56. Changed in the first pass: section 3 (one sentence), the list of what is not claimed in section 5 (one
+sentence), section 6 (one sentence, and the date of the sweep record), section 7.5 (what was tested, what is not
+yet tested, the two defects of the optimized decoder and their state), the references ([Mai26]), the
+changes section, `PROVENANCE.md` (rows and a credit line), the sweep record (section 9), the checker README
+(condition 3), the top-level README, `CORRECTIONS.md`, the release notes and the commit message. No hashed file
+changed. H-53 gives the second pass.
+
+**H-53. Third review, by Claude Mythos 5.2, of the citations added after v0.21.0 (2026-12-03, 04:22 to 04:32 UTC).**
+Inputs: the note, `PROVENANCE.md`, sections 8 and 9 of the sweep record, the release notes, the diffs since the
+candidate that the delta gate checked, and the sources (pq-verify's two HQC modules, its section of AUDITS.md, its
+CHANGELOG entry, citation file, pinned sources and license; HQC issues 39, 46 and 56, merge request 20 and the two
+decoder files of v5.1.0; hashes and dates). Verdict: fix; nothing touches a certificate, a number or the argument.
+Must fix, and done: the second AVX2 defect was already recorded in HQC issue 39 before the report, and the credit
+now says so; pq-verify's source (function `tied`, 2026-10-19) states in general form a fact of section 3, that the
+lowest-index rule is not respected by the code's symmetries, adding a codeword among them, and section 3, section 6,
+the sweep record and `PROVENANCE.md` now say so; "under review" for merge request 20 had no source (now: open
+and not merged on 2026-12-03); section 7.5 now says what the audit's suite holds and what is not tested (no build
+of v5.1.0 itself, ties at d/2 only, 12 per parameter set, not the two messages); the changes section no longer
+names offsets of a test that section 7.5 no longer suggests. Should fix, and done: the sentence of section 3 on the
+audit; section 5 (the optimized decoder of v5.1.0 has a reported defect, so condition (iii) does not hold for it;
+what would overturn the values); the reference [Mai26]; the sweep record (what the public interface lists, what
+was not read); `PROVENANCE.md` (the delta gate and this review as rows, the remainder of the second review, the
+credit lines); `.zenodo.json`; the acknowledgment; the references to the log entries. Answered: its point on
+`date` in the printed rebuild line; `date` comes from the configuration, and the rebuild of the replay equals
+`cert/` outside `info`, so the line stands. Not done: a tamper case for the empty object (H-51). Also in this
+pass: the headers of the reference decoder at commit 71090d4 compared with v5.1.0; the comments of the issues read
+in a browser signed in to GitLab, which added [Ahm26].
+
+**H-54. Second pass of the third review (2026-12-03, 04:44 to 04:52 UTC).** Claude Mythos 5.2 read the corrected
+texts, the diff since its review, the comment on issue 46, the draft [Ahm26] and the facts established after its
+review. It judged its findings 1, 2, 3, 5, 6, 9, 10, 11 and 13 fixed, 4, 7 and 8 fixed with a remaining problem,
+and 12 answered. Must fix, and done: [Ahm26] had run builds of v5.1.0, the reference decoder among them, and
+reproduced both defects there; section 7.5, `PROVENANCE.md` and the release notes now say so. Should fix, and done:
+the sentence on the headers (`hqc-kem.h` was not compared); the parenthesis of section 5 (the audit compared with
+its own decoder, not with the pseudocode); [Mai26] (the HQC part of the CHANGELOG entry; issue 51 now named only in
+the sweep record, with what it is); the records of the reviews (a row for this pass; H-52 no longer lists [Ahm26],
+which came in the pass of H-53); the sweep record (the draft's subject, what was not read, who reported the
+defects); section 7.5 (PQClean's earlier fix, as [Ahm26] states it; the merge request's milestone and the requested
+review); wording ("places on the next-release branch", "committed on 19 October 2026", "the author's comment",
+the changes section). Not done: the uneven line breaks it names in the source of the note (the PDF is set from
+the text, so they do not show). The narrow re-gate of the final candidate (2026-12-03 UTC) then had three
+sentences corrected: in the propagation counts, the one on the logs of v0.21.1; in H-51, the time of the HQC-1
+tamper cases; in `PROVENANCE.md`, the credit line, which now names this second pass.
+
 ## IP boundary
 
 Public (staged): the certificates, `verify_hqc_lb.py`, `tie_rule_check.py`, `check_all.py`, `check_all.sh`,
 `tamper/run_tamper_tests.py`, the two configurations, the logs, the note, this log, the dated records. All were
-written for this finding (2026-11-11 and 2026-11-17); none derives from the private method (comparison above).
+written for this finding (2026-11-11 and 2026-11-17), and the programs were changed for v0.21.1 (2026-12-03);
+none derives from the private method (comparison above).
 Not staged: the builder's floating-point studies of 2026-11-11 (numpy), the floating-point and Monte Carlo
 programs of 2026-11-10, the review session's code, the builder's tools of 2026-11-17. The note does not describe
 how the messages were found.
 
-## Propagation counts (script output, 2026-11-17; the H-30 row and the rows from H-41 on, 2026-12-02)
+## Propagation counts (script output, 2026-11-17; the H-30 row and the rows from H-41 on, 2026-12-02; the rows of
+H-49 to H-54, 2026-12-03)
 
 Every text file of this candidate except this log, and the added lines of the four patches, 32 files in all
-(the PDF is left out; its text equals `note.md`).
+(the PDF is left out; its text equals `note.md`). The rows of H-49 to H-54 count the Part Q text files of v0.21.1 except
+this log and `logs/v0.21.0/` (the runs of v0.21.0), with the Part Q passages of the top-level files: 27 files (14 of them the logs of v0.21.1; of these phrases they hold
+only the one that the H-51 row finds in the rebuild log).
 
 | decision | superseded phrase | hits | where |
 |---|---|---|---|
@@ -596,3 +721,14 @@ certificate README that discloses the other four.
 | H-45 | "(page 64)", "agreed with L to within", "(23 controls)", "accepted manuscript", the decision label of H-14, "Rows H-28 to H-38" | 0 each | none |
 | H-47 | "listed as not read in full, and others", "The message read", "Each source was saved", "on performance work that the issues say" | 0 each | none |
 | H-48 | "Each paper was saved", "no paper since Nov 17", "submitted after 2026-11-16" | 0 each | none |
+| H-49 | "The repository checks Lemma 1 by enumeration", "a transcription error in the parameters or the generator polynomials", "Integers only in every decision", "the smallest-index rule on constructed ties,", "It requires every field of `results` to equal the recomputation" | 0 each | none |
+| H-49 | "floating-point renderings to 1e-9" | 1 | section 9 of the checker README, which quotes the corrected sentence |
+| H-49 | "Python 3.8 or later" | 1 | section 9 of the checker README, which quotes the corrected statement |
+| H-49 | "112 s on 2026-11-17", "23 certificates with one field changed", "23 one-field tampers", "HQC-1, 20 cases", "Still not read: the full text of ePrint 2026/2914", "v0.21.0 (this release)", "Part Q of Certify (v0.21.0)" | 0 each | none |
+| H-50 | "python3 check_all.py", "python check_all.py" (the commands without -I) | 0 each | none |
+| H-51 | "check_all.sh runs steps 1 to 3", "one of them with a correction", "as section 7 says", "Each finding was checked against the code before" | 0 each | none |
+| H-51 | "except the build times under info" | 1 | `hqc-dfr-certificates/logs/rebuild_cpython3.15.2.log`, written by the replay script, whose rebuild runs under the interpreter that built the certificates, so the sentence is true there |
+| H-52 | "The cheapest test is to", "brought up to date on 2 December 2026" | 0 each | none |
+| H-53 | "the offsets of the suggested test", "has run the same file", "at the commit that pq-verify audited", "They were not found in the sources", "review of the released programs" | 0 each | none |
+| H-53 | "under review" | 2 | `hqc-dfr-paper/PROVENANCE.md`, the row of the third review, which quotes the phrase; the top-level `PROVENANCE.md`, on another part (Part A) |
+| H-54 | "which the audit names as the team's next-release branch", "found no such difference", "his comment", "with the reports on the optimized decoder", "added on 19 October 2026", "reported with pq-verify", "issues 39, 46, 51 and 56 and merge request 20 of gitlab" | 0 each | none |

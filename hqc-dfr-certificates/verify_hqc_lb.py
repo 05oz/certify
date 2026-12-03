@@ -2,16 +2,22 @@
 """
 verify_hqc_lb.py -- verifier for a certified LOWER bound on a failure probability of HQC v5.1.
 
-PYTHON STANDARD LIBRARY ONLY (json, sys, time, hashlib, math, fractions).  Integers only in every
-decision; floating point is used only to print log2 values for reading.
+PYTHON STANDARD LIBRARY ONLY (json, sys, time, hashlib, math, fractions).  The decision L > 2^claim
+uses integers only.  Seven floating-point fields of a certificate (log2 values and one sum, for reading)
+must also agree with the recomputation, to within max(1e-10, 1e-12 x |value|), which allows only
+differences in the last bits of a float between machines (a float step of log2 L_num is about 2e-13).
+It runs only under python -I and without -O (under -O Python drops the assert statements that guard the
+ranges of a configuration); it refuses otherwise.
 
-    python3 verify_hqc_lb.py cert/HQC-1.cert.json          exit 0 iff the certificate is accepted
-    python3 verify_hqc_lb.py --selftest                     quick tests of the building blocks
-    python3 verify_hqc_lb.py --build HQC-1 config.json out.json [vectors.json]
+    python3 -I verify_hqc_lb.py cert/HQC-1.cert.json       exit 0 iff the certificate is accepted
+    python3 -I verify_hqc_lb.py --selftest                  quick tests of the building blocks
+    python3 -I verify_hqc_lb.py --build HQC-1 config.json out.json [vectors.json]
                                                             builder mode (same code, writes a certificate)
 
-The verifier RECOMPUTES every number it accepts from the parameter tuple, the message and the
-configuration; the certificate is only compared against the recomputation.
+The verifier RECOMPUTES every field of results from the parameter tuple, the message and the
+configuration; the certificate is only compared against the recomputation.  A certificate must have
+exactly the fields the builder writes, with the same JSON types; the fields date and info are a
+record of the build and are not checked.
 
 --------------------------------------------------------------------------------------------------
 THE SENTENCE THAT IS CHECKED
@@ -65,6 +71,10 @@ WHY EVERY STEP IS A LOWER BOUND
 usage: see the top of this docstring.  Run time is printed at the end.
 """
 import sys
+
+if __name__ == "__main__" and (not sys.flags.isolated or sys.flags.optimize):
+    sys.stderr.write("verify_hqc_lb.py: run it as  python3 -I verify_hqc_lb.py ...  (isolated mode, without -O); README section 2\n")
+    sys.exit(2)
 import json
 import time
 import hashlib
@@ -354,9 +364,9 @@ def check_code_facts(mult, trials=160, seed=20261111):
         ntie_only += (tie_lost and not beat)
         ntie_won += (tie_won and not beat and not tie_lost)
         mism += (fail_port != fail_event)
-    ok &= check("decoder: port agrees with events", mism == 0,
-                "%d random blocks (mult %d): %d wrong (%d only through a lost tie), %d right with a tie won, %d mismatches" % (
-                    trials, mult, nfail, ntie_only, ntie_won, mism))
+    ok &= check("decoder: port agrees with events", mism == 0 and ntie_only + ntie_won > 0,
+                "%d random blocks (mult %d): %d wrong (%d only through a lost tie), %d right with a tie won, %d mismatches; "
+                "at least one block is decided by a tie" % (trials, mult, nfail, ntie_only, ntie_won, mism))
     # constructed exact two-way ties: smallest index wins
     def tie_word(sent, other):
         # flip h positions inside supp(c_sent xor c_other): equidistant from both
@@ -369,9 +379,18 @@ def check_code_facts(mult, trials=160, seed=20261111):
                     word[16 * c + x // 8] ^= 1 << (7 - (x % 8))
                     need -= 1
         return word
-    t_ok = (drm_decode_block(tie_word(0x7F, 0x00), mult) == 0x00 and drm_decode_block(tie_word(0x00, 0x7F), mult) == 0x00
-            and drm_decode_block(tie_word(0x40, 0x3F), mult) == 0x3F and drm_decode_block(tie_word(0x3F, 0x40), mult) == 0x3F)
-    ok &= check("decoder: smallest index wins a tie", t_ok, "constructed two-way ties, mult %d" % mult)
+    def tie_decoded_to_smaller(sent, other):
+        # the word must be an exact two-way tie (exactly these two codewords nearest), and decode to the smaller index
+        hc = hadamard(expand_and_sum(tie_word(sent, other), mult), mult)
+        top = max(abs(v) for v in hc)
+        two_way = [i for i in range(128) if abs(hc[i]) == top] == sorted((sent, other)) and hc[sent] < 0 and hc[other] < 0
+        return two_way and find_peaks(hc) == min(sent, other)
+    # offset 0x7F (bit 6 decides), and offsets below 64 inside each half of the index range (0x00..0x3F, 0x40..0x7F),
+    # where a scan in another order would give a different answer
+    tie_pairs = [(0x00, 0x7F), (0x3F, 0x40), (0x00, 0x01), (0x7E, 0x7F), (0x40, 0x41), (0x00, 0x3F)]
+    t_ok = all(tie_decoded_to_smaller(s, o) and tie_decoded_to_smaller(o, s) for s, o in tie_pairs)
+    ok &= check("decoder: smallest index wins a tie", t_ok, "constructed exact two-way ties, each sent both ways, at offsets "
+                "0x7F, 0x01 (in both halves) and 0x3F, mult %d" % mult)
     return ok
 
 
@@ -1115,10 +1134,31 @@ FLOAT_KEYS = [("dp", "R_sum_log2"), ("phi0", "max_log2"), ("eq8", "Dn_lo_log2"),
               ("L", "log2"), ("L", "margin_bits")]
 
 
+TOP_KEYS = {"schema", "what", "specification", "date", "set", "params", "claim_log2", "message_hex", "config", "results", "info"}
+PARAM_KEYS = ("n", "n1", "k1", "t1", "mult", "w", "wr", "we")
+
+
 def getpath(dct, path):
     for k in path:
         dct = dct[k]
     return dct
+
+
+def leaf_paths(dct, prefix=()):
+    """the paths to the values of a nested dictionary other than non-empty dictionaries (a list is one value, and
+       so is an empty dictionary, so that an added {} is seen)"""
+    out = set()
+    for k, v in dct.items():
+        if isinstance(v, dict) and v:
+            out |= leaf_paths(v, prefix + (k,))
+        else:
+            out.add(prefix + (k,))
+    return out
+
+
+def same_json(a, b):
+    """equal as JSON values, with the same types (1 and true, 1152 and 1152.0 differ)"""
+    return json.dumps(a, sort_keys=True) == json.dumps(b, sort_keys=True)
 
 
 def verify(path):
@@ -1132,9 +1172,19 @@ def verify(path):
         return finish(False, t0)
 
 
+def no_duplicate_keys(pairs):
+    keys = [k for k, v in pairs]
+    if len(keys) != len(set(keys)):
+        raise ValueError("a JSON object of the certificate repeats a key")
+    return dict(pairs)
+
+
 def verify_inner(path, t0):
     with open(path) as f:
-        cert = json.load(f)
+        cert = json.load(f, object_pairs_hook=no_duplicate_keys)
+    if not check("fields: exactly the builder's", isinstance(cert, dict) and set(cert) == TOP_KEYS,
+                 "top level: %s" % ", ".join(sorted(TOP_KEYS))):
+        return finish(False, t0)
     check("schema", cert.get("schema") == SCHEMA, str(cert.get("schema")))
     check("descriptive fields", cert.get("what") == WHAT and cert.get("specification") == SPECIFICATION, SPECIFICATION)
     setname = cert.get("set")
@@ -1142,20 +1192,29 @@ def verify_inner(path, t0):
         return finish(False, t0)
     S = SPEC[setname]
     cp = cert.get("params")
-    check("parameters equal the specification's",
-          isinstance(cp, dict) and len(cp) == 8 and all(cp.get(k) == S[k] for k in ("n", "n1", "k1", "t1", "mult", "w", "wr", "we")),
-          "Tables 6, 7, 8 of v5.1: %s" % json.dumps({k: S[k] for k in ("n", "n1", "k1", "t1", "mult", "w", "wr", "we")}, sort_keys=True))
+    check("parameters equal the program's transcription of the specification",
+          isinstance(cp, dict) and set(cp) == set(PARAM_KEYS) and all(type(cp[k]) is int and cp[k] == S[k] for k in PARAM_KEYS),
+          "Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal "
+          "the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: %s" % json.dumps({k: S[k] for k in PARAM_KEYS}, sort_keys=True))
     claim = S["claim_log2"]
-    check("claim equals Table 8", cert.get("claim_log2") == claim, "DFR < 2^%d" % claim)
+    check("claim equals Table 8", type(cert.get("claim_log2")) is int and cert.get("claim_log2") == claim, "DFR < 2^%d" % claim)
+    res_fields = cert.get("results")
+    check("results: exactly the builder's %d fields" % (len(EXACT_KEYS) + len(FLOAT_KEYS)),
+          isinstance(res_fields, dict) and leaf_paths(res_fields) == set(EXACT_KEYS) | set(FLOAT_KEYS),
+          "%d compared exactly, with their JSON types; %d floating-point fields to within max(1e-10, 1e-12 x |value|)" % (len(EXACT_KEYS), len(FLOAT_KEYS)))
     cfg = cert.get("config")
     msg_hex = cert.get("message_hex")
     try:
-        cfg_ok = (isinstance(cfg, dict) and isinstance(msg_hex, str) and
-                  all(isinstance(cfg[k], int) and cfg[k] > 0 for k in ("P_dp", "c_shift", "Q", "Q_hg", "QF", "P_phi", "KS")) and
-                  cfg["P_dp"] % 8 == 0 and len(cfg["tilt"]) == 2 and len(cfg["block_window"]) == 2 and len(cfg["u_window"]) == 2 and
-                  len(cfg["m_window"]) == 2 and all(isinstance(cfg["dp_window"][k], int) for k in ("delta", "Kb", "H0", "sig2")) and
-                  all(isinstance(cfg["c_centre"][k], int) for k in ("c0", "sigma0", "num", "den", "half")) and cfg["c_centre"]["den"] > 0 and
+        def int_list(v, k):
+            return isinstance(v, list) and len(v) == k and all(type(x) is int for x in v)
+        cfg_ok = (isinstance(cfg, dict) and type(msg_hex) is str and
                   set(cfg) == {"P_dp", "c_shift", "tilt", "block_window", "u_window", "dp_window", "Q", "Q_hg", "QF", "P_phi", "KS", "m_window", "c_centre"} and
+                  all(type(cfg[k]) is int and cfg[k] > 0 for k in ("P_dp", "c_shift", "Q", "Q_hg", "QF", "P_phi", "KS")) and
+                  cfg["P_dp"] % 8 == 0 and all(int_list(cfg[k], 2) for k in ("tilt", "block_window", "u_window", "m_window")) and
+                  isinstance(cfg["dp_window"], dict) and set(cfg["dp_window"]) == {"delta", "Kb", "H0", "sig2"} and
+                  all(type(x) is int for x in cfg["dp_window"].values()) and
+                  isinstance(cfg["c_centre"], dict) and set(cfg["c_centre"]) == {"c0", "sigma0", "num", "den", "half"} and
+                  all(type(x) is int for x in cfg["c_centre"].values()) and cfg["c_centre"]["den"] > 0 and
                   64 <= cfg["P_dp"] <= 1024 and 64 <= cfg["Q"] <= 1024 and 64 <= cfg["Q_hg"] <= 1024 and 64 <= cfg["QF"] <= 1024 and
                   64 <= cfg["P_phi"] <= 2048 and cfg["c_shift"] <= 16 and cfg["KS"] <= 100000)
     except Exception:
@@ -1185,14 +1244,15 @@ def verify_inner(path, t0):
             theirs = getpath(cert["results"], path_)
         except Exception:
             theirs = None
-        check("cert == recomputed: " + ".".join(path_), theirs == getpath(mine, path_))
+        check("cert == recomputed: " + ".".join(path_), same_json(theirs, getpath(mine, path_)))
     for path_ in FLOAT_KEYS:
         try:
-            theirs = float(getpath(cert["results"], path_))
+            theirs = getpath(cert["results"], path_)
         except Exception:
             theirs = None
         m = getpath(mine, path_)
-        check("cert ~ recomputed: " + ".".join(path_), theirs is not None and abs(theirs - m) <= 1e-9 * max(1.0, abs(m)), "%.9f" % m)
+        check("cert ~ recomputed: " + ".".join(path_), type(theirs) is float and abs(theirs - m) <= max(1e-10, 1e-12 * abs(m)),
+              "%.12f, to within max(1e-10, 1e-12 x |value|)" % m)
     Lnum, Lden = res["L_num"], res["L_den_log2"]
     decided = Lnum > (1 << (Lden + claim))
     check("L > 2^claim (exact integers)", decided, "L = L_num / 2^%d = 2^%.6f ; claim 2^%d ; margin %+.6f bits" % (Lden, l2(Lnum, Lden), claim, l2(Lnum, Lden) - claim))

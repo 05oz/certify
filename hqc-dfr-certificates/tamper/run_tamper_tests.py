@@ -5,14 +5,23 @@ Tamper tests for verify_hqc_lb.py (standard library only).
 Each case changes ONE field of a valid certificate and runs the verifier on the changed file.
 The verifier must REJECT every changed certificate (exit code 1) and ACCEPT the unchanged one (exit code 0).
 
-    python3 tamper/run_tamper_tests.py            HQC-1 cases (about 2 minutes)
-    python3 tamper/run_tamper_tests.py --hqc5     adds three HQC-5 cases (several more minutes)
+    python3 -I tamper/run_tamper_tests.py         HQC-1 cases (about a minute)
+    python3 -I tamper/run_tamper_tests.py --hqc5  adds three HQC-5 cases (about a minute more)
+
+The verifier is started as a separate process with python -I, so no file next to it can stand in for a module it
+imports. It refuses to run without -I or under -O. Eight HQC-1 cases were added for version 0.21.1: five change no
+number but add a field or change a type, one moves a floating-point field by 1e-7, and two change the form of the
+configuration (a key added to c_centre; c_shift written as true).
 
 Writes tamper/cases/*.json (the changed certificates) and tamper/tamper_tests.log.
 Exit code 0 iff every case behaved as required.
 """
-import os
 import sys
+
+if __name__ == "__main__" and (not sys.flags.isolated or sys.flags.optimize):
+    sys.stderr.write("run_tamper_tests.py: run it as  python3 -I tamper/run_tamper_tests.py --hqc5  (isolated mode, without -O); README section 2\n")
+    sys.exit(2)
+import os
 import json
 import copy
 import time
@@ -95,12 +104,28 @@ def cases_for(name, cert):
     add("config_tilt", "config.tilt: [11, 5] -> [12, 5]", lambda c: setp(c, ("config", "tilt"), [12, 5]))
     add("config_tilt_invalid", "config.tilt: [11, 5] -> [32, 5] (reference probability 1, not allowed)", lambda c: setp(c, ("config", "tilt"), [32, 5]))
     add("schema", "schema string changed", lambda c: setp(c, ("schema",), c["schema"] + "x"))
+    add("results_extra_field", "results.L.upper_bound_log2 = -100.0 added (a field the builder does not write)",
+        lambda c: setp(c, ("results", "L", "upper_bound_log2"), -100.0))
+    add("top_extra_field", "a top-level field statement added (a field the builder does not write)",
+        lambda c: setp(c, ("statement",), "L > 2^-100"))
+    add("type_den_log2", "results.L.den_log2: %d -> %d.0 (same value, a float)" % (cert["results"]["L"]["den_log2"], cert["results"]["L"]["den_log2"]),
+        lambda c: setp(c, ("results", "L", "den_log2"), float(c["results"]["L"]["den_log2"])))
+    add("type_exceeds_claim", "results.L.exceeds_claim: true -> 1 (equal in Python, not the same JSON type)",
+        lambda c: setp(c, ("results", "L", "exceeds_claim"), 1))
+    add("type_param_w", "params.w: %d -> %d.0 (same value, a float)" % (cert["params"]["w"], cert["params"]["w"]),
+        lambda c: setp(c, ("params", "w"), float(c["params"]["w"])))
+    add("float_L_log2", "results.L.log2 moved by +1e-7 (inside the relative 1e-9 that v0.21.0 allowed)",
+        lambda c: setp(c, ("results", "L", "log2"), c["results"]["L"]["log2"] + 1e-7))
+    add("config_extra_key", "config.c_centre.L_log2 = -100 added (a key the builder does not write)",
+        lambda c: setp(c, ("config", "c_centre", "L_log2"), -100))
+    add("config_bool", "config.c_shift: %d -> true (a boolean where an integer is required)" % cert["config"]["c_shift"],
+        lambda c: setp(c, ("config", "c_shift"), True))
     return out
 
 
 def run(path):
     t0 = time.perf_counter()
-    r = subprocess.run([sys.executable, VERIFIER, path], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True)
+    r = subprocess.run([sys.executable, "-I", VERIFIER, path], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True)
     fails = [ln.strip() for ln in r.stdout.splitlines() if ln.strip().startswith("[FAIL]")]
     last = [ln for ln in r.stdout.splitlines() if ln.startswith("CERTIFICATE")]
     return r.returncode, fails, (last[-1] if last else "(no verdict line)"), time.perf_counter() - t0

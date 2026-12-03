@@ -26,7 +26,8 @@ message: >-
   codes of base graph 1, a check of arXiv:2607.04716) v0.20.0
   doi:10.5281/zenodo.24737984; Part Q (HQC v5.1 for fixed messages: the tie
   rule of its inner decoder, and a certified lower bound in Model 2 on the
-  probability that more than t1 inner blocks fail) v0.21.0 (this release).
+  probability that more than t1 inner blocks fail) v0.21.0
+  doi:10.5281/zenodo.24763552, corrected in v0.21.1 (this release).
   Correction rounds: v0.14.0
   doi:10.5281/zenodo.21922469; v0.15.0 doi:10.5281/zenodo.21933031;
   v0.18.0 doi:10.5281/zenodo.24547538.
@@ -139,9 +140,12 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24737984"
     description: "Part P, v0.20.0: minimum distances of 5G NR LDPC codes of base graph 1, a check of arXiv:2607.04716"
+  - type: doi
+    value: "10.5281/zenodo.24763552"
+    description: "Part Q, v0.21.0: HQC v5.1 for fixed messages, the tie rule of its inner decoder, and a certified lower bound in Model 2 on more than t1 inner-block failures"
 repository-code: "https://github.com/05oz/certify"
-date-released: "2026-12-02"
-version: "0.21.0"  # Part Q: HQC v5.1, fixed messages, a certified lower bound in Model 2 on more than t1 inner-block failures
+date-released: "2026-12-03"
+version: "0.21.1"  # Part Q corrected: the checks of its HQC v5.1 certificates hardened and six statements corrected
 license: Apache-2.0
 keywords:
   - Jacobian conjecture

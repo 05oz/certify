@@ -6,20 +6,31 @@ the two messages that the note uses. HQC specification Version 5.1 (2026/11/09),
 Python standard library only. Exact integer and rational arithmetic; the random words of check D come from a
 seeded generator. No network, no files written.
 
-    python3 tie_rule_check.py            exit 0 iff every check passes (a few seconds)
+    python3 -I tie_rule_check.py         exit 0 iff every check passes (a few seconds)
 
-Written on 2026-11-17 for this folder, from the pseudocode and the tables of the specification. It does not
-import verify_hqc_lb.py. Both programs port the same pseudocode and copy the same generator matrix, so some lines
-read alike (the rows of the matrix, and FindPeaks with the specification's own variable names); the Reed-Solomon
-encoder here works by polynomial division, not by the LFSR of RS.Encode. It does not check the lower bound L;
-verify_hqc_lb.py does that. The only things it reads from this folder are the fields params, claim_log2,
-message_hex and results.rs_codeword_hex of the two certificates, which it compares with its own values.
+It refuses to run without -I or under -O.
+
+Written on 2026-11-17 for this folder, from the pseudocode and the tables of the specification; checks A and T
+added for version 0.21.1. It does not import verify_hqc_lb.py. Both programs port the same pseudocode
+and copy the same generator matrix, so some lines read alike (the rows of the matrix, and FindPeaks with the
+specification's own variable names); the Reed-Solomon encoder here works by polynomial division, not by the LFSR of
+RS.Encode. It does not check the lower bound L; verify_hqc_lb.py does that. The only things it reads from this folder
+are the fields params, claim_log2, message_hex and results.rs_codeword_hex of the two certificates, which it compares
+with its own values.
 
 Checks (the labels are printed with each result):
   G  The field GF(2^8) with X^8 + X^4 + X^3 + X + 1, and alpha = 0x03 of order 255. The generator polynomials
      printed in Section 3.5.2 for HQC-1 and HQC-5 equal (X + alpha)(X + alpha^2) ... (X + alpha^(2 t1)).
   P  The parameters (n, n1, k1, t1, multiplicity, w, wr, we) of Tables 6, 7, 8 and the exponents of the DFR
      column of Table 8, as transcribed here, equal those in the two certificates.
+  A  The parameters against numbers the specification derives from them, not only against a second transcription:
+     n is the smallest prime above n1 x 128 x multiplicity for which 2 is primitive (Section 2 calls a prime n
+     primitive when (X^n - 1)/(X - 1) is irreducible over F2, that is when 2 has order n - 1 modulo n; Section 4.1
+     takes the smallest such n above n1 n2'); and p* of Proposition 6.1.2 (Equation (2), with p~ of Proposition
+     6.1.1), computed exactly from n, w, wr, we, gives the Model 1 mean n1 n2' p* and variance n1 n2' p* (1 - p*)
+     printed in Table 15 for HQC-1 and HQC-5, and the p* = 0.3449 of Table 12 for HQC-1. The comparisons are exact:
+     each rational value must lie within half a unit of the last printed digit. A change of one unit in w, wr or we,
+     or in wr and we together, moves the Model 1 mean enough to fail the check.
   R  The Reed-Solomon codewords of the two messages, computed by polynomial division (Section 3.5.2, "Encoding RS
      codes"; not the LFSR of RS.Encode): the message occupies the last k1 positions, all 2 t1 syndromes are zero,
      the codeword equals results.rs_codeword_hex of the certificate, and the smallest low-7-bit value over the n1
@@ -32,9 +43,16 @@ Checks (the labels are printed with each result):
      computed directly (c_i is the codeword of the byte i, d = 64 x multiplicity); and one error pattern e makes
      the codeword sent and exactly one other codeword nearest, and the same e is decoded correctly when 0x00 is
      sent and to 0x00 when 0x7F is sent.
+  T  The tie rule at every offset, not only between a and a xor 0x7F: for two low-7-bit values s != o, flipping
+     the first d/2 positions (in block order) where the codewords of s and o differ gives a word that is an exact
+     two-way tie (the codewords of s and o are the only nearest ones), and the port decodes it to min(s, o). At
+     multiplicity 3 for every ordered pair (16256 words, the two-way property read from the Hadamard output that
+     check D ties to distances); at multiplicity 5 for designed pairs with offsets 0x7F, 0x40, 0x3F, 0x01 in both
+     halves of the index range, with the two-way property from distances computed directly.
   K  For every a in 0..127, exactly a of the 127 values k in 1..127 satisfy (a xor k) < a.
-  L  Lemma 1 of the note, by enumeration of every error pattern on the small codes RM(1,2) x3, RM(1,2) x4,
-     RM(1,3) x2 and RM(1,4) x1, at every weight j with d/2 <= j < d: conditional on the codeword sent and
+  L  The analogue of Lemma 1 of the note for a decoder written here that keeps the first strict maximum, as
+     FindPeaks does (the ported decoder runs on 128 positions only), by enumeration of every error pattern on the
+     small codes RM(1,2) x3, RM(1,2) x4, RM(1,3) x2 and RM(1,4) x1, at every weight j with d/2 <= j < d: conditional on the codeword sent and
      exactly one other codeword being nearest, the index offset k of the other codeword takes every nonzero
      value equally often, the decoder with the smallest-index rule is wrong exactly when (a xor k) < a, and so
      it is wrong for exactly the fraction a / (2^m - 1) of these patterns, for every low-index value a.
@@ -45,12 +63,17 @@ Checks (the labels are printed with each result):
      last t1 + 1 blocks and no error elsewhere makes exactly t1 + 1 blocks decode wrongly when the HQC-1 (or
      HQC-5) message of the certificate is sent, and no block when the all-zero message is sent.
 """
+import sys
+
+if __name__ == "__main__" and (not sys.flags.isolated or sys.flags.optimize):
+    sys.stderr.write("tie_rule_check.py: run it as  python3 -I tie_rule_check.py  (isolated mode, without -O); README section 2\n")
+    sys.exit(2)
 import json
 import os
 import random
-import sys
 import time
 from fractions import Fraction
+from math import comb
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESULTS = []
@@ -82,6 +105,11 @@ G_PRINTED = {
               103, 184, 209, 218, 244, 181, 122, 10, 25, 138, 216, 182, 225, 145, 100, 244, 5, 142, 213, 238, 15,
               150, 59, 28, 244, 222, 252, 85, 125, 59, 52, 215, 180, 34, 173, 208, 1],
 }
+TABLE15_MODEL1 = {                     # Table 15, rows "Model 1": mean and variance of the truncated error weight
+    "HQC-1": ("6092.9", "3991.3"),
+    "HQC-5": ("21598.5", "13499.6"),
+}
+TABLE12_PSTAR = ("HQC-1", "0.3449")    # Table 12: p* for HQC-1
 RM_GENERATOR = [                       # rm_generator_matrix, Section 3.5.3, one row per line, 16 bytes each
     [0xFF] * 16,
     [0x00] * 8 + [0xFF] * 8,
@@ -235,6 +263,42 @@ def tie_pattern(multiplicity):
     return support[len(support) - half:]
 
 
+def tie_pattern_between(bits_s, bits_o, multiplicity):
+    """the first d/2 positions, in block order, where two codewords (given as bit lists) differ"""
+    differ = [p for p in range(len(bits_s)) if bits_s[p] != bits_o[p]]
+    return differ[:32 * multiplicity]
+
+
+def is_prime(p):
+    if p < 2:
+        return False
+    i = 2
+    while i * i <= p:
+        if p % i == 0:
+            return False
+        i += 1
+    return True
+
+
+def prime_factors(m):
+    out = []
+    i = 2
+    while i * i <= m:
+        if m % i == 0:
+            out.append(i)
+            while m % i == 0:
+                m //= i
+        i += 1
+    if m > 1:
+        out.append(m)
+    return out
+
+
+def two_is_primitive(p):
+    """2 has order p - 1 modulo the prime p"""
+    return all(pow(2, (p - 1) // q, p) != 1 for q in prime_factors(p - 1))
+
+
 # ------------------------------------------------------------------------------------------------------------------
 # Checks
 # ------------------------------------------------------------------------------------------------------------------
@@ -280,6 +344,74 @@ def check_parameters_and_codewords():
                                                            sum(1 for v in low7 if v >= 64), n1))
         codewords[name] = c
     return codewords
+
+
+def check_parameter_anchors():
+    pstar_of = {}
+    for name in ("HQC-1", "HQC-5"):
+        n, n1, k1, t1, mult, w, wr, we = TABLES[name][:8]
+        N = n1 * 128 * mult                                   # n1 n2'
+        p = N + 1
+        while not (is_prime(p) and two_is_primitive(p)):
+            p += 1
+        report("A", p == n, "%s: the smallest prime above n1 n2' = %d for which 2 is primitive is %d; n = %d"
+               % (name, N, p, n))
+        # Proposition 6.1.1: p~ = (1 / (C(n,w) C(n,wr))) x sum over odd l of C(n,l) C(n-l,w-l) C(n-w,wr-l)
+        total = sum(comb(n, l) * comb(n - l, w - l) * comb(n - w, wr - l) for l in range(1, min(w, wr) + 1, 2))
+        pt = Fraction(total, comb(n, w) * comb(n, wr))
+        # Proposition 6.1.2, Equation (2)
+        ps = 2 * pt * (1 - pt) * (1 - Fraction(we, n)) + ((1 - pt) ** 2 + pt ** 2) * Fraction(we, n)
+        pstar_of[name] = ps
+        mean, var = N * ps, N * ps * (1 - ps)
+        printed_mean, printed_var = TABLE15_MODEL1[name]
+        ok = abs(mean - Fraction(printed_mean)) <= Fraction(1, 20) and abs(var - Fraction(printed_var)) <= Fraction(1, 20)
+        report("A", ok, "%s: Model 1 mean n1 n2' p* = %.3f and variance n1 n2' p* (1 - p*) = %.3f lie within 0.05 of "
+               "%s and %s, as printed in Table 15 (w = %d, wr = we = %d)"
+               % (name, float(mean), float(var), printed_mean, printed_var, w, wr))
+    name, printed = TABLE12_PSTAR
+    report("A", abs(pstar_of[name] - Fraction(printed)) <= Fraction(1, 20000), "%s: p* = %.6f lies within 0.00005 of %s, "
+           "as printed in Table 12" % (name, float(pstar_of[name]), printed))
+
+
+def check_ties_at_every_offset():
+    mult = 3
+    words = [drm_encode_block(i, mult) for i in range(128)]
+    bits = [block_bits(word) for word in words]
+    two_way = 0
+    not_two_way = 0
+    wrong = 0
+    for s in range(128):
+        for o in range(128):
+            if o == s:
+                continue
+            y = flip(words[s], tie_pattern_between(bits[s], bits[o], mult))
+            h = hadamard(expand_and_sum(y, mult), mult)
+            top = max(abs(v) for v in h)
+            if [i for i in range(128) if abs(h[i]) == top] != sorted((s, o)) or h[s] >= 0 or h[o] >= 0:
+                not_two_way += 1
+                continue
+            two_way += 1
+            if find_peaks(h) != min(s, o):
+                wrong += 1
+    report("T", two_way == 128 * 127 and wrong == 0,
+           "multiplicity 3, every ordered pair (s, o) of distinct low-7-bit values, s sent: %d exact two-way ties, %d "
+           "constructions not two-way, %d decoded to other than min(s, o)" % (two_way, not_two_way, wrong))
+    mult = 5
+    all_bits = [block_bits(drm_encode_block(b, mult)) for b in range(256)]
+    designed = [(0x00, 0x7F), (0x3F, 0x40), (0x00, 0x40), (0x3F, 0x7F), (0x00, 0x3F), (0x40, 0x7F),
+                (0x00, 0x01), (0x3E, 0x3F), (0x40, 0x41), (0x7E, 0x7F)]
+    ok = True
+    for s, o in designed:
+        for sent, other in ((s, o), (o, s)):
+            y = flip(drm_encode_block(sent, mult), tie_pattern_between(all_bits[sent], all_bits[other], mult))
+            ybits = block_bits(y)
+            dist = [sum(1 for u, v in zip(ybits, all_bits[b]) if u != v) for b in range(256)]
+            nearest = [b for b in range(256) if dist[b] == min(dist)]
+            if nearest != sorted((s, o)) or drm_decode_block(y, mult) != min(s, o):
+                ok = False
+    report("T", ok, "multiplicity 5, %d designed pairs, each sent both ways (offsets 0x7F, 0x40, 0x3F and 0x01, in "
+           "both halves of the index range): exact two-way ties by direct distances to all 256 codewords, each "
+           "decoded to the smaller index" % len(designed))
 
 
 def check_decoder_port():
@@ -417,7 +549,9 @@ def main():
     print("python %s" % sys.version.split()[0])
     check_field_and_generators()
     codewords = check_parameters_and_codewords()
+    check_parameter_anchors()
     check_decoder_port()
+    check_ties_at_every_offset()
     check_count()
     for m, mult in ((2, 3), (2, 4), (3, 2), (4, 1)):
         lemma_on_small_code(m, mult)
