@@ -1,8 +1,8 @@
 {
-  "title": "Certify v0.21.1: Part Q, corrected: HQC v5.1 for fixed messages: the tie rule of its inner decoder, and a certified lower bound in Model 2 on the probability that more than t1 inner blocks fail",
-  "description": "This release corrects Part Q (v0.21.0, doi:10.5281/zenodo.24763552). A review of the released files by Claude Mythos 5.2 (Anthropic) found nothing that moves the numbers, but found that the checks anchored less than they appeared to and that six statements of the note, its README and its verifier said more than the code did. A separate check tested each finding against the code before any change, confirming the defects and refuting three of the doubts, and the same model reviewed the corrections before their release. Changed: check_all.py requires SHA256SUMS to list exactly the nine hashed files, refuses other importable Python modules in the folder, checks the published messages, numerators and decimals, and runs the two programs from the bytes it hashed; all programs refuse to run without python -I or under -O; check_all.sh runs check_all.py; the verifier requires exactly the builder's fields, configuration keys and JSON types, rejects repeated JSON keys, compares its floating-point fields to within max(1e-10, 1e-12 |value|), and tests the tie rule at offsets below 64; tie_rule_check.py checks the parameters against values the specification derives from them (its rule for n, Tables 12 and 15) and the tie rule on a constructed two-way tie for every ordered pair of distinct low 7 bits at multiplicity 3; the tamper battery has 31 cases. In the note, the sentences on the check of Lemma 1 and on transcription errors are corrected. After v0.21.0 the HQC decoder audit of pq-verify (N. C. Maino, October 2026) was found: it had run the HQC team's reference decoder on tied blocks, and its source states in general form a fact of section 3 of the note; the note now cites it, with the reports on the team's optimized decoder. The certificates and the numbers are unchanged: for the HQC-1 message, L >= 8.9943e-39 > 2^-127, and for the HQC-5 message, L >= 1.1808e-77 > 2^-256, certified lower bounds in Model 2 of the HQC specification, Version 5.1, on the probability that more than t1 inner blocks fail. They concern more than t1 inner-block failures, not decryption failure itself, and do not show that delta exceeds the Table 8 values; no attack is claimed. So far the verifier has run on one machine only. Computations carried out with Claude (Anthropic), directed by the author.",
+  "title": "Certify v0.22.0: Part R, the dimer singlet state of the spin-1/2 Shastry-Sutherland model is a ground state for J'/J <= 1217/2000",
+  "description": "<p>Part R of Certify. The dimer singlet state of the spin-1/2 Shastry-Sutherland model is a ground state for 0 ≤ J'/J ≤ 1217/2000 = 0.6085 on every even L × L torus with L ≥ 12, and for 0 ≤ J'/J ≤ 3/5 with L ≥ 10. On the infinite lattice the same ranges hold as a decomposition into local positive terms that annihilate the dimer state.</p><p>Both certificates (exact rational, for clusters of 16 and 14 spins) pass two separately written exact checkers on the author's machine and, on 2026-12-03, on a GitHub-hosted runner. On a second runner the first checker was run on the 14-spin certificate only.</p><p>A rigorous or certified lower bound above 0.5914 (Löw and Müller-Hartmann, 2002) was not found in the sources read, as of 2026-12-03.</p><p>Review: the mathematics reviewer the protocol asks for was not available. Claude Mythos reviewed instead (a self-review), in two rounds on 2026-12-03, both returning FIX; neither faulted the theorem, the proof or a certified number. No independent mathematics review has been made.</p><p>Not claimed: the transition point, uniqueness of the ground state, other tori, or anything about SrCu2(BO3)2.</p><p>Replay: Section 4 of the note, from ssm/.</p>",
   "upload_type": "software",
-  "publication_date": "2026-12-03",
+  "publication_date": "2026-12-04",
   "creators": [
     {
       "name": "Kirtchakov, Daniel",
@@ -13,12 +13,11 @@
   "license": "Apache-2.0",
   "keywords": [
     "certified computation",
-    "HQC",
-    "post-quantum cryptography",
-    "decryption failure rate",
-    "delta-correctness",
-    "Reed-Muller code",
-    "Reed-Solomon code",
+    "Shastry-Sutherland model",
+    "dimer ground state",
+    "Anderson lower bound",
+    "frustrated quantum magnet",
+    "exact rational arithmetic",
     "machine-checked mathematics"
   ]
 }

@@ -2,7 +2,7 @@
 
 This file states exactly who did what, when, what this repository claims as new, how each claim is verified, and what is not claimed. It is written to be checkable: every date below is either a public timestamp controlled by someone else, or a claim of ours whose external timestamp begins only when this repository is first pushed publicly or deposited with a DOI.
 
-The repository now carries **seventeen parts**, A through Q (v0.1.0 through v0.21.1, with the correction rounds v0.14.0, v0.15.0, v0.17.0, v0.18.0 and v0.21.1; the parts index is in README.md). This file documents the provenance of the first four in detail; each later part's provenance is stated in its own paper directory's note and FIXLOG (for Parts N, P and Q also in a `PROVENANCE.md` there), and its dated novelty sweep ships as `SWEEP-RECORD-*.md`; Part O has no FIXLOG or sweep file, and its dated prior-art record is section 6 of `k36/note.md`. Part A (v0.1.0) is the Alpöge–Keller / Dixmier–Poisson material: §§1–4 below. Part B (v0.2.0) is the quantum error-correction certificate corpus: §5 below. Part C (v0.3.0, tournament packing numbers) and Part D (v0.4.0, the [[14,3,5]] automorphism exclusion) were added on 2026-08-05: see §6 below for their release-boundary facts. They share nothing but an author, a method, and a discipline about credit.
+The repository now carries **eighteen parts**, A through R (v0.1.0 through v0.22.0, with the correction rounds v0.14.0, v0.15.0, v0.17.0, v0.18.0 and v0.21.1; the parts index is in README.md). This file documents the provenance of the first four in detail; each later part's provenance is stated in its own paper directory's note and FIXLOG (for Parts N, P and Q also in a `PROVENANCE.md` there), and its dated novelty sweep ships as `SWEEP-RECORD-*.md`; Part O has no FIXLOG or sweep file, and its dated prior-art record is section 6 of `k36/note.md`. Part A (v0.1.0) is the Alpöge–Keller / Dixmier–Poisson material: §§1–4 below. Part B (v0.2.0) is the quantum error-correction certificate corpus: §5 below. Part C (v0.3.0, tournament packing numbers) and Part D (v0.4.0, the [[14,3,5]] automorphism exclusion) were added on 2026-08-05: see §6 below for their release-boundary facts. They share nothing but an author, a method, and a discipline about credit.
 
 ## 1. Timeline
 
@@ -226,3 +226,18 @@ auditing it years from now:
   (UTC): the checks of `hqc-dfr-certificates/` are hardened and six statements are corrected; the certificates
   and the numbers are unchanged. The external timestamp of the corrected text begins at the release of v0.21.1.
 - The specification is not stored in this repository. The part cites it by its address and its SHA-256.
+
+---
+
+## 10. Part R: release-boundary facts (added 2026-12-04)
+
+- Part R (v0.22.0) was built on 2026-11-27 as Part P, v0.20.0, and held. That label went to the 5G NR LDPC note
+  (v0.20.0, 2026-12-02), so the package is released as Part R. Its certificates and scripts are byte-identical to
+  the held build; their SHA-256 are in section 4 of `ssm/note.md`.
+- The external timestamp of every statement in Part R begins at the release of v0.22.0, not at the internal
+  dates in the note.
+- All reviews of the note were made by Claude (Anthropic), which also produced it: Claude Mythos 5.2 reviewed it in
+  two rounds on 2026-12-03 (UTC), with five full reads of the literature, and checked the final text against the
+  second round's findings on 2026-12-04. No independent mathematics review took place.
+- The replay on GitHub-hosted runners (2026-12-03) ran on the held build; the certificates and scripts it checked
+  are the ones released here.

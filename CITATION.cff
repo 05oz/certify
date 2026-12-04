@@ -28,7 +28,8 @@ message: >-
   rule of its inner decoder, and a certified lower bound in Model 2 on the
   probability that more than t1 inner blocks fail) v0.21.0
   doi:10.5281/zenodo.24763552, corrected in v0.21.1
-  doi:10.5281/zenodo.24770244.
+  doi:10.5281/zenodo.24770244; Part R (Shastry-Sutherland dimer ground
+  state for J'/J <= 1217/2000) v0.22.0 (this release).
   Correction rounds: v0.14.0
   doi:10.5281/zenodo.21922469; v0.15.0 doi:10.5281/zenodo.21933031;
   v0.18.0 doi:10.5281/zenodo.24547538.
@@ -49,18 +50,19 @@ message: >-
   {Delta_2 = 0} is an apparent branch locus. No other claim depended on
   it. v0.1.2 supersedes v0.1.0 and v0.1.1 on this point only; see
   paper/ERRATUM-v0.1.2.md and the scripts in scripts/erratum-check/.
-  For Parts B–Q, credit statements are in the README and in each note.
+  For Parts B–R, credit statements are in the README and in each note.
 type: software
 title: >-
   Certify: replayable certificates for machine-checked mathematics,
-  Parts A through Q (algebraic geometry, quantum code distances and
+  Parts A through R (algebraic geometry, quantum code distances and
   logical error rates, tournament and oriented-graph Ramsey results,
   combinatorial designs, an exact MPS eigenstate, Kelmans path packings,
   certified demagnetization tensors and a bound on their asymptotic
   truncation error, certified ZEFOZ brackets, circuit-level distances
   of a colour-code syndrome-extraction circuit, minimum distances of
-  5G NR LDPC codes, and for HQC v5.1 a certified lower bound on the
-  probability that more than t1 inner blocks fail)
+  5G NR LDPC codes, for HQC v5.1 a certified lower bound on the
+  probability that more than t1 inner blocks fail, and the dimer
+  ground state of the Shastry-Sutherland model)
 authors:
   - family-names: Kirtchakov
     given-names: Daniel
@@ -148,8 +150,8 @@ identifiers:
     value: "10.5281/zenodo.24770244"
     description: "Part Q, v0.21.1: correction, the checks of its HQC v5.1 certificates hardened and six statements corrected"
 repository-code: "https://github.com/05oz/certify"
-date-released: "2026-12-03"
-version: "0.21.1"  # Part Q corrected: the checks of its HQC v5.1 certificates hardened and six statements corrected
+date-released: "2026-12-04"
+version: "0.22.0"  # Part R: Shastry-Sutherland dimer ground state for J'/J <= 1217/2000
 license: Apache-2.0
 keywords:
   - Jacobian conjecture

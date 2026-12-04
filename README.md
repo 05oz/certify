@@ -6,7 +6,7 @@ Author: Daniel Kirtchakov (Independent researcher, Half Ounce Research) — dani
 
 > **Part A erratum — v0.1.2 (2026-08-06).** The Theorem D fiber count of the note over the pullback of `{Δ₂ = 0}` was wrong (stated as 2). The correct set-theoretic fiber sizes are **{3, 1, 0}**; over `{Δ₂ = 0}` the fiber has **three distinct** points (an *apparent* branch locus). No other claim depended on it. v0.1.2 supersedes v0.1.0/v0.1.1 on this point only. Details and independent re-verification: [`paper/ERRATUM-v0.1.2.md`](paper/ERRATUM-v0.1.2.md), scripts in [`scripts/erratum-check/`](scripts/erratum-check/).
 
-Seventeen parts, A to Q, live here, sharing a method rather than a subject: **produce an artifact a skeptic can re-check without trusting the tool that made it, then say exactly what still has to be believed.** The two parts that came first are compared in the table below; every part is listed in the parts index further down.
+Eighteen parts, A to R, live here, sharing a method rather than a subject: **produce an artifact a skeptic can re-check without trusting the tool that made it, then say exactly what still has to be believed.** The two parts that came first are compared in the table below; every part is listed in the parts index further down.
 
 | | Part A — Alpöge Keller map (v0.1.2) | Part B — quantum code distances (v0.2.1) |
 |---|---|---|
@@ -26,7 +26,7 @@ Every mathematical claim in either preprint maps to a script whose `assert` stat
 ## Parts index
 
 Dates are the Zenodo publication dates of the records. Each part's folders hold its note (PDF and Markdown, and the LaTeX source for every part but N, P and Q), its
-certificates and its checkers; the dated novelty sweep of each part is the `SWEEP-RECORD-*.md` file at the top level (for Part O, section 6 of `k36/note.md`).
+certificates and its checkers; the dated novelty sweep of each part is the `SWEEP-RECORD-*.md` file at the top level (for Part O, section 6 of `k36/note.md`; for Part R, section 5.4 of `ssm/note.md`).
 
 | Part | Subject | Releases: version, DOI, date | Folders |
 |---|---|---|---|
@@ -47,6 +47,7 @@ certificates and its checkers; the dated novelty sweep of each part is the `SWEE
 | O | An explicit oriented graph gives k(3,6) ≥ 73 (Erdős Problem #112) | v0.19.0, [10.5281/zenodo.24550669](https://doi.org/10.5281/zenodo.24550669), 2026-11-26 | `k36/` |
 | P | Minimum distances of 5G NR LDPC codes of base graph 1, a check of arXiv:2607.04716 | v0.20.0, [10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984), 2026-12-02 | `nr-ldpc-paper/`, `nr-ldpc-certificates/`, `nr-ldpc-scripts/` |
 | Q | HQC v5.1 for fixed messages: a certified lower bound in Model 2 on the probability that more than t1 inner blocks fail | v0.21.0, [10.5281/zenodo.24763552](https://doi.org/10.5281/zenodo.24763552), 2026-12-02; corrected in v0.21.1, [10.5281/zenodo.24770244](https://doi.org/10.5281/zenodo.24770244), 2026-12-03 | `hqc-dfr-paper/`, `hqc-dfr-certificates/` |
+| R | The dimer singlet state of the spin-1/2 Shastry–Sutherland model is a ground state for J'/J ≤ 1217/2000 | v0.22.0 (this release), 2026-12-04 | `ssm/` |
 | Corrections | Correction rounds across the parts, indexed in [CORRECTIONS.md](CORRECTIONS.md) | v0.14.0, [10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), 2026-08-13; v0.15.0, [10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031), 2026-08-14; v0.18.0, [10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538), 2026-11-25 | top level |
 
 Zenodo archived release v0.2.1 twice: [10.5281/zenodo.21832017](https://doi.org/10.5281/zenodo.21832017) is a
@@ -791,6 +792,36 @@ attack is claimed, and HQC-3 is not decided. Paper: [`hqc-dfr-paper/note.pdf`](h
   the decision log.
 - Decision log: [`hqc-dfr-paper/FIXLOG.md`](hqc-dfr-paper/FIXLOG.md).
 
+## Part R: the dimer singlet state of the spin-1/2 Shastry–Sutherland model is a ground state for J'/J ≤ 1217/2000 (v0.22.0)
+
+**α_c ≥ 1217/2000 = 0.6085 on every even torus with L ≥ 12.** The product of dimer singlets is a ground state of the spin-1/2
+Shastry–Sutherland model for 0 ≤ J'/J ≤ 1217/2000 on every even L × L torus with L ≥ 12, and for
+0 ≤ J'/J ≤ 3/5 with L ≥ 10; on the infinite lattice the same ranges hold in the sense of a
+decomposition into local positive terms that annihilate the dimer state. Each bound uses one cluster
+of 16 (or 14) spins and its translates, with weights on pairs of sites that cancel over the
+translates, and an exact integer certificate that the cluster operator is positive semidefinite.
+The largest earlier lower bound found that rests on a proof is 0.5914 (U. Löw and E.
+Müller-Hartmann, J. Low Temp. Phys. 2002), whose cluster energies were computed in floating point;
+numerical estimates of the edge run from 2/3 on a 16-site torus to about 0.7 (section 5.2 of the
+note). Paper: [`ssm/note.pdf`](ssm/note.pdf), with its Markdown twin [`ssm/note.md`](ssm/note.md).
+
+- **Credit.** Weights on pairs that are not bonds of H, cancelling over the translates, are a freedom of
+  Anderson's construction. Among the sources read, its first explicit statement for Anderson-type cluster
+  bounds is by P. Kránitz and K. Penc (arXiv:2601.07800), and the relaxation viewpoint is in Barthel and
+  Hübener, Baumgratz and Plenio, and Kull, Schuch, Dive and Navascués; an earlier statement in the unread
+  papers listed in section 5.4 of the note is not excluded. Section 5.3 of the note gives the credit in
+  full, and section 5.4 what was searched and read, with dates.
+- **Replay now:** from `ssm/`, the commands of section 4 of the note (`check_ssm.py`: standard-library
+  Python 3; `checker2.py`: Python 3.12 or later, python-flint optional). The 14-spin certificate takes
+  seconds; the 16-spin certificate takes 2 to 7 minutes with `checker2.py` and python-flint, up to 18
+  minutes with Python integers only, and 28 to 65 minutes with `check_ssm.py` (41 minutes in one run over
+  both blocks).
+- **Second machine.** Both checkers were replayed on GitHub-hosted runners on 2026-12-03 (section 4 of the
+  note says which checker ran on which certificate).
+- **Review.** All reviews of the note were made by Claude (Anthropic), which also produced it. No
+  independent mathematics review took place: the argument from the certificate checks to the Theorem has
+  had no reader outside this project.
+
 ## Layout
 
 ```
@@ -947,6 +978,13 @@ hqc-dfr-certificates/  two certificates (cert/HQC-1.cert.json, cert/HQC-5.cert.j
                        + tamper/run_tamper_tests.py (31 one-field tampers)
                        + build/ (the two configurations) + logs/ + SHA256SUMS
 SWEEP-RECORD-HQC-DFR-2026-11-17.md  dated record of what was searched and read
+
+  -- Part R: the dimer singlet state of the Shastry-Sutherland model, J'/J <= 1217/2000 (v0.22.0) --
+ssm/                          note (Markdown, LaTeX, PDF); certificates/ (cert_c7b.json, 14 spins,
+                              alpha* = 3/5; cert_b33m.json, 16 spins, alpha* = 1217/2000;
+                              cert_b32.json, a 12-spin control, not claimed); scripts/
+                              (check_ssm.py, checker2.py, tamper_test.py, tamper2.py, structure.py,
+                              float_crosscheck.py)
 ```
 
 For Part A, the reduction library and the system generators are intentionally not part of this repository; the published claims are the certificates themselves plus the verification scripts, which are self-contained. For Part B, the generating pipeline **is** included (`qec-scripts/certify.py`, `qec_lib.py`, `run_all.sh`) precisely because it is *not* trusted: it can be deleted and every certificate still verifies.
@@ -964,7 +1002,7 @@ The **trusted base is operating-system-independent**: every checker in this repo
 with no OS-specific calls on any default verification path — the one opt-in exception is noted
 below — and verification requires nothing else. **Part A** (`scripts/`) is the one part whose
 checkers need a third-party package — standard library plus SymPy. **The checkers of every other
-part, B through Q, are standard library only.** Checked import-by-import: Part B
+part, B through R, are standard library only**, with one optional engine noted below. Checked import-by-import: Part B
 `qec-scripts/check_witness.py`, `check_lower.py`, `check_duality.py`, `check_prof.py`,
 `verify_manifest.py`; Part C `tt3-scripts/verify_minimizer.py`, `verify_sweep.py`; Part D
 `qec1435-scripts/verify_1435.py`; Part E `cfr-certificates/verify_cfr525.py`; Part F
@@ -978,16 +1016,19 @@ Part K `wedge2-certificates/check_wedge2.py`; Part L `demag-certificates/check_d
 `nr-ldpc-certificates/check_all.py`, `nrcode.py`, `check_facts.py`, `check_words.py`, `check_lists.py`,
 `check_pairs.py`, `check_spectra.py`, `check_logs.py`, `lowweight_search.py`, `restricted_search.py`,
 `lift_check.py`, `bg1tab.py`; Part Q
-`hqc-dfr-certificates/verify_hqc_lb.py`, `tie_rule_check.py`, `check_all.py`. Between
+`hqc-dfr-certificates/verify_hqc_lb.py`, `tie_rule_check.py`, `check_all.py`; Part R
+`ssm/scripts/check_ssm.py`, `checker2.py`, `tamper_test.py`, `tamper2.py`, `structure.py`. Between
 them they import nothing outside the Python standard library (re-confirmed by AST scan over all
 23 files, 2026-08-12; Part N's six on 2026-10-29; Part L's `check_remainder_bound.py` and
-`series_terms.py` on 2026-11-10; Part P's twelve and Part Q's three on 2026-11-17).
+`series_terms.py` on 2026-11-10; Part P's twelve and Part Q's three on 2026-11-17; Part R's five on 2026-11-27), with one optional exception: Part R's `checker2.py` imports python-flint when it is installed and then uses its exact integer matrix products; without it, or with `--engine stdlib`, it computes the same products with Python integers.
 
-Outside Part A, five scripts use third-party packages, and none is in any trusted base. Two are
+Outside Part A, and apart from the optional python-flint engine of Part R's `checker2.py` described
+above, six scripts use third-party packages, and none is in any trusted base. Three are
 auxiliary cross-checks: `mps-certificates/xcheck.py` (numpy), an independent cross-check of Part F's
-stdlib checker, and `zefoz-scripts/anchor_check.py` (mpmath), Part M's independent 60-digit anchor.
+stdlib checker, `zefoz-scripts/anchor_check.py` (mpmath), Part M's independent 60-digit anchor, and
+`ssm/scripts/float_crosscheck.py` (numpy), Part R's floating-point cross-check.
 Three are generators this README already labels untrusted: `qec-scripts/certify.py` and
-`qec-scripts/qec_lib.py` (numpy), and `qec1435-scripts/gen_generic.py` (sympy). Deleting all five
+`qec-scripts/qec_lib.py` (numpy), and `qec1435-scripts/gen_generic.py` (sympy). Deleting all six
 leaves every certified claim verifiable. One further caveat, documented since the Part B audit: the
 only non-portable call anywhere in a checker is the `os.mkfifo` in `check_lower.py`'s **opt-in**
 `--external BINARY` path, which hands LRAT replay to a compiled third-party checker that this
