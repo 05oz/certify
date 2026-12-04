@@ -29,7 +29,7 @@ message: >-
   probability that more than t1 inner blocks fail) v0.21.0
   doi:10.5281/zenodo.24763552, corrected in v0.21.1
   doi:10.5281/zenodo.24770244; Part R (Shastry-Sutherland dimer ground
-  state for J'/J <= 1217/2000) v0.22.0
+  state for 0 <= J'/J <= 1217/2000) v0.22.0
   doi:10.5281/zenodo.24807564.
   Correction rounds: v0.14.0
   doi:10.5281/zenodo.21922469; v0.15.0 doi:10.5281/zenodo.21933031;
@@ -152,10 +152,10 @@ identifiers:
     description: "Part Q, v0.21.1: correction, the checks of its HQC v5.1 certificates hardened and six statements corrected"
   - type: doi
     value: "10.5281/zenodo.24807564"
-    description: "Part R, v0.22.0: the dimer singlet state of the spin-1/2 Shastry-Sutherland model is a ground state for J'/J <= 1217/2000"
+    description: "Part R, v0.22.0: the dimer singlet state of the spin-1/2 Shastry-Sutherland model is a ground state for 0 <= J'/J <= 1217/2000"
 repository-code: "https://github.com/05oz/certify"
 date-released: "2026-12-04"
-version: "0.22.0"  # Part R: Shastry-Sutherland dimer ground state for J'/J <= 1217/2000
+version: "0.22.0"  # Part R: Shastry-Sutherland dimer ground state for 0 <= J'/J <= 1217/2000
 license: Apache-2.0
 keywords:
   - Jacobian conjecture

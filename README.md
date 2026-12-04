@@ -2,7 +2,7 @@
 
 **Archival records (Zenodo):** all versions [doi:10.5281/zenodo.21799111](https://doi.org/10.5281/zenodo.21799111) · Part A (v0.1.x) [doi:10.5281/zenodo.21799112](https://doi.org/10.5281/zenodo.21799112), erratum (v0.1.2) [doi:10.5281/zenodo.21831894](https://doi.org/10.5281/zenodo.21831894) · Part B (v0.2.0) [doi:10.5281/zenodo.21799780](https://doi.org/10.5281/zenodo.21799780), update (v0.2.1) [doi:10.5281/zenodo.21831995](https://doi.org/10.5281/zenodo.21831995) · Part C (v0.3.0) [doi:10.5281/zenodo.21816010](https://doi.org/10.5281/zenodo.21816010) · Part D (v0.4.0) [doi:10.5281/zenodo.21816018](https://doi.org/10.5281/zenodo.21816018) · Part E (v0.5.0) [doi:10.5281/zenodo.21831896](https://doi.org/10.5281/zenodo.21831896) · Part F (v0.6.0) [doi:10.5281/zenodo.21832028](https://doi.org/10.5281/zenodo.21832028) · Part G (v0.7.0) [doi:10.5281/zenodo.21890619](https://doi.org/10.5281/zenodo.21890619) · Part H (v0.8.0) [doi:10.5281/zenodo.21895825](https://doi.org/10.5281/zenodo.21895825) · Part I (v0.9.0) [doi:10.5281/zenodo.21897011](https://doi.org/10.5281/zenodo.21897011) · Part J (v0.10.0) [doi:10.5281/zenodo.21898266](https://doi.org/10.5281/zenodo.21898266) · Part K (v0.11.0) [doi:10.5281/zenodo.21898343](https://doi.org/10.5281/zenodo.21898343) · Part L (v0.12.0) [doi:10.5281/zenodo.21898722](https://doi.org/10.5281/zenodo.21898722) · [erratum v0.12.1: doi:10.5281/zenodo.21910159](https://doi.org/10.5281/zenodo.21910159) · Part M (v0.13.0) [doi:10.5281/zenodo.21898996](https://doi.org/10.5281/zenodo.21898996) · Part N (v0.16.0) [doi:10.5281/zenodo.23792064](https://doi.org/10.5281/zenodo.23792064) · Part L correction and addendum (v0.17.0) [doi:10.5281/zenodo.24123940](https://doi.org/10.5281/zenodo.24123940) · Part O (v0.19.0) [doi:10.5281/zenodo.24550669](https://doi.org/10.5281/zenodo.24550669) · Part P (v0.20.0) [doi:10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984) · Part Q (v0.21.0) [doi:10.5281/zenodo.24763552](https://doi.org/10.5281/zenodo.24763552) · Part R (v0.22.0) [doi:10.5281/zenodo.24807564](https://doi.org/10.5281/zenodo.24807564) · correction rounds v0.14.0 [doi:10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), v0.15.0 [doi:10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031), v0.18.0 [doi:10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538) and v0.21.1 [doi:10.5281/zenodo.24770244](https://doi.org/10.5281/zenodo.24770244) (a correction of Part Q)
 
-Author: Daniel Kirtchakov (Independent researcher, Half Ounce Research) — daniel@halfounce.io. Repository: https://github.com/05oz/certify. Date of this snapshot: 2026-12-03.
+Author: Daniel Kirtchakov (Independent researcher, Half Ounce Research) — daniel@halfounce.io. Repository: https://github.com/05oz/certify. Date of this snapshot: 2026-12-04.
 
 > **Part A erratum — v0.1.2 (2026-08-06).** The Theorem D fiber count of the note over the pullback of `{Δ₂ = 0}` was wrong (stated as 2). The correct set-theoretic fiber sizes are **{3, 1, 0}**; over `{Δ₂ = 0}` the fiber has **three distinct** points (an *apparent* branch locus). No other claim depended on it. v0.1.2 supersedes v0.1.0/v0.1.1 on this point only. Details and independent re-verification: [`paper/ERRATUM-v0.1.2.md`](paper/ERRATUM-v0.1.2.md), scripts in [`scripts/erratum-check/`](scripts/erratum-check/).
 
@@ -47,7 +47,7 @@ certificates and its checkers; the dated novelty sweep of each part is the `SWEE
 | O | An explicit oriented graph gives k(3,6) ≥ 73 (Erdős Problem #112) | v0.19.0, [10.5281/zenodo.24550669](https://doi.org/10.5281/zenodo.24550669), 2026-11-26 | `k36/` |
 | P | Minimum distances of 5G NR LDPC codes of base graph 1, a check of arXiv:2607.04716 | v0.20.0, [10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984), 2026-12-02 | `nr-ldpc-paper/`, `nr-ldpc-certificates/`, `nr-ldpc-scripts/` |
 | Q | HQC v5.1 for fixed messages: a certified lower bound in Model 2 on the probability that more than t1 inner blocks fail | v0.21.0, [10.5281/zenodo.24763552](https://doi.org/10.5281/zenodo.24763552), 2026-12-02; corrected in v0.21.1, [10.5281/zenodo.24770244](https://doi.org/10.5281/zenodo.24770244), 2026-12-03 | `hqc-dfr-paper/`, `hqc-dfr-certificates/` |
-| R | The dimer singlet state of the spin-1/2 Shastry–Sutherland model is a ground state for J'/J ≤ 1217/2000 | v0.22.0, [10.5281/zenodo.24807564](https://doi.org/10.5281/zenodo.24807564), 2026-12-04 | `ssm/` |
+| R | The dimer singlet state of the spin-1/2 Shastry–Sutherland model is a ground state for 0 ≤ J'/J ≤ 1217/2000 | v0.22.0, [10.5281/zenodo.24807564](https://doi.org/10.5281/zenodo.24807564), 2026-12-04 | `ssm/` |
 | Corrections | Correction rounds across the parts, indexed in [CORRECTIONS.md](CORRECTIONS.md) | v0.14.0, [10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), 2026-08-13; v0.15.0, [10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031), 2026-08-14; v0.18.0, [10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538), 2026-11-25 | top level |
 
 Zenodo archived release v0.2.1 twice: [10.5281/zenodo.21832017](https://doi.org/10.5281/zenodo.21832017) is a
@@ -792,18 +792,18 @@ attack is claimed, and HQC-3 is not decided. Paper: [`hqc-dfr-paper/note.pdf`](h
   the decision log.
 - Decision log: [`hqc-dfr-paper/FIXLOG.md`](hqc-dfr-paper/FIXLOG.md).
 
-## Part R: the dimer singlet state of the spin-1/2 Shastry–Sutherland model is a ground state for J'/J ≤ 1217/2000 (v0.22.0)
+## Part R: the dimer singlet state of the spin-1/2 Shastry–Sutherland model is a ground state for 0 ≤ J'/J ≤ 1217/2000 (v0.22.0)
 
 **α_c ≥ 1217/2000 = 0.6085 on every even torus with L ≥ 12.** The product of dimer singlets is a ground state of the spin-1/2
 Shastry–Sutherland model for 0 ≤ J'/J ≤ 1217/2000 on every even L × L torus with L ≥ 12, and for
 0 ≤ J'/J ≤ 3/5 with L ≥ 10; on the infinite lattice the same ranges hold in the sense of a
 decomposition into local positive terms that annihilate the dimer state. Each bound uses one cluster
 of 16 (or 14) spins and its translates, with weights on pairs of sites that cancel over the
-translates, and an exact integer certificate that the cluster operator is positive semidefinite.
+translates, and an exact integer certificate that H_C − E_C, the cluster operator minus its energy on the dimer state, is positive semidefinite.
 The largest earlier lower bound found that rests on a proof is 0.5914 (U. Löw and E.
 Müller-Hartmann, J. Low Temp. Phys. 2002), whose cluster energies were computed in floating point;
-numerical estimates of the edge run from 2/3 on a 16-site torus to about 0.7 (section 5.2 of the
-note). Paper: [`ssm/note.pdf`](ssm/note.pdf) ([doi:10.5281/zenodo.24807564](https://doi.org/10.5281/zenodo.24807564)), with its Markdown twin [`ssm/note.md`](ssm/note.md).
+numerical estimates of the edge run from 2/3 on a 16-site torus to 0.682 on a cylinder of circumference 6,
+with an older estimate of 0.7 ± 0.01 (section 5.2 of the note). Paper: [`ssm/note.pdf`](ssm/note.pdf) ([doi:10.5281/zenodo.24807564](https://doi.org/10.5281/zenodo.24807564)), with its Markdown twin [`ssm/note.md`](ssm/note.md).
 
 - **Credit.** Weights on pairs that are not bonds of H, cancelling over the translates, are a freedom of
   Anderson's construction. Among the sources read, its first explicit statement for Anderson-type cluster
@@ -1020,7 +1020,7 @@ Part K `wedge2-certificates/check_wedge2.py`; Part L `demag-certificates/check_d
 `ssm/scripts/check_ssm.py`, `checker2.py`, `tamper_test.py`, `tamper2.py`, `structure.py`. Between
 them they import nothing outside the Python standard library (re-confirmed by AST scan over all
 23 files, 2026-08-12; Part N's six on 2026-10-29; Part L's `check_remainder_bound.py` and
-`series_terms.py` on 2026-11-10; Part P's twelve and Part Q's three on 2026-11-17; Part R's five on 2026-11-27), with one optional exception: Part R's `checker2.py` imports python-flint when it is installed and then uses its exact integer matrix products; without it, or with `--engine stdlib`, it computes the same products with Python integers.
+`series_terms.py` on 2026-11-10; Part P's twelve and Part Q's three on 2026-11-17; Part R's five on 2026-12-04), with one optional exception: Part R's `checker2.py` imports python-flint when it is installed and then uses its exact integer matrix products; without it, or with `--engine stdlib`, it computes the same products with Python integers.
 
 Outside Part A, and apart from the optional python-flint engine of Part R's `checker2.py` described
 above, six scripts use third-party packages, and none is in any trusted base. Three are

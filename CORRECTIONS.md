@@ -654,3 +654,14 @@ v0.10.0, and none has been reconstructed.
 - `SWEEP-RECORD-MPS-2026-08-06.md`
 - `SWEEP-RECORD-TT3-2026-08-05.md`
 - `SWEEP-RECORD-ZEFOZ-2026-08-12.md`
+
+## Text fixes after v0.22.0 (2026-12-04)
+
+A review of the release text by Claude Mythos 5.2 on 2026-12-04 found wording that said less, or more loosely, than
+the Part R note. Fixed on main, with no change to any file of `ssm/` and no new release: the README, CITATION.cff and
+Zenodo titles now state the range as 0 ≤ J'/J ≤ 1217/2000; the README names the operator certified (H_C − E_C) and gives
+the note's range of numerical estimates; PROVENANCE section 10 names the six files whose hashes the note prints and
+points to the reads listed in the note; the import scan of Part R's five checker scripts was re-run on 2026-12-04
+(standard library only, with python-flint as the optional engine of `checker2.py`). The archived v0.22.0 copies keep
+the earlier wording until the next release.
+
