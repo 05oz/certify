@@ -33,13 +33,13 @@ message: >-
   above for every message;
   Part R (Shastry-Sutherland dimer ground state for 0 <= J'/J <= 1217/2000)
   v0.22.0 doi:10.5281/zenodo.24807564; Part S (R_5(K_{2,3}) >= 43, a bound in one
-  case of Erdős Problem #558) v0.24.0 (this release), first published on
+  case of Erdős Problem #558) v0.24.0 doi:10.5281/zenodo.25257174, first published on
   2026-12-09 as the stand-alone record doi:10.5281/zenodo.25005673; Part T
   (circuit-level distances of six bivariate-bicycle memory circuits from
-  the Tesseract test data) v0.24.0 (this release), first published
+  the Tesseract test data) v0.24.0 doi:10.5281/zenodo.25257174, first published
   on 2026-12-10 as the stand-alone record doi:10.5281/zenodo.25034804; Part U (the exact
   maximum-likelihood logical error probability of the distance-3
-  surface-code model of Part K) v0.24.0 (this release), first published
+  surface-code model of Part K) v0.24.0 doi:10.5281/zenodo.25257174, first published
   on 2026-12-10 as the stand-alone record doi:10.5281/zenodo.25070833.
   Correction rounds: v0.14.0
   doi:10.5281/zenodo.21922469; v0.15.0 doi:10.5281/zenodo.21933031;
@@ -178,6 +178,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25070833"
     description: "Part U, the stand-alone record of 2026-12-10 (version 1.0): the exact logical error probability of the maximum-likelihood decoder for the distance-3 surface-code model of Part K"
+  - type: doi
+    value: "10.5281/zenodo.25257174"
+    description: "Parts S, T and U, v0.24.0: a 5-colouring of K_42 with no monochromatic K_{2,3}, R_5(K_{2,3}) >= 43; circuit-level distances of six bivariate-bicycle memory circuits from the Tesseract test data; the exact logical error probability of the maximum-likelihood decoder for the distance-3 surface-code model of Part K"
 repository-code: "https://github.com/05oz/certify"
 date-released: "2026-12-15"
 version: "0.24.0"  # Parts S, T and U
