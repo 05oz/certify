@@ -28,7 +28,7 @@ message: >-
   tie rule of its inner decoder, and a certified lower bound in Model 2 on
   more than t1 inner-block failures) v0.21.0 doi:10.5281/zenodo.24763552,
   corrected in v0.21.1 doi:10.5281/zenodo.24770244, and revised in v0.23.0
-  (this release) to certified bounds in Model 2 on the probability that
+  doi:10.5281/zenodo.25228847 to certified bounds in Model 2 on the probability that
   more than t1 inner blocks fail, from below for fixed messages and from
   above for every message;
   Part R (Shastry-Sutherland dimer ground state for 0 <= J'/J <= 1217/2000)
@@ -155,6 +155,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24807564"
     description: "Part R, v0.22.0: the dimer singlet state of the spin-1/2 Shastry-Sutherland model is a ground state for 0 <= J'/J <= 1217/2000"
+  - type: doi
+    value: "10.5281/zenodo.25228847"
+    description: "Part Q, v0.23.0: revision, HQC v5.1, certified bounds in Model 2 on the probability that more than t1 inner blocks fail, from below for fixed messages and from above for every message"
 repository-code: "https://github.com/05oz/certify"
 date-released: "2026-12-15"
 version: "0.23.0"  # Part Q revised: certified bounds from both sides in Model 2; runs on the HQC team's code
