@@ -1,0 +1,24 @@
+{
+ "bits": 512,
+ "checks_passed": true,
+ "dp_seconds_per_cell": 8.875077650068329e-08,
+ "projection": {
+  "HQC-1": {
+   "dp_cells": 931479,
+   "table_seconds": 98,
+   "terms": 138677643
+  },
+  "HQC-3": {
+   "dp_cells": 2245939,
+   "table_seconds": 520,
+   "terms": 820220890
+  },
+  "HQC-5": {
+   "dp_cells": 8701307,
+   "table_seconds": 1806,
+   "terms": 2740757282
+  }
+ },
+ "python": "3.15.2",
+ "seconds_per_term": 4.783926290555973e-07
+}

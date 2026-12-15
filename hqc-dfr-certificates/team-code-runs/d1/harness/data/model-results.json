@@ -1,0 +1,618 @@
+{
+ "checks": {
+  "m=3 encoder equals the repository's port of RM.Encode, all 256 bytes": true,
+  "m=3 A1 tie sizes |N| over 254 differences": {
+   "2": 254
+  },
+  "m=3 A1 outputs over 65024 ordered pairs": {
+   "a": 32512,
+   "b": 32512
+  },
+  "m=3 C4 on A1: reversed tie order mismatches / full-byte order mismatches": [
+   65024,
+   16256
+  ],
+  "m=3 A1 ported pseudocode decoder agrees with M (sampled a = 0, 37, ..., 222 for every difference)": 1778,
+  "m=3 A2 tie sizes |N| over 254 differences": {
+   "2": 254
+  },
+  "m=3 A2 outputs over 65024 ordered pairs": {
+   "a": 32512,
+   "b": 32512
+  },
+  "m=3 A2 ported pseudocode decoder agrees with M (sampled a = 0, 37, ..., 222 for every difference)": 1778,
+  "m=3 A3 tie sizes |N| over 254 differences": {
+   "4": 254
+  },
+  "m=3 A3 outputs over 65024 ordered pairs": {
+   "a": 16256,
+   "b": 16256,
+   "a^0x80^2^t": 16256,
+   "other": 16256
+  },
+  "m=3 A3 N = {a, b, a^0x80^2^t, b^2^t}, t = 6 except 5 when (a^b)&0x7F = 0x40": "254 of 254 differences",
+  "m=3 A3 ported pseudocode decoder agrees with M (sampled a = 0, 37, ..., 222 for every difference)": 1778,
+  "m=3 A4 tie sizes |N| over 254 differences": {
+   "2": 254
+  },
+  "m=3 A4 outputs over 65024 ordered pairs": {
+   "a": 32512,
+   "b": 32512
+  },
+  "m=3 A4 ported pseudocode decoder agrees with M (sampled a = 0, 37, ..., 222 for every difference)": 1778,
+  "m=3 T: N(y) = {a} for w < d/2, {b} for w > d/2, {a, b} at w = d/2; differences x weights that fail": 0,
+  "m=5 encoder equals the repository's port of RM.Encode, all 256 bytes": true,
+  "m=5 A1 tie sizes |N| over 254 differences": {
+   "2": 254
+  },
+  "m=5 A1 outputs over 65024 ordered pairs": {
+   "a": 32512,
+   "b": 32512
+  },
+  "m=5 C4 on A1: reversed tie order mismatches / full-byte order mismatches": [
+   65024,
+   16256
+  ],
+  "m=5 A1 ported pseudocode decoder agrees with M (sampled a = 0, 37, ..., 222 for every difference)": 1778,
+  "m=5 A2 tie sizes |N| over 254 differences": {
+   "2": 254
+  },
+  "m=5 A2 outputs over 65024 ordered pairs": {
+   "a": 32512,
+   "b": 32512
+  },
+  "m=5 A2 ported pseudocode decoder agrees with M (sampled a = 0, 37, ..., 222 for every difference)": 1778,
+  "m=5 A3 tie sizes |N| over 254 differences": {
+   "4": 254
+  },
+  "m=5 A3 outputs over 65024 ordered pairs": {
+   "a": 16256,
+   "b": 16256,
+   "a^0x80^2^t": 16256,
+   "other": 16256
+  },
+  "m=5 A3 N = {a, b, a^0x80^2^t, b^2^t}, t = 6 except 5 when (a^b)&0x7F = 0x40": "254 of 254 differences",
+  "m=5 A3 ported pseudocode decoder agrees with M (sampled a = 0, 37, ..., 222 for every difference)": 1778,
+  "m=5 A4 tie sizes |N| over 254 differences": {
+   "2": 254
+  },
+  "m=5 A4 outputs over 65024 ordered pairs": {
+   "a": 32512,
+   "b": 32512
+  },
+  "m=5 A4 ported pseudocode decoder agrees with M (sampled a = 0, 37, ..., 222 for every difference)": 1778,
+  "m=5 T: N(y) = {a} for w < d/2, {b} for w > d/2, {a, b} at w = d/2; differences x weights that fail": 0
+ },
+ "HQC-1": {
+  "B": [
+   30,
+   45
+  ],
+  "min low7 over all n1 symbols": 108,
+  "5.3 note message: wrong blocks == B": true,
+  "wrong count (note message)": 16,
+  "5.4 all-zero message: wrong blocks": 0,
+  "ported decoder agrees on the B blocks": "16 of 16",
+  "table_5_2": [
+   {
+    "block": 30,
+    "c_i": "f5",
+    "low7": 117,
+    "N(y_i)": [
+     "8a",
+     "f5"
+    ],
+    "M(y_i)": "8a",
+    "wrong": true
+   },
+   {
+    "block": 31,
+    "c_i": "70",
+    "low7": 112,
+    "N(y_i)": [
+     "0f",
+     "70"
+    ],
+    "M(y_i)": "0f",
+    "wrong": true
+   },
+   {
+    "block": 32,
+    "c_i": "f0",
+    "low7": 112,
+    "N(y_i)": [
+     "8f",
+     "f0"
+    ],
+    "M(y_i)": "8f",
+    "wrong": true
+   },
+   {
+    "block": 33,
+    "c_i": "76",
+    "low7": 118,
+    "N(y_i)": [
+     "09",
+     "76"
+    ],
+    "M(y_i)": "09",
+    "wrong": true
+   },
+   {
+    "block": 34,
+    "c_i": "78",
+    "low7": 120,
+    "N(y_i)": [
+     "07",
+     "78"
+    ],
+    "M(y_i)": "07",
+    "wrong": true
+   },
+   {
+    "block": 35,
+    "c_i": "ee",
+    "low7": 110,
+    "N(y_i)": [
+     "91",
+     "ee"
+    ],
+    "M(y_i)": "91",
+    "wrong": true
+   },
+   {
+    "block": 36,
+    "c_i": "76",
+    "low7": 118,
+    "N(y_i)": [
+     "09",
+     "76"
+    ],
+    "M(y_i)": "09",
+    "wrong": true
+   },
+   {
+    "block": 37,
+    "c_i": "f7",
+    "low7": 119,
+    "N(y_i)": [
+     "88",
+     "f7"
+    ],
+    "M(y_i)": "88",
+    "wrong": true
+   },
+   {
+    "block": 38,
+    "c_i": "7d",
+    "low7": 125,
+    "N(y_i)": [
+     "02",
+     "7d"
+    ],
+    "M(y_i)": "02",
+    "wrong": true
+   },
+   {
+    "block": 39,
+    "c_i": "f3",
+    "low7": 115,
+    "N(y_i)": [
+     "8c",
+     "f3"
+    ],
+    "M(y_i)": "8c",
+    "wrong": true
+   },
+   {
+    "block": 40,
+    "c_i": "f6",
+    "low7": 118,
+    "N(y_i)": [
+     "89",
+     "f6"
+    ],
+    "M(y_i)": "89",
+    "wrong": true
+   },
+   {
+    "block": 41,
+    "c_i": "6c",
+    "low7": 108,
+    "N(y_i)": [
+     "13",
+     "6c"
+    ],
+    "M(y_i)": "13",
+    "wrong": true
+   },
+   {
+    "block": 42,
+    "c_i": "7a",
+    "low7": 122,
+    "N(y_i)": [
+     "05",
+     "7a"
+    ],
+    "M(y_i)": "05",
+    "wrong": true
+   },
+   {
+    "block": 43,
+    "c_i": "fd",
+    "low7": 125,
+    "N(y_i)": [
+     "82",
+     "fd"
+    ],
+    "M(y_i)": "82",
+    "wrong": true
+   },
+   {
+    "block": 44,
+    "c_i": "76",
+    "low7": 118,
+    "N(y_i)": [
+     "09",
+     "76"
+    ],
+    "M(y_i)": "09",
+    "wrong": true
+   },
+   {
+    "block": 45,
+    "c_i": "f8",
+    "low7": 120,
+    "N(y_i)": [
+     "87",
+     "f8"
+    ],
+    "M(y_i)": "87",
+    "wrong": true
+   }
+  ]
+ },
+ "HQC-5": {
+  "B": [
+   60,
+   89
+  ],
+  "min low7 over all n1 symbols": 97,
+  "5.3 note message: wrong blocks == B": true,
+  "wrong count (note message)": 30,
+  "5.4 all-zero message: wrong blocks": 0,
+  "ported decoder agrees on the B blocks": "30 of 30",
+  "table_5_2": [
+   {
+    "block": 60,
+    "c_i": "fc",
+    "low7": 124,
+    "N(y_i)": [
+     "83",
+     "fc"
+    ],
+    "M(y_i)": "83",
+    "wrong": true
+   },
+   {
+    "block": 61,
+    "c_i": "70",
+    "low7": 112,
+    "N(y_i)": [
+     "0f",
+     "70"
+    ],
+    "M(y_i)": "0f",
+    "wrong": true
+   },
+   {
+    "block": 62,
+    "c_i": "72",
+    "low7": 114,
+    "N(y_i)": [
+     "0d",
+     "72"
+    ],
+    "M(y_i)": "0d",
+    "wrong": true
+   },
+   {
+    "block": 63,
+    "c_i": "73",
+    "low7": 115,
+    "N(y_i)": [
+     "0c",
+     "73"
+    ],
+    "M(y_i)": "0c",
+    "wrong": true
+   },
+   {
+    "block": 64,
+    "c_i": "f7",
+    "low7": 119,
+    "N(y_i)": [
+     "88",
+     "f7"
+    ],
+    "M(y_i)": "88",
+    "wrong": true
+   },
+   {
+    "block": 65,
+    "c_i": "78",
+    "low7": 120,
+    "N(y_i)": [
+     "07",
+     "78"
+    ],
+    "M(y_i)": "07",
+    "wrong": true
+   },
+   {
+    "block": 66,
+    "c_i": "78",
+    "low7": 120,
+    "N(y_i)": [
+     "07",
+     "78"
+    ],
+    "M(y_i)": "07",
+    "wrong": true
+   },
+   {
+    "block": 67,
+    "c_i": "f7",
+    "low7": 119,
+    "N(y_i)": [
+     "88",
+     "f7"
+    ],
+    "M(y_i)": "88",
+    "wrong": true
+   },
+   {
+    "block": 68,
+    "c_i": "78",
+    "low7": 120,
+    "N(y_i)": [
+     "07",
+     "78"
+    ],
+    "M(y_i)": "07",
+    "wrong": true
+   },
+   {
+    "block": 69,
+    "c_i": "74",
+    "low7": 116,
+    "N(y_i)": [
+     "0b",
+     "74"
+    ],
+    "M(y_i)": "0b",
+    "wrong": true
+   },
+   {
+    "block": 70,
+    "c_i": "76",
+    "low7": 118,
+    "N(y_i)": [
+     "09",
+     "76"
+    ],
+    "M(y_i)": "09",
+    "wrong": true
+   },
+   {
+    "block": 71,
+    "c_i": "f6",
+    "low7": 118,
+    "N(y_i)": [
+     "89",
+     "f6"
+    ],
+    "M(y_i)": "89",
+    "wrong": true
+   },
+   {
+    "block": 72,
+    "c_i": "f0",
+    "low7": 112,
+    "N(y_i)": [
+     "8f",
+     "f0"
+    ],
+    "M(y_i)": "8f",
+    "wrong": true
+   },
+   {
+    "block": 73,
+    "c_i": "fd",
+    "low7": 125,
+    "N(y_i)": [
+     "82",
+     "fd"
+    ],
+    "M(y_i)": "82",
+    "wrong": true
+   },
+   {
+    "block": 74,
+    "c_i": "f4",
+    "low7": 116,
+    "N(y_i)": [
+     "8b",
+     "f4"
+    ],
+    "M(y_i)": "8b",
+    "wrong": true
+   },
+   {
+    "block": 75,
+    "c_i": "fc",
+    "low7": 124,
+    "N(y_i)": [
+     "83",
+     "fc"
+    ],
+    "M(y_i)": "83",
+    "wrong": true
+   },
+   {
+    "block": 76,
+    "c_i": "75",
+    "low7": 117,
+    "N(y_i)": [
+     "0a",
+     "75"
+    ],
+    "M(y_i)": "0a",
+    "wrong": true
+   },
+   {
+    "block": 77,
+    "c_i": "77",
+    "low7": 119,
+    "N(y_i)": [
+     "08",
+     "77"
+    ],
+    "M(y_i)": "08",
+    "wrong": true
+   },
+   {
+    "block": 78,
+    "c_i": "fa",
+    "low7": 122,
+    "N(y_i)": [
+     "85",
+     "fa"
+    ],
+    "M(y_i)": "85",
+    "wrong": true
+   },
+   {
+    "block": 79,
+    "c_i": "e1",
+    "low7": 97,
+    "N(y_i)": [
+     "9e",
+     "e1"
+    ],
+    "M(y_i)": "9e",
+    "wrong": true
+   },
+   {
+    "block": 80,
+    "c_i": "6a",
+    "low7": 106,
+    "N(y_i)": [
+     "15",
+     "6a"
+    ],
+    "M(y_i)": "15",
+    "wrong": true
+   },
+   {
+    "block": 81,
+    "c_i": "63",
+    "low7": 99,
+    "N(y_i)": [
+     "1c",
+     "63"
+    ],
+    "M(y_i)": "1c",
+    "wrong": true
+   },
+   {
+    "block": 82,
+    "c_i": "67",
+    "low7": 103,
+    "N(y_i)": [
+     "18",
+     "67"
+    ],
+    "M(y_i)": "18",
+    "wrong": true
+   },
+   {
+    "block": 83,
+    "c_i": "e7",
+    "low7": 103,
+    "N(y_i)": [
+     "98",
+     "e7"
+    ],
+    "M(y_i)": "98",
+    "wrong": true
+   },
+   {
+    "block": 84,
+    "c_i": "6b",
+    "low7": 107,
+    "N(y_i)": [
+     "14",
+     "6b"
+    ],
+    "M(y_i)": "14",
+    "wrong": true
+   },
+   {
+    "block": 85,
+    "c_i": "78",
+    "low7": 120,
+    "N(y_i)": [
+     "07",
+     "78"
+    ],
+    "M(y_i)": "07",
+    "wrong": true
+   },
+   {
+    "block": 86,
+    "c_i": "fe",
+    "low7": 126,
+    "N(y_i)": [
+     "81",
+     "fe"
+    ],
+    "M(y_i)": "81",
+    "wrong": true
+   },
+   {
+    "block": 87,
+    "c_i": "e4",
+    "low7": 100,
+    "N(y_i)": [
+     "9b",
+     "e4"
+    ],
+    "M(y_i)": "9b",
+    "wrong": true
+   },
+   {
+    "block": 88,
+    "c_i": "7e",
+    "low7": 126,
+    "N(y_i)": [
+     "01",
+     "7e"
+    ],
+    "M(y_i)": "01",
+    "wrong": true
+   },
+   {
+    "block": 89,
+    "c_i": "e3",
+    "low7": 99,
+    "N(y_i)": [
+     "9c",
+     "e3"
+    ],
+    "M(y_i)": "9c",
+    "wrong": true
+   }
+  ]
+ }
+}

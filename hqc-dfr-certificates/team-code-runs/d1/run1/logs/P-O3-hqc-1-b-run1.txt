@@ -1,0 +1,16 @@
+META mult 3 n1 46 n2 384 k 16 mode b
+B set partb_HQC-1.bin B 30..45
+B51 note blocks_equal 46 of 46
+B53 note wrong_blocks 16 first 30 last 45 outside_B 0
+B55 note mismatch_model 0
+B5x note outputs ff7dfdfe70f1f5fd7af2f7fdf07b7cf97170ff75797f70f1f47b7df3f67e8a0f8f0907910988028c891305820987
+B56 note code_decode_equals_message 0
+B5x note code_decode 8a0f8f0907910988028c891305820987
+B51 zero blocks_equal 46 of 46
+B53 zero wrong_blocks 0 first -1 last -1 outside_B 0
+B55 zero mismatch_model 0
+B5x zero outputs 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+B56 zero code_decode_equals_message 1
+B5x zero code_decode 00000000000000000000000000000000
+B53a single_block_wrong 46 of 46 mismatch_model 0
+END

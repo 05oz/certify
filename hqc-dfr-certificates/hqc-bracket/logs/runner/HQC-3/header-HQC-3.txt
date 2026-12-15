@@ -1,0 +1,26 @@
+start 2026-12-03 22:16:59 UTC; set HQC-3; commit a3d28d986d377c0798706769656548c254a4d060
+runner image ubuntu24 20261129.29.1; run 47215663717 attempt 1
+Linux 7.0.0-1020-azure x86_64
+CPU(s):                                  2
+Model name:                              AMD EPYC 7763 64-Core Processor
+               total        used        free      shared  buff/cache   available
+Mem:            7932         838        6452          42         937        7093
+CPython 3.12.16 /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3
+md5 3cb0ac14fc1225caa9925720b96dabce; the record lists 3cb0ac14fc1225caa9925720b96dabce
+ab17c3e61dd1e7bdddd5b0cf3384e9d68f749dfc7ec8c1aed97aa4d034d91161  /home/runner/work/_temp/check/dl/archive.zip
+part directory 05oz-certify-b993b60/hqc-dfr-certificates
+build/config_HQC-1.json: OK
+build/config_HQC-5.json: OK
+cert/HQC-1.cert.json: OK
+cert/HQC-5.cert.json: OK
+check_all.py: OK
+check_all.sh: OK
+tamper/run_tamper_tests.py: OK
+tie_rule_check.py: OK
+verify_hqc_lb.py: OK
+8712d1b43d1ed80246fbd1e41ec8b1d255d3ff85a5e3acd8df75325796b4b4fa  ./bracket_check.py
+56fba2351086341a4547da208ca4d924244bf81f99e411e4854f8fff284e7d4e  ./bracket_lib.py
+027fadf0321628891f399783d5e6868b3208dcdad003135608357c4bdf83c638  ./bracket_upper.py
+3cdcd1e520e46c0203c16f6a1ecea81229db5685252bacf9d22bcaab1c996720  ./HQC-3.best.cert.json
+e63fbbe0be2496e3491ea6b6f7cbc1845b3ffa1cdba7a471efaa1d5d1ee09df6  ./upper-HQC-3.json
+step 11 start 22:29:08 UTC

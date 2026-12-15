@@ -1,0 +1,15 @@
+  src/common/code.c c207b7708c2e7b894c31b1d31166534af73bc07d855b4d99d3e956862c7626af OK
+  src/common/code.h afbd3a2e0baf952a5a0d08175deb94e6f89236c207132f3ce6ff613064cbe8d3 OK
+  src/common/crypto_memset.c 906d712f2e4b67f172c7cc5596c23d618c3004eb9173e1f4f94cc8bbf2b89c24 OK
+  src/common/crypto_memset.h 95094245695db2847fc591523467f7005c0c32f1d663d52737a48a29b39bda6d OK
+  src/common/ct_opaque.h 0af2d6f81560803dffcfddf317a74905377dcd25fef8e5ceddec91683e747f41 OK
+  src/common/hqc-5/hqc-kem.h 03b60c3e8516010e6571ca4cf0fa7ae8168aaa4b8eb0ff1c6077aeccc10b2939 OK
+  src/common/reed_muller.h 05a4f24eee801f55507f41e1f9e4550b81c35710227fa8ca8faf7918595cd18b OK
+  src/x86_64/avx256/gf.c caa193b03296aa70a6b14045094c6b6529cfa7867cd7e75da39854cda60d4566 OK
+  src/x86_64/avx256/gf.h 1f372a98e9d4723849c0ea1d8ca46ba2e38631f62ec10a47b3bde2d1df1f6365 OK
+  src/x86_64/avx256/hqc-5/reed_solomon.c 5c338abc990f6709572fca8a3de5f8834719153950d54df71e4f22768cb026ec OK
+  src/x86_64/avx256/reed_muller.c 955983fdc69201bc4c22319baeaca58f3bad820895efcc1493c01a8dfc2f3f28 OK
+  src/x86_64/common/data_structures.h e85a3e9a20ee016f008b3766f281330945097b7d60857a866912ed234c2cd36a OK
+  src/x86_64/common/hqc-5/parameters.h ada282389874e8211a5271bb83eda23bc36dd54e0c498571b4c56f3dba575b2d OK
+  src/x86_64/common/reed_solomon.h f44399787ab70e42e327dcb2094904e671b3730dafd9bd73f42ca7ea18cb2098 OK
+C2 column git-85777a6 files 14 mismatched 0

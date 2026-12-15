@@ -1,0 +1,11 @@
+  [PASS] task 10: cells, h = 2              all 2^8 patterns: star, triangle and cube counters for every threshold triple from {0, 1, h-1, h, h+1}
+  [PASS] task 10: cells, h = 4              all 2^16 patterns: star, triangle and cube counters for every threshold triple from {0, 1, h-1, h, h+1}
+  [PASS] task 10: RM(1,3) x1, h = 2         S1, S2 and both parts of S3 exact; |G| <= bound for every i; best i; Dawson-Sankoff <= |G| <= third order <= second order
+  [PASS] task 10: RM(1,3) x2, h = 4         S1, S2 and both parts of S3 exact; |G| <= bound for every i; best i; Dawson-Sankoff <= |G| <= third order <= second order
+  [PASS] task 10: RM(1,4) x1, h = 4         S1, S2 and both parts of S3 exact; |G| <= bound for every i; best i; Dawson-Sankoff <= |G| <= third order <= second order
+  [PASS] third-order inequality             300 random families of events, i = 1..12; best_i is the best
+  [PASS] counters against the frozen counts h = 8 and 16: thresholds 0 and h give C(4h,j), (B1+T1)/2 and Q2
+  [PASS] RM(1,7): triples                   2667 dependent (empty common part), 330708 independent (meet in 16)
+
+8 checks passed, 0 failed ; run time 0.2 s
+SELF-TEST PASSED

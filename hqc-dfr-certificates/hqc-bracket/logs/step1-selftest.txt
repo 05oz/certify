@@ -1,0 +1,34 @@
+self-test of the building blocks
+  [PASS] Kronecker product = schoolbook     30 random cases
+  [PASS] block counts vs enumeration, h=1   all 2^4 patterns
+  [PASS] block counts vs enumeration, h=2   all 2^8 patterns
+  [PASS] block counts vs enumeration, h=3   all 2^12 patterns
+  [PASS] Dawson-Sankoff inequality          200 random families of events, kappa = 1..8
+  [PASS] fixed-point power is a lower bound 
+  [PASS] directed powers enclose            
+  [PASS] factorial tables enclose           
+  [PASS] hypergeometric lower bounds        
+  [PASS] dynamic programme vs enumeration (toy) 3 blocks of 4 bits, t1 = 1, rational tables
+  [PASS] Equation (8) = Definition 6.1.2 (toy) n = 8, w = 3, wr = 2: all integer vectors with the right sum enumerated
+  [PASS] Equation (8) lower bounds (toy)    n = 30, w = 4, wr = 3: fixed point against exact rationals
+  [PASS] sums over the weights (toy)        n = 40, N = 36, we = 3: fixed point against exact rationals
+  [PASS] step (3) on RM(1,3) x1 by enumeration 256 patterns: decoder model = events F_k, and lower count <= exact count for every byte and 2 weights
+  [PASS] step (3) on RM(1,3) x2 by enumeration 65536 patterns: decoder model = events F_k, and lower count <= exact count for every byte and 4 weights
+  [PASS] step (3) on RM(1,4) x1 by enumeration 65536 patterns: decoder model = events F_k, and lower count <= exact count for every byte and 4 weights
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   40 random blocks (mult 3): 18 wrong (2 only through a lost tie), 0 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 5
+  [PASS] decoder: port agrees with events   40 random blocks (mult 5): 27 wrong (1 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 5
+
+30 checks passed, 0 failed ; run time 0.2 s
+SELF-TEST PASSED

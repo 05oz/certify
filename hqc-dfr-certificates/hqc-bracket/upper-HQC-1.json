@@ -1,0 +1,95 @@
+{
+ "P_G_lo": {
+  "den_log2": 1152,
+  "log2": -125.46495050555586,
+  "num_hex": "5cbc485f323128e0129a36deaf1a99d1c3840c844ee8be301fae7a2204412720e84911f6098a5a87cf9dd016d6f16e93468db1a4790a8cf93e82da65bb7c5f518aa0a01c2023ccff8e988c6fb7ffc73a1e84399eccae6ca4d8d4b7f4d3eb0e6a161d140dc902ce65931af595094c3bb95bfe6ec84c38fb88232a5c2c38074c317"
+ },
+ "U": {
+  "den_log2": 2048,
+  "log2": -122.22206452858927,
+  "num_hex": "36de9ee5e7ed9e7b31d88b2b3af7922dcc2966cf293ef522d58324090dfeb79db6bebf2ff65115ae6b829052d9e895b23841ec48f6877f84dc249bf73f0b6a793268eab451b9ae2441db4dd3279e45bf3e1a48f5de71fe838424be71f7f9f58e345bf536a87114409bb44f9b5f89db02d8b8c218ada9d8377541217454c9d7d6e9577e1d796e0105f891547e9b6ec1149f607bf4df7ef74acf36da8d0fbebf73bd51a32df3454568607ff758cd9c8288f93453addce8edd5778dd4b73e9e19b8f01c5c26896fa73aa6799ad3810192210430208308ac7e63c8881c002e7a01d91d0a673c7164dd787b864f987ceaa222b4"
+ },
+ "U_ds": {
+  "den_log2": 2048,
+  "log2": -125.46495033850351,
+  "num_hex": "5cbc4913599f99333e827130ac383b7727f710077726eae7dd14995fce66887a00002b09ed622993641885230fe1999de996dc7a3275b0b9b6652d80287b8564aa99cf6cc572be6303ca1eb4fdadefaeb79a4ad907ae7acb4529c4c884e481643b396c3a7df3f024d432ee97d63235e5576d2c88a98feddb3edf94897663e9e737a8e4e1afd42e9f68d08ff88684644370c80b4a3dbdf53baba85b262b3bd48d9d21bd6ebe3025d3bfddb7de3e47e34ce6c86638d65445d2a13b2f32f20cc8428734b242ce6d168da120ddfffadac0048218cfc30241ee74ba8149974021c275d4d57f5497463c2bc518f2d1494d35cb7"
+ },
+ "lower_config": {
+  "KS": 1000,
+  "P_dp": 96,
+  "P_phi": 384,
+  "Q": 256,
+  "QF": 256,
+  "Q_hg": 256,
+  "block_window": [
+   58,
+   206
+  ],
+  "c_centre": {
+   "c0": 6412,
+   "den": 1000,
+   "half": 240,
+   "num": 509,
+   "sigma0": 7968
+  },
+  "c_shift": 7,
+  "dp_window": {
+   "H0": 10,
+   "Kb": 6,
+   "delta": 28,
+   "sig2": 87
+  },
+  "m_window": [
+   3786,
+   4182
+  ],
+  "tilt": [
+   11,
+   5
+  ],
+  "u_window": [
+   6172,
+   6706
+  ]
+ },
+ "python": "3.15.2",
+ "set": "HQC-1",
+ "upper_config": {
+  "KS": 1257,
+  "P_dp": 512,
+  "P_phi": 512,
+  "Q": 512,
+  "QF": 512,
+  "Q_hg": 512,
+  "block_window": [
+   0,
+   384
+  ],
+  "c_centre": {
+   "c0": 6071,
+   "den": 4096,
+   "half": 762,
+   "num": 2291,
+   "sigma0": 7786
+  },
+  "c_shift": 1,
+  "dp_window": {
+   "H0": 8,
+   "Kb": 17,
+   "delta": 0,
+   "sig2": 92
+  },
+  "m_window": [
+   3276,
+   4510
+  ],
+  "tilt": [
+   1413,
+   12
+  ],
+  "u_window": [
+   5192,
+   6994
+  ]
+ }
+}

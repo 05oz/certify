@@ -1,0 +1,9 @@
+compiler: gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+team flags: -std=c99 -O3 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls
+compile src/common/code.c
+compile src/common/crypto_memset.c
+compile src/ref/reed_muller.c
+compile src/ref/reed_solomon.c
+compile src/ref/gf.c
+compile harness.c: -std=gnu11 -O2
+linked /home/runner/work/_temp/work/build/hqc-1/harness

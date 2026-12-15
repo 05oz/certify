@@ -1,0 +1,18 @@
+HQC-1 P1 (C2): PASS  C2 column git-06567cc files 13 mismatched 0
+HQC-1 P2 (reed_solomon_encode equals our codeword): PASS  195 of 195 cases ran; mismatches 0 []
+HQC-1 P3 (code_encode blocks equal the model's codewords): PASS  195 of 195 cases with 46 of 46 blocks; others []
+HQC-1 P4 (run 1 equals run 2): PASS  byte-identical logs
+  HQC-1 best: rs_equal 1, blocks 46 of 46
+  HQC-1 v0211: rs_equal 1, blocks 46 of 46
+HQC-3 P1 (C2): PASS  C2 column git-06567cc files 13 mismatched 0
+HQC-3 P2 (reed_solomon_encode equals our codeword): PASS  258 of 258 cases ran; mismatches 0 []
+HQC-3 P3 (code_encode blocks equal the model's codewords): PASS  258 of 258 cases with 56 of 56 blocks; others []
+HQC-3 P4 (run 1 equals run 2): PASS  byte-identical logs
+  HQC-3 best: rs_equal 1, blocks 56 of 56
+HQC-5 P1 (C2): PASS  C2 column git-06567cc files 13 mismatched 0
+HQC-5 P2 (reed_solomon_encode equals our codeword): PASS  323 of 323 cases ran; mismatches 0 []
+HQC-5 P3 (code_encode blocks equal the model's codewords): PASS  323 of 323 cases with 90 of 90 blocks; others []
+HQC-5 P4 (run 1 equals run 2): PASS  byte-identical logs
+  HQC-5 best: rs_equal 1, blocks 90 of 90
+  HQC-5 v0211: rs_equal 1, blocks 90 of 90
+ITEM 6: ALL PREDICTIONS HOLD

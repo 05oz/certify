@@ -1,0 +1,3 @@
+META mult 3 n1 46 n2 384 k 16 mode t
+T cases 12549632 mismatch_M 0 mismatch_V 2015744 mismatch_P 0
+END

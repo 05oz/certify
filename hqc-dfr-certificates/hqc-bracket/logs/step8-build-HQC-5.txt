@@ -1,0 +1,28 @@
+  [PASS] params: lengths                    n=57637 N=n1*n2'=57600 l=37  RS [90,32] t1=29  block length 640 (d=320)
+  [PASS] message: k1 bytes                  f16ee7f1fbfb78edf7ff78fb6bfb74776c75f4fe7fff777ffd7e6cfffdfeff7e
+  [PASS] RS: printed generator = prod(X+alpha^i) i = 1..58, alpha = 0x03, field polynomial 0x11B
+  [PASS] RS: codeword of the message        systematic, 58 syndromes zero
+      low 7 bits of the 90 symbols: min 100, max 127
+      (message: 0.0 s)
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 5
+  [PASS] decoder: port agrees with events   160 random blocks (mult 5): 111 wrong (7 only through a lost tie), 6 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 5
+      (inner code facts: 0.1 s)
+  [PASS] counts: all-pattern identity       the Q2 sum with thresholds 0 equals C(640,j) for every j
+      (block counts: 0.2 s)
+  [PASS] tables: 0 <= lower count <= C(nb,j) 23 distinct low-7-bit values
+      (dynamic programme: 7.1 s)
+  [PASS] Phi_0: binomial recurrence exact   
+      (Phi_0: 0.1 s)
+  [PASS] Eq.(8): sum_j h_j = 1 (Vandermonde) 
+  [PASS] Eq.(8): n E[h] = w wr              
+  [PASS] Eq.(8): 0 < Dn_lo <= Dn_hi < 1     Dn in [2^-8.458839385096, 2^-8.458839385096], width 1.97e-42 (relative)
+  [PASS] Eq.(8): sum of PT lower bounds < 1 sum over the m window = 0.980921200031
+      (Equation (8): 2.3 s)
+  [PASS] factorial tables: lower bounds     hypergeometric lower bounds checked against exact rationals at 4 points
+      (sums over the weights: 7.3 s)
+built HQC-5.best.cert.json : log2 L = -254.985221, margin +1.014779 bits, exceeds claim: True ; 0 internal checks failed ; 17.1 s

@@ -1,0 +1,21 @@
+started 2026-12-03 21:03:13 UTC, commit 40436e2
+HQC-1, Phi_0 = 1, narrow windows, 512 bits: Equation (8) 2.3 s ; weight chain 2.2 s for 4690878 inner terms = 4.784e-07 s per term ; mass kept 2^-3.74
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+HQC-1, swapped programme, upper table, narrow windows: 10.4 s for 305519 cells = 8.875e-08 s per cell and kernel entry
+HQC-1 start configuration: 1.39e+08 inner terms, 9.31e+05 programme cells ; one wide table about 2 min ; tune (one table per attempt, less the programme) and step 10 (two tables), without Equation (8): about 0.1 h
+HQC-3 start configuration: 8.20e+08 inner terms, 2.25e+06 programme cells ; one wide table about 9 min ; tune (one table per attempt, less the programme) and step 10 (two tables), without Equation (8): about 0.4 h
+HQC-5 start configuration: 2.74e+09 inner terms, 8.70e+06 programme cells ; one wide table about 30 min ; tune (one table per attempt, less the programme) and step 10 (two tables), without Equation (8): about 1.5 h
+  [PASS] the all-zero table keeps the whole mass (toy, frozen run_dp)
+  [PASS] inner terms counted here against the frozen weight_chain
+  [PASS] phi0_of and tail against bracket_lib.chain (numerator and denominator)
+TIMING CHECKS PASSED
+real 23.86
+user 23.72
+sys 0.09
+exit 0

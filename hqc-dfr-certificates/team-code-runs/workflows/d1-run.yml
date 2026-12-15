@@ -1,0 +1,99 @@
+name: d1-run
+# D1: runs the HQC team's code (gitlab.com/pqc-hqc/hqc at v5.1.0 = 06567cc and merge request 20 head 85777a6) against
+# the predictions file version 1 (d1/D1-PREDICTIONS-v1.md, hashed before any run). Started by hand only.
+# Read-only repository token, used only by the checkouts of the prepare and evaluate jobs and never written to disk
+# (persist-credentials: false); the jobs that compile and run the team's code check out nothing. No secrets, no OIDC
+# token. The logs and RESULTS.md come back as artifacts.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the predictions hash, fetch both HQC trees, generate the model's data
+        run: |
+          set -eu
+          echo "e5396cf2256eb9506864971536318835adb4b89509d87a6a55628643385ad7f8  d1/D1-PREDICTIONS-v1.md" | sha256sum -c
+          F1=06567ccbad10580d78dd7863b15d23f41076d57f
+          F2=85777a6933af6884a89e9dae318de55997d59784
+          W=$RUNNER_TEMP/work
+          G=$RUNNER_TEMP/hqc.git
+          mkdir -p "$W/tree-F1" "$W/tree-F2" "$W/data" "$W/harness" "$RUNNER_TEMP/logs"
+          git clone --quiet --bare https://gitlab.com/pqc-hqc/hqc.git "$G"
+          git -C "$G" fetch --quiet origin "refs/merge-requests/20/head:refs/mr20" || echo "merge request ref not fetched"
+          {
+            echo "prepare $(date -u '+%Y-%m-%d %H:%M:%S UTC'), run $GITHUB_RUN_ID, runner ${ImageOS:-?} ${ImageVersion:-?}"
+            echo "v5.1.0 -> $(git -C "$G" rev-parse 'v5.1.0^{commit}')"
+            echo "main -> $(git -C "$G" rev-parse main)"
+            echo "merge request 20 head -> $(git -C "$G" rev-parse refs/mr20 2>/dev/null || echo none)"
+          } | tee "$RUNNER_TEMP/logs/prepare.txt"
+          [ "$(git -C "$G" rev-parse 'v5.1.0^{commit}')" = "$F1" ] || { echo "STOP: v5.1.0 is not $F1"; exit 1; }
+          git -C "$G" cat-file -e "$F2^{commit}" || { echo "STOP: $F2 not available"; exit 1; }
+          git -C "$G" archive "$F1" | tar -x -C "$W/tree-F1"
+          git -C "$G" archive "$F2" | tar -x -C "$W/tree-F2"
+          cp d1/harness/*.c d1/harness/*.sh d1/harness/*.py "$W/harness/"
+          cp d1/harness/data/SHA256-by-commit.json "$W/data/"
+          python3 -I d1/harness/gen_vectors.py "$W/data" d1/harness/data | tee -a "$RUNNER_TEMP/logs/prepare.txt"
+          echo "data manifest sha256 $(sha256sum "$W/data/manifest.json" | cut -d' ' -f1)" | tee -a "$RUNNER_TEMP/logs/prepare.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: d1-work
+          path: ${{ runner.temp }}/work
+          retention-days: 3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: d1-logs-prepare
+          path: ${{ runner.temp }}/logs
+  run:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        config: [R-O3, R-team, V-O3, V-O2, V-team, P-O3, P-O2, P-team, V-O2nw]  # V-O2nw: extra, recorded only
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: d1-work
+          path: work
+      - name: Build and run ${{ matrix.config }}
+        env:
+          CFG: ${{ matrix.config }}
+        run: sh work/harness/run_config.sh "$CFG" "$PWD/work" "$PWD/logs"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: d1-logs-${{ matrix.config }}
+          path: logs
+  evaluate:
+    needs: [prepare, run]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: d1-logs-*
+          path: logs
+          merge-multiple: true
+      - name: Judge the logs against the predictions
+        run: |
+          set -eu
+          python3 -I d1/harness/evaluate.py logs > RESULTS.md
+          head -12 RESULTS.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: d1-results
+          path: |
+            RESULTS.md
+            logs

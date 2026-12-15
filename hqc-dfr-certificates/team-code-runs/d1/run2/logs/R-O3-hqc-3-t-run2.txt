@@ -1,0 +1,3 @@
+META mult 5 n1 56 n2 640 k 24 mode t
+T cases 20872704 mismatch_M 0 mismatch_V 2015744 mismatch_P 0
+END

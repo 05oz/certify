@@ -1,0 +1,17 @@
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+f570f07678ee76f77df3f66c7afd76f8  mean low7 118.9565  log2 L = -126.386172
+fbfe6674f976fbff706f7c68fdfff7fc  mean low7 120.0000  log2 L = -126.266170
+71fae468f3fe7d7bf4e0fdfc7ffcfe7f  mean low7 119.8043  log2 L = -126.289569
+f3687a7efef7f66dfefef875fafa7e7f  mean low7 119.6957  log2 L = -126.302820
+e9767877fc7df5fb7e7575f0f7fa7cfd  mean low7 119.6304  log2 L = -126.307919
+7cffe47afdfdfefdf6f8fde8757be479  mean low7 119.5652  log2 L = -126.317276
+f5f2fe6c6b7ff5f77c73fb797d77fb7b  mean low7 119.5435  log2 L = -126.318852
+74fd7efd76f8797b7c677d797afc7c75  mean low7 119.5000  log2 L = -126.324234
+faf1ff6fedfbf7f9fd747779f1fe6de5  mean low7 119.5000  log2 L = -126.324504
+P4 HQC-1: best message fbfe6674f976fbff706f7c68fdfff7fc, log2 L = -126.266170, written to HQC-1.best.config.json

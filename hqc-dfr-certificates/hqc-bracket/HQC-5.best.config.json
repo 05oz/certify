@@ -1,0 +1,43 @@
+{
+ "config": {
+  "KS": 2000,
+  "P_dp": 96,
+  "P_phi": 384,
+  "Q": 256,
+  "QF": 256,
+  "Q_hg": 256,
+  "block_window": [
+   160,
+   320
+  ],
+  "c_centre": {
+   "c0": 22522,
+   "den": 1000,
+   "half": 480,
+   "num": 444,
+   "sigma0": 29240
+  },
+  "c_shift": 8,
+  "dp_window": {
+   "H0": 10,
+   "Kb": 6,
+   "delta": 38,
+   "sig2": 150
+  },
+  "m_window": [
+   14214,
+   15026
+  ],
+  "tilt": [
+   3,
+   3
+  ],
+  "u_window": [
+   22036,
+   23068
+  ]
+ },
+ "date": "",
+ "message_hex": "f16ee7f1fbfb78edf7ff78fb6bfb74776c75f4fe7fff777ffd7e6cfffdfeff7e",
+ "notes": "best of the base message and the top 8 of search-HQC-5.json"
+}

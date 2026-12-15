@@ -1,5 +1,7 @@
+block_s3_selftest_cpython3.15.2 exit 0
 check_all_py_cpython3.14.7 exit 0
 check_all_py_cpython3.15.2 exit 0
 check_all_py_cpython3.9.6 exit 0
 check_all_sh_cpython3.15.2 exit 0
+s3_recount_cpython3.15.2 exit 0
 tamper_cpython3.15.2 exit 0

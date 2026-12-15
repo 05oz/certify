@@ -1,0 +1,9 @@
+compiler: gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+team flags: -std=c99 -O3 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -mavx -mavx2 -mbmi -mpclmul
+compile src/common/code.c
+compile src/common/crypto_memset.c
+compile src/x86_64/avx256/reed_muller.c
+compile src/x86_64/avx256/hqc-5/reed_solomon.c
+compile src/x86_64/avx256/gf.c
+compile harness.c: -std=gnu11 -O2
+linked /home/runner/work/defense-lab/defense-lab/work/build/V-team/hqc-5/harness

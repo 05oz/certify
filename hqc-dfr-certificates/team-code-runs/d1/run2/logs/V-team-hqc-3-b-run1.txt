@@ -1,0 +1,3 @@
+META mult 5 n1 56 n2 640 k 24 mode b
+B not_applicable
+END

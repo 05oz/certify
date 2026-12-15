@@ -2,7 +2,7 @@
 
 **Archival records (Zenodo):** all versions [doi:10.5281/zenodo.21799111](https://doi.org/10.5281/zenodo.21799111) · Part A (v0.1.x) [doi:10.5281/zenodo.21799112](https://doi.org/10.5281/zenodo.21799112), erratum (v0.1.2) [doi:10.5281/zenodo.21831894](https://doi.org/10.5281/zenodo.21831894) · Part B (v0.2.0) [doi:10.5281/zenodo.21799780](https://doi.org/10.5281/zenodo.21799780), update (v0.2.1) [doi:10.5281/zenodo.21831995](https://doi.org/10.5281/zenodo.21831995) · Part C (v0.3.0) [doi:10.5281/zenodo.21816010](https://doi.org/10.5281/zenodo.21816010) · Part D (v0.4.0) [doi:10.5281/zenodo.21816018](https://doi.org/10.5281/zenodo.21816018) · Part E (v0.5.0) [doi:10.5281/zenodo.21831896](https://doi.org/10.5281/zenodo.21831896) · Part F (v0.6.0) [doi:10.5281/zenodo.21832028](https://doi.org/10.5281/zenodo.21832028) · Part G (v0.7.0) [doi:10.5281/zenodo.21890619](https://doi.org/10.5281/zenodo.21890619) · Part H (v0.8.0) [doi:10.5281/zenodo.21895825](https://doi.org/10.5281/zenodo.21895825) · Part I (v0.9.0) [doi:10.5281/zenodo.21897011](https://doi.org/10.5281/zenodo.21897011) · Part J (v0.10.0) [doi:10.5281/zenodo.21898266](https://doi.org/10.5281/zenodo.21898266) · Part K (v0.11.0) [doi:10.5281/zenodo.21898343](https://doi.org/10.5281/zenodo.21898343) · Part L (v0.12.0) [doi:10.5281/zenodo.21898722](https://doi.org/10.5281/zenodo.21898722) · [erratum v0.12.1: doi:10.5281/zenodo.21910159](https://doi.org/10.5281/zenodo.21910159) · Part M (v0.13.0) [doi:10.5281/zenodo.21898996](https://doi.org/10.5281/zenodo.21898996) · Part N (v0.16.0) [doi:10.5281/zenodo.23792064](https://doi.org/10.5281/zenodo.23792064) · Part L correction and addendum (v0.17.0) [doi:10.5281/zenodo.24123940](https://doi.org/10.5281/zenodo.24123940) · Part O (v0.19.0) [doi:10.5281/zenodo.24550669](https://doi.org/10.5281/zenodo.24550669) · Part P (v0.20.0) [doi:10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984) · Part Q (v0.21.0) [doi:10.5281/zenodo.24763552](https://doi.org/10.5281/zenodo.24763552) · Part R (v0.22.0) [doi:10.5281/zenodo.24807564](https://doi.org/10.5281/zenodo.24807564) · correction rounds v0.14.0 [doi:10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), v0.15.0 [doi:10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031), v0.18.0 [doi:10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538) and v0.21.1 [doi:10.5281/zenodo.24770244](https://doi.org/10.5281/zenodo.24770244) (a correction of Part Q)
 
-Author: Daniel Kirtchakov (Independent researcher, Half Ounce Research) — daniel@halfounce.io. Repository: https://github.com/05oz/certify. Date of this snapshot: 2026-12-04.
+Author: Daniel Kirtchakov (Independent researcher, Half Ounce Research) — daniel@halfounce.io. Repository: https://github.com/05oz/certify. Date of this snapshot: 2026-12-15.
 
 > **Part A erratum — v0.1.2 (2026-08-06).** The Theorem D fiber count of the note over the pullback of `{Δ₂ = 0}` was wrong (stated as 2). The correct set-theoretic fiber sizes are **{3, 1, 0}**; over `{Δ₂ = 0}` the fiber has **three distinct** points (an *apparent* branch locus). No other claim depended on it. v0.1.2 supersedes v0.1.0/v0.1.1 on this point only. Details and independent re-verification: [`paper/ERRATUM-v0.1.2.md`](paper/ERRATUM-v0.1.2.md), scripts in [`scripts/erratum-check/`](scripts/erratum-check/).
 
@@ -46,7 +46,7 @@ certificates and its checkers; the dated novelty sweep of each part is the `SWEE
 | N | Circuit-level distances of the Kishony–Fowler colour-code circuit, d = 3 to 15 | v0.16.0, [10.5281/zenodo.23792064](https://doi.org/10.5281/zenodo.23792064), 2026-10-29 | `colorcode-dcirc-paper/`, `colorcode-dcirc-certificates/` |
 | O | An explicit oriented graph gives k(3,6) ≥ 73 (Erdős Problem #112) | v0.19.0, [10.5281/zenodo.24550669](https://doi.org/10.5281/zenodo.24550669), 2026-11-26 | `k36/` |
 | P | Minimum distances of 5G NR LDPC codes of base graph 1, a check of arXiv:2607.04716 | v0.20.0, [10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984), 2026-12-02 | `nr-ldpc-paper/`, `nr-ldpc-certificates/`, `nr-ldpc-scripts/` |
-| Q | HQC v5.1 for fixed messages: a certified lower bound in Model 2 on the probability that more than t1 inner blocks fail | v0.21.0, [10.5281/zenodo.24763552](https://doi.org/10.5281/zenodo.24763552), 2026-12-02; corrected in v0.21.1, [10.5281/zenodo.24770244](https://doi.org/10.5281/zenodo.24770244), 2026-12-03 | `hqc-dfr-paper/`, `hqc-dfr-certificates/` |
+| Q | HQC v5.1: certified bounds in Model 2 on the probability that more than t1 inner blocks fail, from below for fixed messages and from above for every message | v0.21.0, [10.5281/zenodo.24763552](https://doi.org/10.5281/zenodo.24763552), 2026-12-02; corrected in v0.21.1, [10.5281/zenodo.24770244](https://doi.org/10.5281/zenodo.24770244), 2026-12-03; revised in v0.23.0, 2026-12-15 | `hqc-dfr-paper/`, `hqc-dfr-certificates/` |
 | R | The dimer singlet state of the spin-1/2 Shastry–Sutherland model is a ground state for 0 ≤ J'/J ≤ 1217/2000 | v0.22.0, [10.5281/zenodo.24807564](https://doi.org/10.5281/zenodo.24807564), 2026-12-04 | `ssm/` |
 | Corrections | Correction rounds across the parts, indexed in [CORRECTIONS.md](CORRECTIONS.md) | v0.14.0, [10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), 2026-08-13; v0.15.0, [10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031), 2026-08-14; v0.18.0, [10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538), 2026-11-25 | top level |
 
@@ -748,48 +748,106 @@ codewords in the paper's Table 3 is reproduced. Paper: [`nr-ldpc-paper/note.pdf`
   [`nr-ldpc-certificates/README.md`](nr-ldpc-certificates/README.md) gives the commands and the recorded times.
 - Decision log: [`nr-ldpc-paper/FIXLOG.md`](nr-ldpc-paper/FIXLOG.md).
 
-## Part Q: HQC v5.1 for fixed messages, the tie rule of its inner decoder, and a certified lower bound in Model 2 on the probability that more than t1 inner blocks fail (v0.21.0; corrected in v0.21.1)
+## Part Q: HQC v5.1, the tie rule of its inner decoder, and certified bounds in Model 2 on the probability that more than t1 inner blocks fail, from below for fixed messages and from above for every message (v0.21.0; corrected in v0.21.1; revised in v0.23.0)
 
-**For two fixed messages, the probability that more than t1 inner blocks fail is above the Table 8 value of the
-HQC specification, inside the specification's own Model 2 and for its decoder pseudocode.** The HQC
-specification, Version 5.1 (2026/11/09), derives its decryption failure rate (Section 6.1, Tables 8 and 16) for a
-uniformly random message, while the delta-correctness of its Definition 6.2.1, used by Theorem 6.4, takes the
-maximum over messages; Section 6.2.2 joins the two by stating that the failure condition, which it writes as a
-condition on the weight of the error, does not depend on the message. With the decoder that the specification states, which breaks ties in the inner code by the smallest
-index, a block whose byte has low 7 bits a loses an exact two-way tie with probability a/127 in the specification's error models, so the failure of an
-inner block, and the event that Section 6.1 bounds, depend on the message. For the HQC-1 message `f570f07678ee76f77df3f66c7afd76f8` the certified lower bound is
-L >= 8.9943e-39 > 2^-127 (log2 L = -126.3862), and for the HQC-5 message
-`79fffc707273f77878f7787476f6f0fdf4fc7577fae16a6367e76b78fee47ee3` it is L >= 1.1808e-77 > 2^-256
-(log2 L = -255.5487). The bounds concern the event that Equation (9) of the specification counts (more than t1
-wrong inner blocks), not decryption failure itself; they do not show that delta exceeds the Table 8 value. No
-attack is claimed, and HQC-3 is not decided. Paper: [`hqc-dfr-paper/note.pdf`](hqc-dfr-paper/note.pdf) (corrected in v0.21.1, [doi:10.5281/zenodo.24770244](https://doi.org/10.5281/zenodo.24770244)).
+**Inside the HQC specification's own Model 2 and for its decoder pseudocode, the probability that more than t1
+inner blocks fail is above the Table 8 value for two fixed messages of HQC-1 and two of HQC-5, and below 2^-192 for
+every message of HQC-3.** The HQC specification, Version 5.1 (2026/11/09), derives its decryption failure rate (Section
+6.1, Tables 8 and 16) for a uniformly random message, while the delta-correctness of its Definition 6.2.1, used by
+Theorem 6.4, takes the maximum over messages; Section 6.2.2 joins the two by stating that the failure condition,
+which it writes as a condition on the weight of the error, does not depend on the message. With the decoder that
+the specification states, which breaks ties in the inner code by the smallest index, a block whose byte has low 7
+bits a loses an exact two-way tie with probability a/127 in the specification's error models, so the failure of an
+inner block, and the event that Section 6.1 bounds, depend on the message. From below, for one message per
+parameter set (the largest of nine computed, from a search of a stated family), the certified lower bounds are 2^-126.27 for HQC-1 (message
+`fbfe6674f976fbff706f7c68fdfff7fc`) and 2^-254.99 for HQC-5, above the Table 8 values 2^-127 and 2^-256, and
+2^-193.40 for HQC-3, below 2^-192. From above, for every message: at most 2^-122.22 for HQC-1, at most 2^-247.99
+for HQC-5, and below 2^-192 for HQC-3 (at most 2^-192.24). The bounds concern the event that Equation (9) of the
+specification counts (more than t1 wrong inner blocks); the upper bounds do not depend on the message, so inside
+Model 2, and under a supposition on RS.Decode taken from the specification and not checked, they also bound the
+delta of Definition 6.2.1. No lower bound on decryption failure itself is given, the
+note does not show that delta exceeds a Table 8 value, and no attack is claimed. The certificates of v0.21.1, for
+two other messages (2^-126.39 for HQC-1 and 2^-255.55 for HQC-5), remain valid. Paper:
+[`hqc-dfr-paper/note.pdf`](hqc-dfr-paper/note.pdf) (revised in v0.23.0).
 
 - **Credit.** The scheme, its decoder, the tie-breaking lemma (Lemma 6.2) and the tables are the HQC team's; the
   specification credits Model 2 and Equation (9) to its references. The general point that a failure rate gives
   delta-correctness when decryption failure does not depend on the message is due to Drucker, Gueron, Kostic and
   Persichetti (2021). The HQC decoder audit of pq-verify (N. C. Maino, October 2026) had run the HQC team's
   reference decoder on tied blocks before this note, and its source states in general form a fact of section
-  3 (section 6 of the note); section 7.5 of the note says what it covers. No priority
-  and no method is claimed. What was searched and read, with dates, is in
+  3 (section 7 of the note); section 8.5 of the note says what it covers. The tests of the team's code in v0.23.0
+  compare its outputs with a model of the specification, the way of testing of pq-verify, and their results on the
+  team's AVX2 decoder reproduce one of the two defects that N. C. Maino and T. Ahmadieh report and are consistent
+  with the other. No priority and no method is claimed. What
+  was searched and read, with dates, is in
   [SWEEP-RECORD-HQC-DFR-2026-11-17.md](SWEEP-RECORD-HQC-DFR-2026-11-17.md); the dated record, with the private
-  notice given to the HQC team before release, is in [`hqc-dfr-paper/PROVENANCE.md`](hqc-dfr-paper/PROVENANCE.md).
-- **Kinds of evidence.** The two lower bounds are certificates: a standard-library verifier recomputes every number
-  of the bound in integer arithmetic, with every rounding in the direction that lowers L, and decides the comparison with
-  Table 8 as a comparison of integers. The facts about the decoder are exact and are checked again by a second,
-  separately written program, which also checks the tie rule at every offset at multiplicity 3 and the parameters
-  against values
-  the specification derives from them. The step in the specification's text is an argument, stated in the note
-  with its citations. So far the verifier has run on one machine only (macOS; CPython 3.9, 3.14 and 3.15).
-- **Replay now:** from `hqc-dfr-certificates/`, `python3 -I check_all.py` (about half a minute; standard-library
-  Python 3.9 or later), or `sh check_all.sh`. The tamper battery and the rebuild of the certificates take longer;
+  notices given to the HQC team before release, is in [`hqc-dfr-paper/PROVENANCE.md`](hqc-dfr-paper/PROVENANCE.md).
+- **Kinds of evidence.** The lower bounds are certificates: a standard-library verifier recomputes every number
+  of the bound in integer arithmetic, with every rounding in the direction that lowers L, and decides the
+  comparison with Table 8 as a comparison of integers. The upper bounds are certified the same way, by
+  recomputation: the bracket programs, loading the same verifier unchanged, recompute each recorded bound in
+  integer arithmetic, with every rounding in the direction that keeps it a bound; for each parameter set the same
+  programs recomputed them on GitHub-hosted runners (8 to 94 minutes each), a replay and not an independent
+  implementation. `check_all.py` checks the records' hashes, published values and order without recomputing them. The facts about the
+  decoder are exact and are checked again by a second, separately written program, which also checks the tie rule
+  at every offset at multiplicity 3 and the parameters of HQC-1 and HQC-5 against values the specification
+  derives from them; those of HQC-3, by a third program (`hqc-bracket/hqc3_params_check.py`, step 8 of
+  `check_all.py`), against the specification's rule for n and the values of its Table 15. The
+  runs on the HQC team's code are tests on chosen inputs, not proofs. The step in the specification's text is an
+  argument, stated in the note with its citations. `check_all.py` has run on macOS (CPython 3.9, 3.14 and 3.15)
+  and, from a clean copy, on a GitHub-hosted Linux runner (CPython 3.9, 3.12, 3.14 and 3.15); the bracket
+  programs, which load the verifier, also ran on GitHub-hosted Linux runners (CPython 3.12.16).
+- **Replay now:** from `hqc-dfr-certificates/`, `python3 -I check_all.py` (138 to 155 s in the
+  recorded replay; standard-library Python 3.9 or later), or `sh check_all.sh`: the five certificates, the
+  separate check, the hashed files and records of the bracket and of the runs on the team's code, and the
+  parameters of HQC-3, in nine steps. The bracket checks, the tamper battery and the rebuild take longer, and the
+  runs on the HQC team's code need its sources, GCC 13 and Linux on x86_64;
   [`hqc-dfr-certificates/README.md`](hqc-dfr-certificates/README.md) gives the commands and the recorded times.
+- **v0.23.0 (revision).** New: section 5 of the note, with the upper bound for every message, inside Model 2 and for the
+  decoder of Section 3.5 (Theorem 2), and the bound on delta that follows, under a supposition on RS.Decode taken from the specification; three messages found by a search of stated families, with their
+  certificates; the runs of 3 and 4 December 2026 on release v5.1.0 of the HQC team's code; the paragraph on
+  hybrids. The predictions for every quantity of the bracket were fixed by SHA-256 before any bracket program
+  existed; three missed, all for HQC-3
+  ([`hqc-bracket/RESULTS-bracket.md`](hqc-dfr-certificates/hqc-bracket/RESULTS-bracket.md)). The sentences of
+  v0.21.1 that said the team's code had not been compiled or run, true when v0.21.1 was released, are replaced.
+  The verifier, the two certificates of v0.21.1 and their numbers are unchanged. Claude Mythos 5.2 (Anthropic)
+  reviewed the candidate of this revision three times: twice on 5 December 2026 (00:43 to 00:56 UTC and 05:07 to
+  05:20 UTC) and once on 8 December 2026 (22:20 to 22:32 UTC), the third time with the release notes, the commit
+  message, the release script and the two texts that give notice of the results (to the HQC team, and a comment for
+  public posting). Each time it read the files and ran nothing, and nothing it found moves a published number. A
+  separate check by Claude tested each finding against the files, or by experiment on copies, before any change: of
+  the 28 findings and doubts of the first review, 22 were confirmed, two confirmed in part, three answered and one
+  refuted; of the 16 of the second, 13 were confirmed (one of them wider than stated) and the three doubts refuted;
+  of the 23 of the third, the 16 findings were confirmed and, of the seven doubts, three were taken, one confirmed,
+  two refuted and one left unchanged. After the second review `check_all.py` passed from a clean copy on a
+  GitHub-hosted Linux runner (5 December 2026, 05:33 to 05:47 UTC). On 8 December 2026 (09:57 to 11:21 UTC) a
+  session of Claude Fable 5.2 (Anthropic) that had made none of the changes gated the fourth candidate: it ran
+  `check_all.py` under three interpreters and through `check_all.sh`, the tamper battery, the longer runs and every
+  earlier test case of the checker, and compared the texts with the shipped files. Of the five defects it reported,
+  all in texts, a separate check confirmed four, which were fixed, and refuted one. A second such session then
+  gated the fifth candidate and the staged release (11:43 to 11:57 UTC), with three trial runs of the release
+  script on copies; it found no defect in the candidate and one in the release script, which was fixed, and it
+  checked the two texts of notice against the note (nine findings, fixed or answered; its second pass found none).
+  The changes that followed the third review were made by a session of Claude Fable 5.2 (Anthropic) and are the
+  sixth candidate. A fresh agent of Claude Fable 5.2 that had made none of the changes, started and briefed by that
+  session, then checked the sixth candidate, the staged release and the two texts of notice (8 December 2026, 23:35
+  UTC, to 9 December 2026, 00:24 UTC), with `check_all.py` from a clean copy and runs of the release script on
+  copies: no defect in the candidate or in the texts of notice, and two in a working description of the staged
+  release, which were corrected. The HQC team was given private notice of the results on 9 December 2026 (01:31
+  UTC), with the sixth candidate attached. The notice had first been planned for 10 December 2026; the one date
+  that names its day, in the comment, was changed to match before the send, and a fresh agent that had not made
+  the change found it to be the only difference from the checked texts. The date of the notice in the note, its
+  row in the provenance table and this record were entered afterwards and are outside those checks; they change
+  no file of `hqc-dfr-certificates/`. Every review was made by Claude. Details: the changes section of the note,
+  section 11 of [`hqc-dfr-certificates/README.md`](hqc-dfr-certificates/README.md), and H-55 to H-71 of the
+  decision log.
 - **v0.21.1 (correction).** A review of the released files by Claude Mythos 5.2 (Anthropic) found nothing that
   moves the numbers, but found that the checks anchored less than they appeared to and that six statements of
   the note, the README and the verifier said more than the code did. A separate check tested each finding
   against the code, confirming the defects and refuting three of the doubts, and the same model reviewed the
-  corrections before their release. v0.21.1 corrects the statements and hardens the checks; the certificates and the numbers are
-  unchanged. Details: section 9 of [`hqc-dfr-certificates/README.md`](hqc-dfr-certificates/README.md) and H-49 to H-54 of
-  the decision log.
+  corrections before their release. v0.21.1 corrects the statements and hardens the checks; the certificates and
+  the numbers are unchanged. Details: section 12 of [`hqc-dfr-certificates/README.md`](hqc-dfr-certificates/README.md)
+  and H-49 to H-54 of the decision log.
 - Decision log: [`hqc-dfr-paper/FIXLOG.md`](hqc-dfr-paper/FIXLOG.md).
 
 ## Part R: the dimer singlet state of the spin-1/2 Shastry–Sutherland model is a ground state for 0 ≤ J'/J ≤ 1217/2000 (v0.22.0)
@@ -826,7 +884,7 @@ with an older estimate of 0.7 ± 0.01 (section 5.2 of the note). Paper: [`ssm/no
 
 ```
 README.md            this file
-CORRECTIONS.md       dated index of the correction rounds (v0.14.0, v0.15.0, v0.17.0, v0.18.0, v0.21.1)
+CORRECTIONS.md       dated index of the correction rounds (v0.14.0, v0.15.0, v0.17.0, v0.18.0, v0.21.1, v0.23.0)
 PROVENANCE.md        timeline, what is new, how to verify, what is not claimed (§§1-4 Part A, §5 Part B)
 SWEEP-RECORD-2026-08-05.md  the pre-release prior-art record of the first public release (Part A)
 CITATION.cff         citation metadata
@@ -970,13 +1028,17 @@ nr-ldpc-scripts/       tamper_demo.py (41 controls) + the second search program 
                        mk_tri.py, mk_punct_tri.py and run_qcdfs.sh)
 SWEEP-RECORD-NR-LDPC-2026-11-17.md  dated record of what was searched and read
 
-  -- Part Q: HQC v5.1, fixed messages, more than t1 inner-block failures in Model 2 (v0.21.0; v0.21.1) --
+  -- Part Q: HQC v5.1, more than t1 inner-block failures in Model 2, from both sides (v0.21.0; v0.21.1; v0.23.0) --
 hqc-dfr-paper/         note (Markdown + PDF) + FIXLOG.md + PROVENANCE.md
-hqc-dfr-certificates/  two certificates (cert/HQC-1.cert.json, cert/HQC-5.cert.json) + stdlib verifier and
-                       builder (verify_hqc_lb.py) + tie_rule_check.py (separate check of the decoder facts,
-                       the tie rule at every offset and the parameters) + check_all.py and check_all.sh
+hqc-dfr-certificates/  five certificates (cert/HQC-1.cert.json, cert/HQC-5.cert.json of v0.21.1; the three
+                       of v0.23.0 in hqc-bracket/) + stdlib verifier and builder (verify_hqc_lb.py)
+                       + tie_rule_check.py (separate check of the decoder facts, the tie rule at every offset
+                       and the parameters) + check_all.py and check_all.sh (nine steps)
                        + tamper/run_tamper_tests.py (31 one-field tampers)
-                       + build/ (the two configurations) + logs/ + SHA256SUMS
+                       + build/ (the two configurations of v0.21.1) + logs/ + SHA256SUMS
+                       + hqc-bracket/ (the message search, the upper bounds and their checks, the
+                       predictions, results and logs) + team-code-runs/ (the runs on the HQC team's code:
+                       predictions, harnesses, workflows, logs and judgements)
 SWEEP-RECORD-HQC-DFR-2026-11-17.md  dated record of what was searched and read
 
   -- Part R: the dimer singlet state of the Shastry-Sutherland model, J'/J <= 1217/2000 (v0.22.0) --
@@ -995,6 +1057,7 @@ Dual license by content type:
 
 - **Code and machine-readable certificate files** — everything under `scripts/`, `certificates/`, `qec-scripts/`, `qec-certificates/`, and the corresponding `*-scripts/` and `*-certificates/` directories of the later parts (`tt3-`, `qec1435-`, `cfr-`, `mps-`, `k34-`, `wedge-`, `kelmans-`, `k34add-`, `wedge2-`, `demag-`, `zefoz-`, `colorcode-dcirc-`, `nr-ldpc-`, `hqc-dfr-`), and `k36/scripts/` and `k36/certificates/` of Part O — are licensed under the **Apache License 2.0** ([LICENSE-CODE](LICENSE-CODE)).
 - **Documentation and the paper** — `paper/`, `README.md`, `PROVENANCE.md`, and all other prose — are licensed under **CC BY 4.0** ([LICENSE-DOCS](LICENSE-DOCS)).
+- **Lines of the HQC team's code quoted in Part Q** (in `hqc-dfr-certificates/team-code-runs/d1/D1-PREDICTIONS-v1.md`: field F4, the fragments in fields F2 and F8, and section 11; and the messages of GCC in the build logs of `hqc-dfr-certificates/team-code-runs/`) are the team's code, in the public domain according to the file LICENSE of its release v5.1.0; neither license above applies to them.
 
 ## Platforms
 
@@ -1016,11 +1079,13 @@ Part K `wedge2-certificates/check_wedge2.py`; Part L `demag-certificates/check_d
 `nr-ldpc-certificates/check_all.py`, `nrcode.py`, `check_facts.py`, `check_words.py`, `check_lists.py`,
 `check_pairs.py`, `check_spectra.py`, `check_logs.py`, `lowweight_search.py`, `restricted_search.py`,
 `lift_check.py`, `bg1tab.py`; Part Q
-`hqc-dfr-certificates/verify_hqc_lb.py`, `tie_rule_check.py`, `check_all.py`; Part R
+`hqc-dfr-certificates/verify_hqc_lb.py`, `tie_rule_check.py`, `check_all.py`, the twelve programs of
+`hqc-dfr-certificates/hqc-bracket/` (which also import one another) and the ten Python scripts of
+`hqc-dfr-certificates/team-code-runs/`; Part R
 `ssm/scripts/check_ssm.py`, `checker2.py`, `tamper_test.py`, `tamper2.py`, `structure.py`. Between
 them they import nothing outside the Python standard library (re-confirmed by AST scan over all
 23 files, 2026-08-12; Part N's six on 2026-10-29; Part L's `check_remainder_bound.py` and
-`series_terms.py` on 2026-11-10; Part P's twelve and Part Q's three on 2026-11-17; Part R's five on 2026-12-04), with one optional exception: Part R's `checker2.py` imports python-flint when it is installed and then uses its exact integer matrix products; without it, or with `--engine stdlib`, it computes the same products with Python integers.
+`series_terms.py` on 2026-11-10; Part P's twelve and Part Q's three on 2026-11-17; Part R's five on 2026-12-04; Part Q's twenty-two new files on 2026-12-05), with one optional exception: Part R's `checker2.py` imports python-flint when it is installed and then uses its exact integer matrix products; without it, or with `--engine stdlib`, it computes the same products with Python integers.
 
 Outside Part A, and apart from the optional python-flint engine of Part R's `checker2.py` described
 above, six scripts use third-party packages, and none is in any trusted base. Three are
@@ -1055,7 +1120,7 @@ LRAT replays and the full n = 10 tournament sweep. That replay predates Parts G�
 which were released the day before it; those checkers are standard-library-only and
 OS-independent by inspection but have not been independently replayed on Windows. Part N was run on
 2026-10-28 on GitHub-hosted Linux and Windows runners under Python 3.9 and 3.14; see
-`colorcode-dcirc-certificates/README.md`, Platforms. Part P has been run on macOS only (CPython 3.15); its second search program is C and is not needed for any check. Part Q has been run on macOS only (CPython 3.9, 3.14 and 3.15). Reports from other platforms are welcome and will be credited.
+`colorcode-dcirc-certificates/README.md`, Platforms. Part P has been run on macOS only (CPython 3.15); its second search program is C and is not needed for any check. Part Q's `check_all.py` has been run on macOS (CPython 3.9, 3.14 and 3.15) and, from a clean copy, on a GitHub-hosted Linux runner (CPython 3.9, 3.12, 3.14 and 3.15); its bracket programs, which load its verifier, also ran on GitHub-hosted Linux runners (CPython 3.12.16), and the runs on the HQC team's code were made on GitHub-hosted Linux runners only. Reports from other platforms are welcome and will be credited.
 
 ## Citing
 

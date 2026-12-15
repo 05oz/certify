@@ -1,0 +1,10 @@
+  [PASS] task 6: RM(1,3) x1, all patterns   a wrong byte implies G for every byte, weight and top bit; Dawson-Sankoff count <= |G| <= upper count; |G| = 0 below h; S1 and S2 exact; the all-ones byte fails exactly on G; failures grow with the bit set of a. Counts monotone in the integer order of a: no (recorded, not predicted)
+  [PASS] task 6: RM(1,3) x2, all patterns   a wrong byte implies G for every byte, weight and top bit; Dawson-Sankoff count <= |G| <= upper count; |G| = 0 below h; S1 and S2 exact; the all-ones byte fails exactly on G; failures grow with the bit set of a. Counts monotone in the integer order of a: no (recorded, not predicted)
+  [PASS] task 6: RM(1,4) x1, all patterns   a wrong byte implies G for every byte, weight and top bit; Dawson-Sankoff count <= |G| <= upper count; |G| = 0 below h; S1 and S2 exact; the all-ones byte fails exactly on G; failures grow with the bit set of a. Counts monotone in the integer order of a: yes (recorded, not predicted)
+  [PASS] task 6: S2 exact, h = 1            all 2^4 patterns, four disjoint sign choices of Q2 patterns each
+  [PASS] task 6: S2 exact, h = 2            all 2^8 patterns, four disjoint sign choices of Q2 patterns each
+  [PASS] task 6: S2 exact, h = 3            all 2^12 patterns, four disjoint sign choices of Q2 patterns each
+  [PASS] task 7: swapped run_dp (toy)       3 blocks of 4 bits: at most the exact value and within 2^-50
+
+7 checks passed, 0 failed ; run time 0.5 s
+SELF-TEST PASSED

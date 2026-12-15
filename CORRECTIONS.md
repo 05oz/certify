@@ -1,3 +1,65 @@
+# CORRECTIONS: v0.23.0 Part Q revision
+
+Written 2026-12-05 (UTC), with additions of 2026-12-08 and 2026-12-09 on its reviews and its notice, for the release of v0.23.0. This round
+revises Part Q (v0.21.1, doi:10.5281/zenodo.24770244).
+
+**No certified value changed.** The verifier, the two certificates of v0.21.1, their configurations and their
+numbers are byte-identical to v0.21.1. The revision adds results: an upper bound for every message on the
+probability of the event of Equation (9) inside Model 2 and for the decoder of Section 3.5, three certificates
+for messages found by a search of
+stated families, and runs on release v5.1.0 of the HQC team's code. They are listed in the section "Changes in
+version 0.23.0" of `hqc-dfr-paper/note.md`, in section 11 of `hqc-dfr-certificates/README.md` and in the entries
+from H-55 on of `hqc-dfr-paper/FIXLOG.md`. These statements of v0.21.1 are replaced or withdrawn (H-59); the
+first three were true when v0.21.1 was released.
+
+1. **Not compiled or run.** The note of v0.21.1 (its sections 3, 5 and 7.5, and the reference [Ref]) and the
+   README of `hqc-dfr-certificates/` (condition 3 of section 1, section 7, and section 9 under "Unchanged") said
+   that we had not compiled or run the HQC team's implementation. v0.21.1 was released at 05:25 UTC on 3 December
+   2026; the team's sources were first compiled, and not run, at 09:30 UTC, and first ran on a GitHub-hosted
+   runner at 09:32 UTC the same day. The sentences are replaced by the record of the runs (section 8.5 of the
+   note, section 8 of the README).
+2. **HQC-3.** "HQC-3 is not decided" (the top-level README) and "HQC-3 is not covered" (the README of
+   `hqc-dfr-certificates/`) are replaced by the bounds for HQC-3 of v0.23.0.
+3. **One machine.** "So far the verifier has run on one machine only" (the top-level README) and "All runs so
+   far were made on one machine" (the README of `hqc-dfr-certificates/`) are replaced: the bracket programs,
+   which load the verifier, also ran on GitHub-hosted Linux runners, and `check_all.py` passed from a clean copy
+   on one.
+4. **Python 3.8.** The statement of the README of `hqc-dfr-certificates/` that the programs would run under
+   Python 3.8, which rested on an inspection, is withdrawn: `check_all.py` changed and was not inspected again.
+   The stated minimum is now Python 3.9, the oldest version on which the checks were run.
+
+Review of this round. Claude Mythos 5.2 (Anthropic) reviewed the candidate three times: twice on 5 December 2026
+(00:43 to 00:56 UTC and 05:07 to 05:20 UTC) and once on 8 December 2026 (22:20 to 22:32 UTC), the third time with
+the release notes, the commit message, the release script and the two texts that give notice of the results (to
+the HQC team, and a comment for public posting). Each time it read the files and ran nothing, and nothing it
+found moves a published number. A separate check by Claude tested each finding against the files, or by
+experiment on copies, before any change: of the 28 findings and doubts of the first review, 22 were confirmed,
+two confirmed in part, three answered and one refuted; of the 16 of the second, 13 were confirmed (one of them
+wider than stated) and the three doubts refuted; of the 23 of the third, the 16 findings were confirmed and, of
+the seven doubts, three were taken, one confirmed, two refuted and one left unchanged. After the second review
+`check_all.py` passed from a clean copy on a GitHub-hosted Linux runner (5 December 2026, 05:33 to 05:47 UTC). On
+8 December 2026 (09:57 to 11:21 UTC) a session of Claude Fable 5.2 (Anthropic) that had made none of the changes
+gated the fourth candidate: it ran `check_all.py` under three interpreters and through `check_all.sh`, the tamper
+battery, the longer runs and every earlier test case of the checker, and compared the texts with the shipped
+files. Of the five defects it reported, all in texts, a separate check confirmed four, which were fixed, and
+refuted one. A second such session then gated the fifth candidate and the staged release (11:43 to 11:57 UTC),
+with three trial runs of the release script on copies; it found no defect in the candidate and one in the release
+script, which was fixed, and it checked the two texts of notice against the note (nine findings, fixed or
+answered; its second pass found none). The changes that followed the third review were made by a session of
+Claude Fable 5.2 (Anthropic) and are the sixth candidate. A fresh agent of Claude Fable 5.2 that had made none of
+the changes, started and briefed by that session, then checked the sixth candidate, the staged release and the two
+texts of notice (8 December 2026, 23:35 UTC, to 9 December 2026, 00:24 UTC), with `check_all.py` from a clean copy
+and runs of the release script on copies: no defect in the candidate or in the texts of notice, and two in a
+working description of the staged release, which were corrected. The HQC team was given private notice of the
+results on 9 December 2026 (01:31 UTC), with the sixth candidate attached. The notice had first been planned for
+10 December 2026; the one date that names its day, in the comment, was changed to match before the send, and a
+fresh agent that had not made the change found it to be the only difference from the checked texts. The date of
+the notice in the note, its row in the provenance table and this record were entered afterwards and are outside
+those checks; they change no file of `hqc-dfr-certificates/`. Every review was made by Claude. Record: H-63 to H-71
+of `hqc-dfr-paper/FIXLOG.md`.
+
+---
+
 # CORRECTIONS: v0.21.1 Part Q round
 
 Dated 2026-12-03 (UTC). This round corrects Part Q (v0.21.0, doi:10.5281/zenodo.24763552).

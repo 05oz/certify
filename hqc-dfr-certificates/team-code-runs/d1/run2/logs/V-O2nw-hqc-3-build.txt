@@ -1,0 +1,18 @@
+compiler: gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+team flags: -std=c99 -O2 -Wall -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -mavx -mavx2 -mbmi -mpclmul
+compile src/common/code.c
+compile src/common/crypto_memset.c
+compile src/x86_64/avx256/reed_muller.c
+In function ‘find_peaks’,
+    inlined from ‘reed_muller_decode’ at /home/runner/work/defense-lab/defense-lab/work/tree-F1/src/x86_64/avx256/reed_muller.c:284:28:
+/home/runner/work/defense-lab/defense-lab/work/tree-F1/src/x86_64/avx256/reed_muller.c:232:37: warning: ‘tmp’ is used uninitialized [-Wuninitialized]
+  232 |         result |= message_mask & ptr[i];
+      |                                  ~~~^~~
+/home/runner/work/defense-lab/defense-lab/work/tree-F1/src/x86_64/avx256/reed_muller.c: In function ‘reed_muller_decode’:
+/home/runner/work/defense-lab/defense-lab/work/tree-F1/src/x86_64/avx256/reed_muller.c:193:13: note: ‘tmp’ was declared here
+  193 |     __m256i tmp = (__m256i){0ULL, 0ULL, 0ULL, 0ULL};
+      |             ^~~
+compile src/x86_64/avx256/hqc-3/reed_solomon.c
+compile src/x86_64/avx256/gf.c
+compile harness.c: -std=gnu11 -O2
+linked /home/runner/work/defense-lab/defense-lab/work/build/V-O2nw/hqc-3/harness

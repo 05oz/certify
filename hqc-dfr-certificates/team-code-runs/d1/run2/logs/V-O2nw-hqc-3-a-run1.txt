@@ -1,0 +1,30 @@
+META mult 5 n1 56 n2 640 k 24 mode a
+SAMPLE A1 id 0 out 80 M 00 V 00 P 00
+SAMPLE A1 id 1 out 80 M 00 V 00 P 00
+SAMPLE A1 id 2 out 82 M 02 V 02 P 02
+SAMPLE A1 id 3 out 82 M 02 V 02 P 02
+SAMPLE A1 id 4 out 84 M 04 V 04 P 04
+SAMPLE A1 id 5 out 84 M 04 V 04 P 04
+A A1 cases 65024 mismatch_M 32512 mismatch_V 32512 mismatch_P 32512 out_a 16256 out_b 16256 out_c 0 out_other 32512 vs_reversed 65024 vs_fullbyte 48768
+SAMPLE A2 id 0 out 80 M 00 V 00 P 00
+SAMPLE A2 id 1 out 80 M 00 V 00 P 00
+SAMPLE A2 id 2 out 82 M 02 V 02 P 02
+SAMPLE A2 id 3 out 82 M 02 V 02 P 02
+SAMPLE A2 id 4 out 84 M 04 V 04 P 04
+SAMPLE A2 id 5 out 84 M 04 V 04 P 04
+A A2 cases 65024 mismatch_M 32512 mismatch_V 32512 mismatch_P 32512 out_a 16256 out_b 16256 out_c 0 out_other 32512 vs_reversed 0 vs_fullbyte 0
+SAMPLE A3 id 0 out 80 M 00 V 00 P 00
+SAMPLE A3 id 1 out 80 M 00 V 00 P 00
+SAMPLE A3 id 2 out 82 M 02 V 02 P 02
+SAMPLE A3 id 3 out 82 M 02 V 02 P 02
+SAMPLE A3 id 4 out 84 M 04 V 04 P 04
+SAMPLE A3 id 5 out 84 M 04 V 04 P 04
+A A3 cases 65024 mismatch_M 32512 mismatch_V 32512 mismatch_P 32512 out_a 8128 out_b 8128 out_c 8128 out_other 40640 vs_reversed 0 vs_fullbyte 0
+SAMPLE A4 id 0 out 80 M 00 V 00 P 00
+SAMPLE A4 id 1 out 80 M 00 V 00 P 00
+SAMPLE A4 id 2 out 82 M 02 V 02 P 02
+SAMPLE A4 id 3 out 82 M 02 V 02 P 02
+SAMPLE A4 id 4 out 84 M 04 V 04 P 04
+SAMPLE A4 id 5 out 84 M 04 V 04 P 04
+A A4 cases 65024 mismatch_M 48768 mismatch_V 32512 mismatch_P 48768 out_a 8128 out_b 8128 out_c 0 out_other 48768 vs_reversed 0 vs_fullbyte 0
+END

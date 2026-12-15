@@ -1,8 +1,8 @@
 {
-  "title": "Certify v0.22.0: Part R, the dimer singlet state of the spin-1/2 Shastry-Sutherland model is a ground state for J'/J <= 1217/2000",
-  "description": "<p>Part R of Certify. The dimer singlet state of the spin-1/2 Shastry-Sutherland model is a ground state for 0 ≤ J'/J ≤ 1217/2000 = 0.6085 on every even L × L torus with L ≥ 12, and for 0 ≤ J'/J ≤ 3/5 with L ≥ 10. On the infinite lattice the same ranges hold as a decomposition into local positive terms that annihilate the dimer state.</p><p>Both certificates (exact rational, for clusters of 16 and 14 spins) pass two separately written exact checkers on the author's machine and, on 2026-12-03, on a GitHub-hosted runner. On a second runner the first checker was run on the 14-spin certificate only.</p><p>A rigorous or certified lower bound above 0.5914 (Löw and Müller-Hartmann, 2002) was not found in the sources read, as of 2026-12-03.</p><p>Review: the mathematics reviewer the protocol asks for was not available. Claude Mythos reviewed instead (a self-review), in two rounds on 2026-12-03, both returning FIX; neither faulted the theorem, the proof or a certified number. No independent mathematics review has been made.</p><p>Not claimed: the transition point, uniqueness of the ground state, other tori, or anything about SrCu2(BO3)2.</p><p>Replay: Section 4 of the note, from ssm/.</p>",
+  "title": "Certify v0.23.0: Part Q, revised: HQC v5.1, the tie rule of its inner decoder, and certified bounds in Model 2 on the probability that more than t1 inner blocks fail, from below for fixed messages and from above for every message",
+  "description": "<p>This release revises Part Q (v0.21.0, doi:10.5281/zenodo.24763552; corrected in v0.21.1, doi:10.5281/zenodo.24770244). In Model 2 of the HQC specification, Version 5.1, and for its decoder pseudocode of Section 3.5, it bounds from above, for every message, the probability that more than t1 inner blocks fail, the event that Equation (9) of the specification counts: at most 2^-122.22 for HQC-1, at most 2^-247.99 for HQC-5, and below 2^-192 for HQC-3 (at most 2^-192.24). These upper bounds do not depend on the message, so inside Model 2, and under a supposition on the Reed-Solomon decoder taken from the specification and not checked, they also bound the delta of Definition 6.2.1. They are certified by recomputation: the bracket programs recompute each recorded bound in integer arithmetic, with every rounding in the direction that keeps it a bound, and the same programs recomputed them on GitHub-hosted runners.</p><p>From below, one message per parameter set, the largest of nine computed from a search of a stated family, has a certified lower bound of 2^-126.27 for HQC-1 and 2^-254.99 for HQC-5, above the Table 8 values 2^-127 and 2^-256, and of 2^-193.40 for HQC-3, below 2^-192. The two certificates of v0.21.1, for two other messages, remain valid, and the verifier is unchanged.</p><p>Tests of the HQC team's code of release v5.1.0, on GitHub-hosted runners: its encoders gave the same codewords as ours on the messages of the note and on other messages (195, 258 and 323 cases); on a sample of tied words its reference decoder returned the nearest codeword of smallest index in every case; on its AVX2 decoder the tests reproduce one of two defects reported by N. C. Maino (pq-verify) and T. Ahmadieh and are consistent with the other. The job of 3 December 2026 also built and ran the AVX2 tree at the head of the team's merge request 20 (commit 85777a6); the note reports no result of that run, and its rows are in the results files of hqc-dfr-certificates/team-code-runs/. These are tests on chosen inputs with one compiler, not proofs, and they say nothing about decryption or decapsulation. The sentences of v0.21.1 that said the team's code had not been compiled or run, true when v0.21.1 was released, are replaced.</p><p>Not claimed: a lower bound on decryption failure itself; that delta exceeds a Table 8 value; where between the lower and the upper bounds the largest probability over messages lies; anything outside Model 2; any attack.</p><p>Replay: from hqc-dfr-certificates/, python3 -I check_all.py (nine steps: it recomputes the five lower certificates and checks the hashes, published values and order of the upper records without recomputing them); the longer runs, which recompute the upper bounds, are listed in its README. Computations carried out with Claude and Claude Mythos 5.2 (Anthropic), directed by the author.</p>",
   "upload_type": "software",
-  "publication_date": "2026-12-04",
+  "publication_date": "2026-12-15",
   "creators": [
     {
       "name": "Kirtchakov, Daniel",
@@ -13,11 +13,12 @@
   "license": "Apache-2.0",
   "keywords": [
     "certified computation",
-    "Shastry-Sutherland model",
-    "dimer ground state",
-    "Anderson lower bound",
-    "frustrated quantum magnet",
-    "exact rational arithmetic",
+    "HQC",
+    "post-quantum cryptography",
+    "decryption failure rate",
+    "delta-correctness",
+    "Reed-Muller code",
+    "Reed-Solomon code",
     "machine-checked mathematics"
   ]
 }

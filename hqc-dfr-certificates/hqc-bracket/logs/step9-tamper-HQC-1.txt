@@ -1,0 +1,829 @@
+certificate: HQC-1.best.cert.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [PASS] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [PASS] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  claim under test: for the HQC-1 message fbfe6674f976fbff706f7c68fdfff7fc, in Model 2 of HQC v5.1,
+      Pr[ more than t1 = 15 inner blocks are decoded wrongly ] >= L = L_num / 2^1152, about 2^-126.266170, and L > 2^-127
+  recomputing ...
+  [PASS] params: lengths                    n=17669 N=n1*n2'=17664 l=5  RS [46,16] t1=15  block length 384 (d=192)
+  [PASS] message: k1 bytes                  fbfe6674f976fbff706f7c68fdfff7fc
+  [PASS] RS: printed generator = prod(X+alpha^i) i = 1..30, alpha = 0x03, field polynomial 0x11B
+  [PASS] RS: codeword of the message        systematic, 30 syndromes zero
+      low 7 bits of the 46 symbols: min 102, max 127
+      (message: 0.0 s)
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+      (inner code facts: 0.0 s)
+  [PASS] counts: all-pattern identity       the Q2 sum with thresholds 0 equals C(384,j) for every j
+      (block counts: 0.0 s)
+  [PASS] tables: 0 <= lower count <= C(nb,j) 18 distinct low-7-bit values
+      (dynamic programme: 0.9 s)
+  [PASS] Phi_0: binomial recurrence exact   
+      (Phi_0: 0.0 s)
+  [PASS] Eq.(8): sum_j h_j = 1 (Vandermonde) 
+  [PASS] Eq.(8): n E[h] = w wr              
+  [PASS] Eq.(8): 0 < Dn_lo <= Dn_hi < 1     Dn in [2^-7.476970900322, 2^-7.476970900322], width 1.65e-40 (relative)
+  [PASS] Eq.(8): sum of PT lower bounds < 1 sum over the m window = 0.998004265036
+      (Equation (8): 0.5 s)
+  [PASS] factorial tables: lower bounds     hypergeometric lower bounds checked against exact rationals at 4 points
+      (sums over the weights: 1.1 s)
+  [PASS] cert == recomputed: rs_codeword_hex 
+  [PASS] cert == recomputed: low7           
+  [PASS] cert == recomputed: block_counts.j_first 
+  [PASS] cert == recomputed: block_counts.T1_hex 
+  [PASS] cert == recomputed: block_counts.B1_hex 
+  [PASS] cert == recomputed: block_counts.Q2_hex 
+  [PASS] cert == recomputed: kernels_sha256 
+  [PASS] cert == recomputed: dp.R_sha256    
+  [PASS] cert == recomputed: dp.R_sum_hex   
+  [PASS] cert == recomputed: phi0.sha256    
+  [PASS] cert == recomputed: eq8.Dn_lo_hex  
+  [PASS] cert == recomputed: eq8.Dn_hi_hex  
+  [PASS] cert == recomputed: eq8.PT_sha256  
+  [PASS] cert == recomputed: eq8.PT_sum_hex 
+  [PASS] cert == recomputed: phic.sha256    
+  [PASS] cert == recomputed: phic.c_window  
+  [PASS] cert == recomputed: L.num_hex      
+  [PASS] cert == recomputed: L.den_log2     
+  [PASS] cert == recomputed: L.decimal_floor 
+  [PASS] cert == recomputed: L.ratio_to_claim_floor 
+  [PASS] cert == recomputed: L.exceeds_claim 
+  [PASS] cert ~ recomputed: dp.R_sum_log2   -119.965868234428, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: phi0.max_log2   -56.507129256590, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_lo_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_hi_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.PT_sum      0.998004265036, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.log2          -126.266170050299, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.margin_bits   0.733829949701, to within max(1e-10, 1e-12 x |value|)
+  [PASS] L > 2^claim (exact integers)       L = L_num / 2^1152 = 2^-126.266170 ; claim 2^-127 ; margin +0.733830 bits
+
+  PROVEN, inside Model 2 of the HQC v5.1 specification and for the decoder of its pseudocode:
+    for the HQC-1 message fbfe6674f976fbff706f7c68fdfff7fc,
+    Pr[ more than t1 = 15 inner blocks are decoded wrongly ]  >=  L  =  L_num / 2^1152
+    L >= 9.77451859730148772e-39 = 2^-126.266170  >  2^-127   (L / 2^-127 >= 1.663048161e0)
+    The event is the one Equation (9) counts. It is not the same as a wrong output of RS.Decode (see README).
+    Not checked by this program: the fields date and info of the certificate (a record of the build).
+
+56 checks passed, 0 failed ; run time 2.6 s
+CERTIFICATE ACCEPTED
+certificate: HQC-1.best.cert.json.tampered.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [PASS] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [FAIL] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  a header check failed: nothing is recomputed
+
+7 checks passed, 1 failed ; run time 0.0 s
+CERTIFICATE REJECTED: claim equals Table 8
+certificate: HQC-1.best.cert.json.tampered.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [FAIL] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [PASS] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  a header check failed: nothing is recomputed
+
+7 checks passed, 1 failed ; run time 0.0 s
+CERTIFICATE REJECTED: parameters equal the program's transcription of the specification
+certificate: HQC-1.best.cert.json.tampered.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [PASS] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [PASS] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  claim under test: for the HQC-1 message fbfe6674f976fbff706f7c68fdfff7f0, in Model 2 of HQC v5.1,
+      Pr[ more than t1 = 15 inner blocks are decoded wrongly ] >= L = L_num / 2^1152, about 2^-126.266170, and L > 2^-127
+  recomputing ...
+  [PASS] params: lengths                    n=17669 N=n1*n2'=17664 l=5  RS [46,16] t1=15  block length 384 (d=192)
+  [PASS] message: k1 bytes                  fbfe6674f976fbff706f7c68fdfff7f0
+  [PASS] RS: printed generator = prod(X+alpha^i) i = 1..30, alpha = 0x03, field polynomial 0x11B
+  [PASS] RS: codeword of the message        systematic, 30 syndromes zero
+      low 7 bits of the 46 symbols: min 1, max 127
+      (message: 0.0 s)
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+      (inner code facts: 0.0 s)
+  [PASS] counts: all-pattern identity       the Q2 sum with thresholds 0 equals C(384,j) for every j
+      (block counts: 0.0 s)
+  [PASS] tables: 0 <= lower count <= C(nb,j) 39 distinct low-7-bit values
+      (dynamic programme: 0.9 s)
+  [PASS] Phi_0: binomial recurrence exact   
+      (Phi_0: 0.0 s)
+  [PASS] Eq.(8): sum_j h_j = 1 (Vandermonde) 
+  [PASS] Eq.(8): n E[h] = w wr              
+  [PASS] Eq.(8): 0 < Dn_lo <= Dn_hi < 1     Dn in [2^-7.476970900322, 2^-7.476970900322], width 1.65e-40 (relative)
+  [PASS] Eq.(8): sum of PT lower bounds < 1 sum over the m window = 0.998004265036
+      (Equation (8): 0.5 s)
+  [PASS] factorial tables: lower bounds     hypergeometric lower bounds checked against exact rationals at 4 points
+      (sums over the weights: 1.1 s)
+  [FAIL] cert == recomputed: rs_codeword_hex 
+  [FAIL] cert == recomputed: low7           
+  [PASS] cert == recomputed: block_counts.j_first 
+  [PASS] cert == recomputed: block_counts.T1_hex 
+  [PASS] cert == recomputed: block_counts.B1_hex 
+  [PASS] cert == recomputed: block_counts.Q2_hex 
+  [FAIL] cert == recomputed: kernels_sha256 
+  [FAIL] cert == recomputed: dp.R_sha256    
+  [FAIL] cert == recomputed: dp.R_sum_hex   
+  [FAIL] cert == recomputed: phi0.sha256    
+  [PASS] cert == recomputed: eq8.Dn_lo_hex  
+  [PASS] cert == recomputed: eq8.Dn_hi_hex  
+  [PASS] cert == recomputed: eq8.PT_sha256  
+  [PASS] cert == recomputed: eq8.PT_sum_hex 
+  [FAIL] cert == recomputed: phic.sha256    
+  [PASS] cert == recomputed: phic.c_window  
+  [FAIL] cert == recomputed: L.num_hex      
+  [PASS] cert == recomputed: L.den_log2     
+  [FAIL] cert == recomputed: L.decimal_floor 
+  [FAIL] cert == recomputed: L.ratio_to_claim_floor 
+  [FAIL] cert == recomputed: L.exceeds_claim 
+  [FAIL] cert ~ recomputed: dp.R_sum_log2   -125.214366148531, to within max(1e-10, 1e-12 x |value|)
+  [FAIL] cert ~ recomputed: phi0.max_log2   -61.802688763083, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_lo_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_hi_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.PT_sum      0.998004265036, to within max(1e-10, 1e-12 x |value|)
+  [FAIL] cert ~ recomputed: L.log2          -131.494661893728, to within max(1e-10, 1e-12 x |value|)
+  [FAIL] cert ~ recomputed: L.margin_bits   -4.494661893728, to within max(1e-10, 1e-12 x |value|)
+  [FAIL] L > 2^claim (exact integers)       L = L_num / 2^1152 = 2^-131.494662 ; claim 2^-127 ; margin -4.494662 bits
+
+40 checks passed, 16 failed ; run time 2.6 s
+CERTIFICATE REJECTED: cert == recomputed: rs_codeword_hex, cert == recomputed: low7, cert == recomputed: kernels_sha256, cert == recomputed: dp.R_sha256, cert == recomputed: dp.R_sum_hex, cert == recomputed: phi0.sha256, cert == recomputed: phic.sha256, cert == recomputed: L.num_hex, cert == recomputed: L.decimal_floor, cert == recomputed: L.ratio_to_claim_floor, cert == recomputed: L.exceeds_claim, cert ~ recomputed: dp.R_sum_log2, cert ~ recomputed: phi0.max_log2, cert ~ recomputed: L.log2, cert ~ recomputed: L.margin_bits, L > 2^claim (exact integers)
+certificate: HQC-1.best.cert.json.tampered.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [PASS] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [PASS] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  claim under test: for the HQC-1 message fbfe6674f976fbff706f7c68fdfff7fc, in Model 2 of HQC v5.1,
+      Pr[ more than t1 = 15 inner blocks are decoded wrongly ] >= L = L_num / 2^1152, about 2^-126.266170, and L > 2^-127
+  recomputing ...
+  [PASS] params: lengths                    n=17669 N=n1*n2'=17664 l=5  RS [46,16] t1=15  block length 384 (d=192)
+  [PASS] message: k1 bytes                  fbfe6674f976fbff706f7c68fdfff7fc
+  [PASS] RS: printed generator = prod(X+alpha^i) i = 1..30, alpha = 0x03, field polynomial 0x11B
+  [PASS] RS: codeword of the message        systematic, 30 syndromes zero
+      low 7 bits of the 46 symbols: min 102, max 127
+      (message: 0.0 s)
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+      (inner code facts: 0.0 s)
+  [PASS] counts: all-pattern identity       the Q2 sum with thresholds 0 equals C(384,j) for every j
+      (block counts: 0.0 s)
+  [PASS] tables: 0 <= lower count <= C(nb,j) 18 distinct low-7-bit values
+      (dynamic programme: 0.9 s)
+  [PASS] Phi_0: binomial recurrence exact   
+      (Phi_0: 0.0 s)
+  [PASS] Eq.(8): sum_j h_j = 1 (Vandermonde) 
+  [PASS] Eq.(8): n E[h] = w wr              
+  [PASS] Eq.(8): 0 < Dn_lo <= Dn_hi < 1     Dn in [2^-7.476970900322, 2^-7.476970900322], width 1.65e-40 (relative)
+  [PASS] Eq.(8): sum of PT lower bounds < 1 sum over the m window = 0.998004265036
+      (Equation (8): 0.5 s)
+  [PASS] factorial tables: lower bounds     hypergeometric lower bounds checked against exact rationals at 4 points
+      (sums over the weights: 1.1 s)
+  [PASS] cert == recomputed: rs_codeword_hex 
+  [PASS] cert == recomputed: low7           
+  [PASS] cert == recomputed: block_counts.j_first 
+  [PASS] cert == recomputed: block_counts.T1_hex 
+  [PASS] cert == recomputed: block_counts.B1_hex 
+  [PASS] cert == recomputed: block_counts.Q2_hex 
+  [PASS] cert == recomputed: kernels_sha256 
+  [PASS] cert == recomputed: dp.R_sha256    
+  [PASS] cert == recomputed: dp.R_sum_hex   
+  [PASS] cert == recomputed: phi0.sha256    
+  [PASS] cert == recomputed: eq8.Dn_lo_hex  
+  [PASS] cert == recomputed: eq8.Dn_hi_hex  
+  [PASS] cert == recomputed: eq8.PT_sha256  
+  [PASS] cert == recomputed: eq8.PT_sum_hex 
+  [FAIL] cert == recomputed: phic.sha256    
+  [PASS] cert == recomputed: phic.c_window  
+  [FAIL] cert == recomputed: L.num_hex      
+  [FAIL] cert == recomputed: L.den_log2     
+  [PASS] cert == recomputed: L.decimal_floor 
+  [PASS] cert == recomputed: L.ratio_to_claim_floor 
+  [PASS] cert == recomputed: L.exceeds_claim 
+  [PASS] cert ~ recomputed: dp.R_sum_log2   -119.965868234428, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: phi0.max_log2   -56.507129256590, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_lo_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_hi_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.PT_sum      0.998004265036, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.log2          -126.266170050299, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.margin_bits   0.733829949701, to within max(1e-10, 1e-12 x |value|)
+  [PASS] L > 2^claim (exact integers)       L = L_num / 2^1160 = 2^-126.266170 ; claim 2^-127 ; margin +0.733830 bits
+
+53 checks passed, 3 failed ; run time 2.6 s
+CERTIFICATE REJECTED: cert == recomputed: phic.sha256, cert == recomputed: L.num_hex, cert == recomputed: L.den_log2
+certificate: HQC-1.best.cert.json.tampered.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [PASS] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [PASS] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  claim under test: for the HQC-1 message fbfe6674f976fbff706f7c68fdfff7fc, in Model 2 of HQC v5.1,
+      Pr[ more than t1 = 15 inner blocks are decoded wrongly ] >= L = L_num / 2^1152, about 2^-126.266170, and L > 2^-127
+  recomputing ...
+  [PASS] params: lengths                    n=17669 N=n1*n2'=17664 l=5  RS [46,16] t1=15  block length 384 (d=192)
+  [PASS] message: k1 bytes                  fbfe6674f976fbff706f7c68fdfff7fc
+  [PASS] RS: printed generator = prod(X+alpha^i) i = 1..30, alpha = 0x03, field polynomial 0x11B
+  [PASS] RS: codeword of the message        systematic, 30 syndromes zero
+      low 7 bits of the 46 symbols: min 102, max 127
+      (message: 0.0 s)
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+      (inner code facts: 0.0 s)
+  [PASS] counts: all-pattern identity       the Q2 sum with thresholds 0 equals C(384,j) for every j
+      (block counts: 0.0 s)
+  [PASS] tables: 0 <= lower count <= C(nb,j) 18 distinct low-7-bit values
+      (dynamic programme: 0.9 s)
+  [PASS] Phi_0: binomial recurrence exact   
+      (Phi_0: 0.0 s)
+  [PASS] Eq.(8): sum_j h_j = 1 (Vandermonde) 
+  [PASS] Eq.(8): n E[h] = w wr              
+  [PASS] Eq.(8): 0 < Dn_lo <= Dn_hi < 1     Dn in [2^-7.476970900322, 2^-7.476970900322], width 1.65e-40 (relative)
+  [PASS] Eq.(8): sum of PT lower bounds < 1 sum over the m window = 0.998004265036
+      (Equation (8): 0.5 s)
+  [PASS] factorial tables: lower bounds     hypergeometric lower bounds checked against exact rationals at 4 points
+      (sums over the weights: 1.1 s)
+  [PASS] cert == recomputed: rs_codeword_hex 
+  [FAIL] cert == recomputed: low7           
+  [PASS] cert == recomputed: block_counts.j_first 
+  [PASS] cert == recomputed: block_counts.T1_hex 
+  [PASS] cert == recomputed: block_counts.B1_hex 
+  [PASS] cert == recomputed: block_counts.Q2_hex 
+  [PASS] cert == recomputed: kernels_sha256 
+  [PASS] cert == recomputed: dp.R_sha256    
+  [PASS] cert == recomputed: dp.R_sum_hex   
+  [PASS] cert == recomputed: phi0.sha256    
+  [PASS] cert == recomputed: eq8.Dn_lo_hex  
+  [PASS] cert == recomputed: eq8.Dn_hi_hex  
+  [PASS] cert == recomputed: eq8.PT_sha256  
+  [PASS] cert == recomputed: eq8.PT_sum_hex 
+  [PASS] cert == recomputed: phic.sha256    
+  [PASS] cert == recomputed: phic.c_window  
+  [PASS] cert == recomputed: L.num_hex      
+  [PASS] cert == recomputed: L.den_log2     
+  [PASS] cert == recomputed: L.decimal_floor 
+  [PASS] cert == recomputed: L.ratio_to_claim_floor 
+  [PASS] cert == recomputed: L.exceeds_claim 
+  [PASS] cert ~ recomputed: dp.R_sum_log2   -119.965868234428, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: phi0.max_log2   -56.507129256590, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_lo_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_hi_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.PT_sum      0.998004265036, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.log2          -126.266170050299, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.margin_bits   0.733829949701, to within max(1e-10, 1e-12 x |value|)
+  [PASS] L > 2^claim (exact integers)       L = L_num / 2^1152 = 2^-126.266170 ; claim 2^-127 ; margin +0.733830 bits
+
+55 checks passed, 1 failed ; run time 2.6 s
+CERTIFICATE REJECTED: cert == recomputed: low7
+certificate: HQC-1.best.cert.json.tampered.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [PASS] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [PASS] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  claim under test: for the HQC-1 message fbfe6674f976fbff706f7c68fdfff7fc, in Model 2 of HQC v5.1,
+      Pr[ more than t1 = 15 inner blocks are decoded wrongly ] >= L = L_num / 2^1152, about 2^-126.266170, and L > 2^-127
+  recomputing ...
+  [PASS] params: lengths                    n=17669 N=n1*n2'=17664 l=5  RS [46,16] t1=15  block length 384 (d=192)
+  [PASS] message: k1 bytes                  fbfe6674f976fbff706f7c68fdfff7fc
+  [PASS] RS: printed generator = prod(X+alpha^i) i = 1..30, alpha = 0x03, field polynomial 0x11B
+  [PASS] RS: codeword of the message        systematic, 30 syndromes zero
+      low 7 bits of the 46 symbols: min 102, max 127
+      (message: 0.0 s)
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+      (inner code facts: 0.0 s)
+  [PASS] counts: all-pattern identity       the Q2 sum with thresholds 0 equals C(384,j) for every j
+      (block counts: 0.0 s)
+  [PASS] tables: 0 <= lower count <= C(nb,j) 18 distinct low-7-bit values
+      (dynamic programme: 0.9 s)
+  [PASS] Phi_0: binomial recurrence exact   
+      (Phi_0: 0.0 s)
+  [PASS] Eq.(8): sum_j h_j = 1 (Vandermonde) 
+  [PASS] Eq.(8): n E[h] = w wr              
+  [PASS] Eq.(8): 0 < Dn_lo <= Dn_hi < 1     Dn in [2^-7.476970900322, 2^-7.476970900322], width 1.65e-40 (relative)
+  [PASS] Eq.(8): sum of PT lower bounds < 1 sum over the m window = 0.998004265036
+      (Equation (8): 0.5 s)
+  [PASS] factorial tables: lower bounds     hypergeometric lower bounds checked against exact rationals at 4 points
+      (sums over the weights: 1.1 s)
+  [PASS] cert == recomputed: rs_codeword_hex 
+  [PASS] cert == recomputed: low7           
+  [PASS] cert == recomputed: block_counts.j_first 
+  [PASS] cert == recomputed: block_counts.T1_hex 
+  [PASS] cert == recomputed: block_counts.B1_hex 
+  [PASS] cert == recomputed: block_counts.Q2_hex 
+  [FAIL] cert == recomputed: kernels_sha256 
+  [PASS] cert == recomputed: dp.R_sha256    
+  [PASS] cert == recomputed: dp.R_sum_hex   
+  [PASS] cert == recomputed: phi0.sha256    
+  [PASS] cert == recomputed: eq8.Dn_lo_hex  
+  [PASS] cert == recomputed: eq8.Dn_hi_hex  
+  [PASS] cert == recomputed: eq8.PT_sha256  
+  [PASS] cert == recomputed: eq8.PT_sum_hex 
+  [PASS] cert == recomputed: phic.sha256    
+  [PASS] cert == recomputed: phic.c_window  
+  [PASS] cert == recomputed: L.num_hex      
+  [PASS] cert == recomputed: L.den_log2     
+  [PASS] cert == recomputed: L.decimal_floor 
+  [PASS] cert == recomputed: L.ratio_to_claim_floor 
+  [PASS] cert == recomputed: L.exceeds_claim 
+  [PASS] cert ~ recomputed: dp.R_sum_log2   -119.965868234428, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: phi0.max_log2   -56.507129256590, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_lo_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_hi_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.PT_sum      0.998004265036, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.log2          -126.266170050299, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.margin_bits   0.733829949701, to within max(1e-10, 1e-12 x |value|)
+  [PASS] L > 2^claim (exact integers)       L = L_num / 2^1152 = 2^-126.266170 ; claim 2^-127 ; margin +0.733830 bits
+
+55 checks passed, 1 failed ; run time 2.6 s
+CERTIFICATE REJECTED: cert == recomputed: kernels_sha256
+certificate: HQC-1.best.cert.json.tampered.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [PASS] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [PASS] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  claim under test: for the HQC-1 message fbfe6674f976fbff706f7c68fdfff7fc, in Model 2 of HQC v5.1,
+      Pr[ more than t1 = 15 inner blocks are decoded wrongly ] >= L = L_num / 2^1152, about 2^-126.266170, and L > 2^-127
+  recomputing ...
+  [PASS] params: lengths                    n=17669 N=n1*n2'=17664 l=5  RS [46,16] t1=15  block length 384 (d=192)
+  [PASS] message: k1 bytes                  fbfe6674f976fbff706f7c68fdfff7fc
+  [PASS] RS: printed generator = prod(X+alpha^i) i = 1..30, alpha = 0x03, field polynomial 0x11B
+  [PASS] RS: codeword of the message        systematic, 30 syndromes zero
+      low 7 bits of the 46 symbols: min 102, max 127
+      (message: 0.0 s)
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+      (inner code facts: 0.0 s)
+  [PASS] counts: all-pattern identity       the Q2 sum with thresholds 0 equals C(384,j) for every j
+      (block counts: 0.0 s)
+  [PASS] tables: 0 <= lower count <= C(nb,j) 18 distinct low-7-bit values
+      (dynamic programme: 0.9 s)
+  [PASS] Phi_0: binomial recurrence exact   
+      (Phi_0: 0.0 s)
+  [PASS] Eq.(8): sum_j h_j = 1 (Vandermonde) 
+  [PASS] Eq.(8): n E[h] = w wr              
+  [PASS] Eq.(8): 0 < Dn_lo <= Dn_hi < 1     Dn in [2^-7.476970900322, 2^-7.476970900322], width 1.65e-40 (relative)
+  [PASS] Eq.(8): sum of PT lower bounds < 1 sum over the m window = 0.998004265036
+      (Equation (8): 0.5 s)
+  [PASS] factorial tables: lower bounds     hypergeometric lower bounds checked against exact rationals at 4 points
+      (sums over the weights: 1.1 s)
+  [PASS] cert == recomputed: rs_codeword_hex 
+  [PASS] cert == recomputed: low7           
+  [PASS] cert == recomputed: block_counts.j_first 
+  [PASS] cert == recomputed: block_counts.T1_hex 
+  [PASS] cert == recomputed: block_counts.B1_hex 
+  [PASS] cert == recomputed: block_counts.Q2_hex 
+  [PASS] cert == recomputed: kernels_sha256 
+  [PASS] cert == recomputed: dp.R_sha256    
+  [FAIL] cert == recomputed: dp.R_sum_hex   
+  [PASS] cert == recomputed: phi0.sha256    
+  [PASS] cert == recomputed: eq8.Dn_lo_hex  
+  [PASS] cert == recomputed: eq8.Dn_hi_hex  
+  [PASS] cert == recomputed: eq8.PT_sha256  
+  [PASS] cert == recomputed: eq8.PT_sum_hex 
+  [PASS] cert == recomputed: phic.sha256    
+  [PASS] cert == recomputed: phic.c_window  
+  [PASS] cert == recomputed: L.num_hex      
+  [PASS] cert == recomputed: L.den_log2     
+  [PASS] cert == recomputed: L.decimal_floor 
+  [PASS] cert == recomputed: L.ratio_to_claim_floor 
+  [PASS] cert == recomputed: L.exceeds_claim 
+  [PASS] cert ~ recomputed: dp.R_sum_log2   -119.965868234428, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: phi0.max_log2   -56.507129256590, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_lo_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_hi_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.PT_sum      0.998004265036, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.log2          -126.266170050299, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.margin_bits   0.733829949701, to within max(1e-10, 1e-12 x |value|)
+  [PASS] L > 2^claim (exact integers)       L = L_num / 2^1152 = 2^-126.266170 ; claim 2^-127 ; margin +0.733830 bits
+
+55 checks passed, 1 failed ; run time 2.6 s
+CERTIFICATE REJECTED: cert == recomputed: dp.R_sum_hex
+certificate: HQC-1.best.cert.json.tampered.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [PASS] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [PASS] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  claim under test: for the HQC-1 message fbfe6674f976fbff706f7c68fdfff7fc, in Model 2 of HQC v5.1,
+      Pr[ more than t1 = 15 inner blocks are decoded wrongly ] >= L = L_num / 2^1152, about 2^-126.266170, and L > 2^-127
+  recomputing ...
+  [PASS] params: lengths                    n=17669 N=n1*n2'=17664 l=5  RS [46,16] t1=15  block length 384 (d=192)
+  [PASS] message: k1 bytes                  fbfe6674f976fbff706f7c68fdfff7fc
+  [PASS] RS: printed generator = prod(X+alpha^i) i = 1..30, alpha = 0x03, field polynomial 0x11B
+  [PASS] RS: codeword of the message        systematic, 30 syndromes zero
+      low 7 bits of the 46 symbols: min 102, max 127
+      (message: 0.0 s)
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+      (inner code facts: 0.0 s)
+  [PASS] counts: all-pattern identity       the Q2 sum with thresholds 0 equals C(384,j) for every j
+      (block counts: 0.0 s)
+  [PASS] tables: 0 <= lower count <= C(nb,j) 18 distinct low-7-bit values
+      (dynamic programme: 0.9 s)
+  [PASS] Phi_0: binomial recurrence exact   
+      (Phi_0: 0.0 s)
+  [PASS] Eq.(8): sum_j h_j = 1 (Vandermonde) 
+  [PASS] Eq.(8): n E[h] = w wr              
+  [PASS] Eq.(8): 0 < Dn_lo <= Dn_hi < 1     Dn in [2^-7.476970900322, 2^-7.476970900322], width 1.65e-40 (relative)
+  [PASS] Eq.(8): sum of PT lower bounds < 1 sum over the m window = 0.998004265036
+      (Equation (8): 0.5 s)
+  [PASS] factorial tables: lower bounds     hypergeometric lower bounds checked against exact rationals at 4 points
+      (sums over the weights: 1.1 s)
+  [PASS] cert == recomputed: rs_codeword_hex 
+  [PASS] cert == recomputed: low7           
+  [PASS] cert == recomputed: block_counts.j_first 
+  [PASS] cert == recomputed: block_counts.T1_hex 
+  [PASS] cert == recomputed: block_counts.B1_hex 
+  [PASS] cert == recomputed: block_counts.Q2_hex 
+  [PASS] cert == recomputed: kernels_sha256 
+  [PASS] cert == recomputed: dp.R_sha256    
+  [PASS] cert == recomputed: dp.R_sum_hex   
+  [FAIL] cert == recomputed: phi0.sha256    
+  [PASS] cert == recomputed: eq8.Dn_lo_hex  
+  [PASS] cert == recomputed: eq8.Dn_hi_hex  
+  [PASS] cert == recomputed: eq8.PT_sha256  
+  [PASS] cert == recomputed: eq8.PT_sum_hex 
+  [PASS] cert == recomputed: phic.sha256    
+  [PASS] cert == recomputed: phic.c_window  
+  [PASS] cert == recomputed: L.num_hex      
+  [PASS] cert == recomputed: L.den_log2     
+  [PASS] cert == recomputed: L.decimal_floor 
+  [PASS] cert == recomputed: L.ratio_to_claim_floor 
+  [PASS] cert == recomputed: L.exceeds_claim 
+  [PASS] cert ~ recomputed: dp.R_sum_log2   -119.965868234428, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: phi0.max_log2   -56.507129256590, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_lo_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_hi_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.PT_sum      0.998004265036, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.log2          -126.266170050299, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.margin_bits   0.733829949701, to within max(1e-10, 1e-12 x |value|)
+  [PASS] L > 2^claim (exact integers)       L = L_num / 2^1152 = 2^-126.266170 ; claim 2^-127 ; margin +0.733830 bits
+
+55 checks passed, 1 failed ; run time 2.6 s
+CERTIFICATE REJECTED: cert == recomputed: phi0.sha256
+certificate: HQC-1.best.cert.json.tampered.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [PASS] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [PASS] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  claim under test: for the HQC-1 message fbfe6674f976fbff706f7c68fdfff7fc, in Model 2 of HQC v5.1,
+      Pr[ more than t1 = 15 inner blocks are decoded wrongly ] >= L = L_num / 2^1152, about 2^-126.266170, and L > 2^-127
+  recomputing ...
+  [PASS] params: lengths                    n=17669 N=n1*n2'=17664 l=5  RS [46,16] t1=15  block length 384 (d=192)
+  [PASS] message: k1 bytes                  fbfe6674f976fbff706f7c68fdfff7fc
+  [PASS] RS: printed generator = prod(X+alpha^i) i = 1..30, alpha = 0x03, field polynomial 0x11B
+  [PASS] RS: codeword of the message        systematic, 30 syndromes zero
+      low 7 bits of the 46 symbols: min 102, max 127
+      (message: 0.0 s)
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+      (inner code facts: 0.0 s)
+  [PASS] counts: all-pattern identity       the Q2 sum with thresholds 0 equals C(384,j) for every j
+      (block counts: 0.0 s)
+  [PASS] tables: 0 <= lower count <= C(nb,j) 18 distinct low-7-bit values
+      (dynamic programme: 0.9 s)
+  [PASS] Phi_0: binomial recurrence exact   
+      (Phi_0: 0.0 s)
+  [PASS] Eq.(8): sum_j h_j = 1 (Vandermonde) 
+  [PASS] Eq.(8): n E[h] = w wr              
+  [PASS] Eq.(8): 0 < Dn_lo <= Dn_hi < 1     Dn in [2^-7.476970900322, 2^-7.476970900322], width 1.65e-40 (relative)
+  [PASS] Eq.(8): sum of PT lower bounds < 1 sum over the m window = 0.998004265036
+      (Equation (8): 0.5 s)
+  [PASS] factorial tables: lower bounds     hypergeometric lower bounds checked against exact rationals at 4 points
+      (sums over the weights: 1.1 s)
+  [PASS] cert == recomputed: rs_codeword_hex 
+  [PASS] cert == recomputed: low7           
+  [PASS] cert == recomputed: block_counts.j_first 
+  [PASS] cert == recomputed: block_counts.T1_hex 
+  [PASS] cert == recomputed: block_counts.B1_hex 
+  [PASS] cert == recomputed: block_counts.Q2_hex 
+  [PASS] cert == recomputed: kernels_sha256 
+  [PASS] cert == recomputed: dp.R_sha256    
+  [PASS] cert == recomputed: dp.R_sum_hex   
+  [PASS] cert == recomputed: phi0.sha256    
+  [PASS] cert == recomputed: eq8.Dn_lo_hex  
+  [PASS] cert == recomputed: eq8.Dn_hi_hex  
+  [PASS] cert == recomputed: eq8.PT_sha256  
+  [FAIL] cert == recomputed: eq8.PT_sum_hex 
+  [PASS] cert == recomputed: phic.sha256    
+  [PASS] cert == recomputed: phic.c_window  
+  [PASS] cert == recomputed: L.num_hex      
+  [PASS] cert == recomputed: L.den_log2     
+  [PASS] cert == recomputed: L.decimal_floor 
+  [PASS] cert == recomputed: L.ratio_to_claim_floor 
+  [PASS] cert == recomputed: L.exceeds_claim 
+  [PASS] cert ~ recomputed: dp.R_sum_log2   -119.965868234428, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: phi0.max_log2   -56.507129256590, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_lo_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_hi_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.PT_sum      0.998004265036, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.log2          -126.266170050299, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.margin_bits   0.733829949701, to within max(1e-10, 1e-12 x |value|)
+  [PASS] L > 2^claim (exact integers)       L = L_num / 2^1152 = 2^-126.266170 ; claim 2^-127 ; margin +0.733830 bits
+
+55 checks passed, 1 failed ; run time 2.6 s
+CERTIFICATE REJECTED: cert == recomputed: eq8.PT_sum_hex
+certificate: HQC-1.best.cert.json.tampered.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [PASS] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [PASS] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  claim under test: for the HQC-1 message fbfe6674f976fbff706f7c68fdfff7fc, in Model 2 of HQC v5.1,
+      Pr[ more than t1 = 15 inner blocks are decoded wrongly ] >= L = L_num / 2^1152, about 2^-126.266170, and L > 2^-127
+  recomputing ...
+  [PASS] params: lengths                    n=17669 N=n1*n2'=17664 l=5  RS [46,16] t1=15  block length 384 (d=192)
+  [PASS] message: k1 bytes                  fbfe6674f976fbff706f7c68fdfff7fc
+  [PASS] RS: printed generator = prod(X+alpha^i) i = 1..30, alpha = 0x03, field polynomial 0x11B
+  [PASS] RS: codeword of the message        systematic, 30 syndromes zero
+      low 7 bits of the 46 symbols: min 102, max 127
+      (message: 0.0 s)
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+      (inner code facts: 0.0 s)
+  [PASS] counts: all-pattern identity       the Q2 sum with thresholds 0 equals C(384,j) for every j
+      (block counts: 0.0 s)
+  [PASS] tables: 0 <= lower count <= C(nb,j) 18 distinct low-7-bit values
+      (dynamic programme: 0.9 s)
+  [PASS] Phi_0: binomial recurrence exact   
+      (Phi_0: 0.0 s)
+  [PASS] Eq.(8): sum_j h_j = 1 (Vandermonde) 
+  [PASS] Eq.(8): n E[h] = w wr              
+  [PASS] Eq.(8): 0 < Dn_lo <= Dn_hi < 1     Dn in [2^-7.476970900322, 2^-7.476970900322], width 1.65e-40 (relative)
+  [PASS] Eq.(8): sum of PT lower bounds < 1 sum over the m window = 0.998004265036
+      (Equation (8): 0.5 s)
+  [PASS] factorial tables: lower bounds     hypergeometric lower bounds checked against exact rationals at 4 points
+      (sums over the weights: 1.1 s)
+  [PASS] cert == recomputed: rs_codeword_hex 
+  [PASS] cert == recomputed: low7           
+  [PASS] cert == recomputed: block_counts.j_first 
+  [PASS] cert == recomputed: block_counts.T1_hex 
+  [PASS] cert == recomputed: block_counts.B1_hex 
+  [PASS] cert == recomputed: block_counts.Q2_hex 
+  [PASS] cert == recomputed: kernels_sha256 
+  [PASS] cert == recomputed: dp.R_sha256    
+  [PASS] cert == recomputed: dp.R_sum_hex   
+  [PASS] cert == recomputed: phi0.sha256    
+  [PASS] cert == recomputed: eq8.Dn_lo_hex  
+  [PASS] cert == recomputed: eq8.Dn_hi_hex  
+  [PASS] cert == recomputed: eq8.PT_sha256  
+  [PASS] cert == recomputed: eq8.PT_sum_hex 
+  [FAIL] cert == recomputed: phic.sha256    
+  [PASS] cert == recomputed: phic.c_window  
+  [PASS] cert == recomputed: L.num_hex      
+  [PASS] cert == recomputed: L.den_log2     
+  [PASS] cert == recomputed: L.decimal_floor 
+  [PASS] cert == recomputed: L.ratio_to_claim_floor 
+  [PASS] cert == recomputed: L.exceeds_claim 
+  [PASS] cert ~ recomputed: dp.R_sum_log2   -119.965868234428, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: phi0.max_log2   -56.507129256590, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_lo_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_hi_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.PT_sum      0.998004265036, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.log2          -126.266170050299, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.margin_bits   0.733829949701, to within max(1e-10, 1e-12 x |value|)
+  [PASS] L > 2^claim (exact integers)       L = L_num / 2^1152 = 2^-126.266170 ; claim 2^-127 ; margin +0.733830 bits
+
+55 checks passed, 1 failed ; run time 2.6 s
+CERTIFICATE REJECTED: cert == recomputed: phic.sha256
+certificate: HQC-1.best.cert.json.tampered.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [PASS] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [PASS] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  claim under test: for the HQC-1 message fbfe6674f976fbff706f7c68fdfff7fc, in Model 2 of HQC v5.1,
+      Pr[ more than t1 = 15 inner blocks are decoded wrongly ] >= L = L_num / 2^1152, about 2^-126.266170, and L > 2^-127
+  recomputing ...
+  [PASS] params: lengths                    n=17669 N=n1*n2'=17664 l=5  RS [46,16] t1=15  block length 384 (d=192)
+  [PASS] message: k1 bytes                  fbfe6674f976fbff706f7c68fdfff7fc
+  [PASS] RS: printed generator = prod(X+alpha^i) i = 1..30, alpha = 0x03, field polynomial 0x11B
+  [PASS] RS: codeword of the message        systematic, 30 syndromes zero
+      low 7 bits of the 46 symbols: min 102, max 127
+      (message: 0.0 s)
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+      (inner code facts: 0.0 s)
+  [PASS] counts: all-pattern identity       the Q2 sum with thresholds 0 equals C(384,j) for every j
+      (block counts: 0.0 s)
+  [PASS] tables: 0 <= lower count <= C(nb,j) 18 distinct low-7-bit values
+      (dynamic programme: 0.9 s)
+  [PASS] Phi_0: binomial recurrence exact   
+      (Phi_0: 0.0 s)
+  [PASS] Eq.(8): sum_j h_j = 1 (Vandermonde) 
+  [PASS] Eq.(8): n E[h] = w wr              
+  [PASS] Eq.(8): 0 < Dn_lo <= Dn_hi < 1     Dn in [2^-7.476970900322, 2^-7.476970900322], width 1.65e-40 (relative)
+  [PASS] Eq.(8): sum of PT lower bounds < 1 sum over the m window = 0.998004265036
+      (Equation (8): 0.5 s)
+  [PASS] factorial tables: lower bounds     hypergeometric lower bounds checked against exact rationals at 4 points
+      (sums over the weights: 1.1 s)
+  [PASS] cert == recomputed: rs_codeword_hex 
+  [PASS] cert == recomputed: low7           
+  [PASS] cert == recomputed: block_counts.j_first 
+  [PASS] cert == recomputed: block_counts.T1_hex 
+  [PASS] cert == recomputed: block_counts.B1_hex 
+  [PASS] cert == recomputed: block_counts.Q2_hex 
+  [PASS] cert == recomputed: kernels_sha256 
+  [PASS] cert == recomputed: dp.R_sha256    
+  [PASS] cert == recomputed: dp.R_sum_hex   
+  [PASS] cert == recomputed: phi0.sha256    
+  [PASS] cert == recomputed: eq8.Dn_lo_hex  
+  [PASS] cert == recomputed: eq8.Dn_hi_hex  
+  [PASS] cert == recomputed: eq8.PT_sha256  
+  [PASS] cert == recomputed: eq8.PT_sum_hex 
+  [PASS] cert == recomputed: phic.sha256    
+  [PASS] cert == recomputed: phic.c_window  
+  [FAIL] cert == recomputed: L.num_hex      
+  [PASS] cert == recomputed: L.den_log2     
+  [PASS] cert == recomputed: L.decimal_floor 
+  [PASS] cert == recomputed: L.ratio_to_claim_floor 
+  [PASS] cert == recomputed: L.exceeds_claim 
+  [PASS] cert ~ recomputed: dp.R_sum_log2   -119.965868234428, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: phi0.max_log2   -56.507129256590, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_lo_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_hi_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.PT_sum      0.998004265036, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.log2          -126.266170050299, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.margin_bits   0.733829949701, to within max(1e-10, 1e-12 x |value|)
+  [PASS] L > 2^claim (exact integers)       L = L_num / 2^1152 = 2^-126.266170 ; claim 2^-127 ; margin +0.733830 bits
+
+55 checks passed, 1 failed ; run time 2.6 s
+CERTIFICATE REJECTED: cert == recomputed: L.num_hex
+certificate: HQC-1.best.cert.json.tampered.json
+  [PASS] fields: exactly the builder's      top level: claim_log2, config, date, info, message_hex, params, results, schema, set, specification, what
+  [PASS] schema                             hqc-v5.1-fixed-message-lower-bound/1
+  [PASS] descriptive fields                 HQC specification Version 5.1 (2026/11/09), Sections 3.5 and 6.1.4, Tables 6, 7, 8
+  [PASS] parameter set known                HQC-1
+  [PASS] parameters equal the program's transcription of the specification Tables 6, 7, 8 of v5.1 as transcribed here; tie_rule_check.py checks its own transcription, which must equal the certificate's parameters, against the specification's rule for n and its Tables 12 and 15: {"k1": 16, "mult": 3, "n": 17669, "n1": 46, "t1": 15, "w": 67, "we": 76, "wr": 76}
+  [PASS] claim equals Table 8               DFR < 2^-127
+  [PASS] results: exactly the builder's 28 fields 21 compared exactly, with their JSON types; 7 floating-point fields to within max(1e-10, 1e-12 x |value|)
+  [PASS] configuration well formed          
+  claim under test: for the HQC-1 message fbfe6674f976fbff706f7c68fdfff7fc, in Model 2 of HQC v5.1,
+      Pr[ more than t1 = 15 inner blocks are decoded wrongly ] >= L = L_num / 2^1152, about 2^-126.266170, and L > 2^-127
+  recomputing ...
+  [PASS] params: lengths                    n=17669 N=n1*n2'=17664 l=5  RS [46,16] t1=15  block length 384 (d=192)
+  [PASS] message: k1 bytes                  fbfe6674f976fbff706f7c68fdfff7fc
+  [PASS] RS: printed generator = prod(X+alpha^i) i = 1..30, alpha = 0x03, field polynomial 0x11B
+  [PASS] RS: codeword of the message        systematic, 30 syndromes zero
+      low 7 bits of the 46 symbols: min 102, max 127
+      (message: 0.0 s)
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 3
+  [PASS] decoder: port agrees with events   160 random blocks (mult 3): 77 wrong (6 only through a lost tie), 2 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 3
+      (inner code facts: 0.0 s)
+  [PASS] counts: all-pattern identity       the Q2 sum with thresholds 0 equals C(384,j) for every j
+      (block counts: 0.0 s)
+  [PASS] tables: 0 <= lower count <= C(nb,j) 18 distinct low-7-bit values
+      (dynamic programme: 0.9 s)
+  [PASS] Phi_0: binomial recurrence exact   
+      (Phi_0: 0.0 s)
+  [PASS] Eq.(8): sum_j h_j = 1 (Vandermonde) 
+  [PASS] Eq.(8): n E[h] = w wr              
+  [PASS] Eq.(8): 0 < Dn_lo <= Dn_hi < 1     Dn in [2^-7.476970900322, 2^-7.476970900322], width 1.65e-40 (relative)
+  [PASS] Eq.(8): sum of PT lower bounds < 1 sum over the m window = 0.998004265036
+      (Equation (8): 0.5 s)
+  [PASS] factorial tables: lower bounds     hypergeometric lower bounds checked against exact rationals at 4 points
+      (sums over the weights: 1.1 s)
+  [PASS] cert == recomputed: rs_codeword_hex 
+  [PASS] cert == recomputed: low7           
+  [PASS] cert == recomputed: block_counts.j_first 
+  [PASS] cert == recomputed: block_counts.T1_hex 
+  [PASS] cert == recomputed: block_counts.B1_hex 
+  [PASS] cert == recomputed: block_counts.Q2_hex 
+  [PASS] cert == recomputed: kernels_sha256 
+  [PASS] cert == recomputed: dp.R_sha256    
+  [PASS] cert == recomputed: dp.R_sum_hex   
+  [PASS] cert == recomputed: phi0.sha256    
+  [PASS] cert == recomputed: eq8.Dn_lo_hex  
+  [PASS] cert == recomputed: eq8.Dn_hi_hex  
+  [PASS] cert == recomputed: eq8.PT_sha256  
+  [PASS] cert == recomputed: eq8.PT_sum_hex 
+  [PASS] cert == recomputed: phic.sha256    
+  [PASS] cert == recomputed: phic.c_window  
+  [PASS] cert == recomputed: L.num_hex      
+  [PASS] cert == recomputed: L.den_log2     
+  [PASS] cert == recomputed: L.decimal_floor 
+  [PASS] cert == recomputed: L.ratio_to_claim_floor 
+  [FAIL] cert == recomputed: L.exceeds_claim 
+  [PASS] cert ~ recomputed: dp.R_sum_log2   -119.965868234428, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: phi0.max_log2   -56.507129256590, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_lo_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.Dn_hi_log2  -7.476970900322, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: eq8.PT_sum      0.998004265036, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.log2          -126.266170050299, to within max(1e-10, 1e-12 x |value|)
+  [PASS] cert ~ recomputed: L.margin_bits   0.733829949701, to within max(1e-10, 1e-12 x |value|)
+  [PASS] L > 2^claim (exact integers)       L = L_num / 2^1152 = 2^-126.266170 ; claim 2^-127 ; margin +0.733830 bits
+
+55 checks passed, 1 failed ; run time 2.6 s
+CERTIFICATE REJECTED: cert == recomputed: L.exceeds_claim
+
+unchanged certificate: passes
+changed claim_log2                   rejected
+changed params.t1                    rejected
+changed message_hex                  rejected
+changed config.Q_hg                  rejected
+changed results.low7                 rejected
+changed results.kernels_sha256       rejected
+changed results.dp.R_sum_hex         rejected
+changed results.phi0.sha256          rejected
+changed results.eq8.PT_sum_hex       rejected
+changed results.phic.sha256          rejected
+changed results.L.num_hex            rejected
+changed results.L.exceeds_claim      rejected
+12 of 12 changed fields rejected

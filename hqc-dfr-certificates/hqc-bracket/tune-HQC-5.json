@@ -1,0 +1,59 @@
+{
+ "attempts": [
+  {
+   "A_lost_log2": -306.40314362544393,
+   "B_lost_log2": -497.03739679872524,
+   "config": {
+    "KS": 3272,
+    "P_dp": 512,
+    "P_phi": 512,
+    "Q": 512,
+    "QF": 512,
+    "Q_hg": 512,
+    "block_window": [
+     0,
+     640
+    ],
+    "c_centre": {
+     "c0": 21575,
+     "den": 4096,
+     "half": 2017,
+     "num": 2054,
+     "sigma0": 28740
+    },
+    "c_shift": 1,
+    "dp_window": {
+     "H0": 8,
+     "Kb": 23,
+     "delta": 0,
+     "sig2": 156
+    },
+    "m_window": [
+     12680,
+     16060
+    ],
+    "tilt": [
+     1536,
+     12
+    ],
+    "u_window": [
+     19258,
+     23938
+    ]
+   },
+   "failed": null,
+   "seconds": {
+    "A": 49.1,
+    "B": 21.0,
+    "C": 1140.1
+   },
+   "slack_log2": -305.40314362544405,
+   "terms": 2740757282,
+   "widen": []
+  }
+ ],
+ "python": "3.15.2",
+ "set": "HQC-5",
+ "status": "written",
+ "target_log2": -268
+}

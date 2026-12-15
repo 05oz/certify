@@ -1,0 +1,23 @@
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 5
+  [PASS] decoder: port agrees with events   160 random blocks (mult 5): 111 wrong (7 only through a lost tie), 6 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 5
+      (block table: 57 s)
+      (P_G_lo: 161 s so far)
+      (U: 859 s so far)
+      (three tables: 1526 s)
+
+HQC-3, claim 2^-192, stage 2: third-order block bound in the complement programme
+  record equals recomputation (block table, P_G_lo, U, U_stage2; numerators and denominators): True
+  gate P_G_lo < 2^claim < U as integers: True
+  P5  log2 P_G_lo   = -192.855075
+  P6  log2 U        = -190.638727
+  P9  log2 U_stage2 = -192.245268   U_stage2 < 2^claim: True
+      hashed P9 line: -191.8 (-192.4 to -191.3): in range
+  order P_G_lo <= U_stage2 <= U as integers: True
+  against Table 8 with the stage 2 upper end: below, for every message
+STAGE 2 CHECKED
+exit 0 at 23:42:09 UTC, 1810 s since the step began

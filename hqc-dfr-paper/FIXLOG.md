@@ -639,6 +639,356 @@ the text, so they do not show). The narrow re-gate of the final candidate (2026-
 sentences corrected: in the propagation counts, the one on the logs of v0.21.1; in H-51, the time of the HQC-1
 tamper cases; in `PROVENANCE.md`, the credit line, which now names this second pass.
 
+### Revision v0.23.0 (2026-12-03 to 2026-12-09 UTC)
+
+**H-55. What v0.23.0 adds, and how its text was made.** After v0.21.1, Claude Mythos 5.2 designed a bracket for
+the largest probability over messages of the event of Equation (9) inside Model 2 (3 December 2026): an upper
+bound for every message, and a search of stated families for messages with larger lower bounds. Its predictions
+for every quantity were fixed by SHA-256 before any bracket program existed
+(`hqc-dfr-certificates/hqc-bracket/PREDICTIONS-bracket-v1.md`); three missed, all for HQC-3, and
+`hqc-bracket/RESULTS-bracket.md` gives each prediction with its outcome. The same model then drafted the whole
+revised note from the records, the certificates and the note of v0.21.1. Before any edit, every number of that
+draft was recomputed from the certificates, the records and the unchanged verifier: the log2 values, the symbol
+minima, the means, ranks and sizes of the families, the bit-4 counts, the size of the brute-force check, the
+triples, the widening, the slack, the tamper battery, the missed predictions and the runner machines. All
+agreed. Twenty edits followed: values the draft had left open (the HQC-3 tuple, the decimals and ratios of the
+lower bounds for HQC-1 and HQC-5, the denominators, the DOI of v0.21.1, the title of [CBG26], the weights of
+HQC-3 from the specification's changelog), the runner logs cited by folder and not by run number, the sentence on
+forced bits made precise, the parameter checks of HQC-3 stated as they are (the second program covers HQC-1 and
+HQC-5 only), and the comparison of the encoders written without a linearity claim that had not been proved. A
+second job of the same model (H-56) agreed with all twenty; four were replaced by its own changes and two were
+corrected in them. The verifier, the two certificates of v0.21.1 and their numbers are unchanged.
+
+**H-56. The runs on the HQC team's code are reported.** The draft, and three sentences of v0.21.1 that it kept,
+said that we had not run the team's decoders. Two jobs had, after v0.21.1 was released: on 3 December 2026 the
+decoder tests of section 8.5, and on 4 December 2026 the comparison of the encoders of section 4, each with its
+predictions fixed by SHA-256 before the team's code was run. Both are reported in v0.23.0, with their
+predictions, harnesses, workflows, logs and judgements in `hqc-dfr-certificates/team-code-runs/`, and the
+sentences are replaced (H-59). The report keeps to four rules: no statement about decryption or decapsulation;
+the results on ties are said of a sample of tied words; the results on the AVX2 decoder are reported only as
+reproductions of findings of N. C. Maino [Mai26] and T. Ahmadieh [Ahm26]; the build made outside the predictions
+is reported only as consistent with the second defect. The second job of Claude Mythos 5.2 wrote the passages on
+both runs from the records. Every judgement was then reproduced byte for byte from the shipped logs, and eight
+edits were made to the new text: the outputs "equalled those of our model" (not "returned what our model
+returns"); reed_muller_encode named, twice, among the functions called; the history of the evaluator (H-58);
+"could not be tested as predicted" for the second defect (H-57); the box at the head names the reference decoder
+on the example and both decoders on constructed words; the changes section names the opening of section 8.5; and
+the acknowledgments say that the model reviewed the predictions of the decoder tests, not those of the comparison
+of the encoders, and wrote the passages that report both tests.
+
+**H-57. One defect reproduced, not two.** The predictions of the decoder tests named both defects of the AVX2
+decoder that [Mai26] reports. The first (the width from which the peak search starts) was observed as predicted.
+The build predicted for the second, the team's flags with -O2, was refused by GCC under the team's -Werror at line
+232 of the file, so that prediction was not tested. The same line built without -Werror, outside the predictions,
+set the top bit of every decoded byte, which is consistent with the second defect as [Mai26] and [Ahm26] describe
+it. Section 8.5 says that the second defect could not be tested as predicted, and reports the other build as a
+recorded observation, not a tested prediction. The bracketed paragraph on the run on the head of merge
+request 20 does not ship (the author's decision of 8 December 2026). In its place section 8.5 says in one
+sentence that the same job also built and ran that tree, and that its rows are in the results files of
+`team-code-runs/` and are not reported in the note.
+
+**H-58. The evaluator changed after the first run was seen.** The program that judges the logs of the decoder
+tests was changed twice after the first run: to judge a configuration added for the second run, and, after a
+review, to report build failures, void predictions and unpredicted observations under their own labels. No
+prediction was changed. The stored logs of both runs were judged again with the final program. Both judgements
+ship, with the earlier programs and the judgements they made (`team-code-runs/d1/harness/earlier/`), and the
+commands of section 8 of the checker README reproduce each judgement byte for byte from the shipped logs.
+
+**H-59. Statements of v0.21.1 replaced or withdrawn.** (a) The note of v0.21.1 (its sections 3, 5 and 7.5, and
+[Ref]) and the checker README (condition 3 of section 1, section 7, and section 9 under "Unchanged") said that we
+had not compiled or run the team's implementation. That was true when v0.21.1 was released, at 05:25 UTC on 3
+December 2026. The team's sources were first compiled and linked, and not run, on the author's laptop at 09:30:58
+UTC (Apple clang 17.0.0), and the team's code first ran on a GitHub-hosted runner at 09:32 UTC the same day
+(section 8 of the checker README). The sentences are replaced by the record of the runs. (b) "HQC-3 is not
+decided" (the top-level README) and "HQC-3 is not covered" (the checker README) are replaced by the bounds for
+HQC-3. (c) "So far the verifier has run on one machine only" (the top-level README) and "All runs so far were made
+on one machine" (the checker README) are replaced: the bracket programs, which load the verifier, also ran on
+GitHub-hosted runners (CPython 3.12.16). (d) The statement that the programs would run under Python 3.8, which
+rested on an inspection, is withdrawn, since `check_all.py` changed and was not inspected again. The stated
+minimum is Python 3.9: before the replay of the release, `check_all.py` passed all eight steps under CPython 3.9.6
+(125.3 s, 2026-12-05 00:03 UTC) and 3.15.2 (112.0 s, 2026-12-04 23:57 UTC). `CORRECTIONS.md` lists (a) to (d).
+
+**H-60. Who drafted the text.** The draft's acknowledgments said that Claude Mythos 5.2 wrote the passages that
+report the tests; it drafted the whole text of this version (H-55), as the box at the head of the note says. A
+sentence of the acknowledgments now says so too, and that Claude checked every number of the draft against the
+certificates and the records before any edit. The draft had also wrapped the line under the author's name in
+three; it is one line again, as in v0.21.1. The compiler's message in section 8.5 is set as code, since nested
+quotes put a space into the text of the PDF.
+
+**H-61. What ships, and what is held back.** Shipped: `hqc-bracket/` (eleven programs, the predictions, the
+results, the records and the logs of the four runner jobs) and `team-code-runs/` (ten Python scripts, the C
+harnesses, the workflows, the predictions, the logs and the judgements). Files that the predictions name by
+SHA-256, and the runner logs, ship byte for byte; their internal words (the names of jobs and folders, the run
+numbers of the runners, the commits and the name of the private repository from which the runner jobs were made)
+are explained in the two READMEs. Held back: the logs that GitHub Actions kept for the runs (their SHA-256 are in
+section 8 of the checker README), the raw result folders, the tracker of the runs, the drafts of the report, the
+README of the job that compared the encoders, and one stray log of the bracket runs. Decided by the author on 5 December 2026
+(05:15 UTC): the files that name the private repository ship byte for byte; the 51 build logs of the decoder
+tests show its name in runner paths, and the header of `hqc-bracket/PREDICTIONS-bracket-v1.md` names it and a
+job folder. The run numbers of its jobs are in other shipped records too: the headers of the runner logs of
+the bracket, the logs of the preparation step of the runs on the team's code, the judgements of the decoder
+tests, and `team-code-runs/d1/run1/NOTE.md`. On the author's decision of 8 December 2026 (12:53 UTC) the run
+numbers of its jobs in these records ship as they are. All 21 new Python
+programs import nothing outside the standard library and one another (AST scan, 2026-12-05 00:18 UTC); the scripts
+of `team-code-runs/` load the shipped `tie_rule_check.py` or `verify_hqc_lb.py` by path. (The counts of this
+entry are those of candidate 1: `hqc3_params_check.py`, added in candidate 2, is the twelfth program of
+`hqc-bracket/` and the 22nd new Python program; H-65 and H-67.)
+
+**H-62. The recency sweep of 2026-12-05, and [Ste26].** A separate session swept the sources on 2026-12-05 (00:09
+to 00:27 UTC), with the question extended to bounds for every message (sweep record, section 10). Nothing found
+states such a bound for HQC or ties the failure of an inner block to the message through the tie rule; the
+specification, the HQC team's tags and merge request 20 are as on 2026-12-03, and the new issue 61 concerns
+constant time. One adjacent paper, on ML-KEM, proves bounds for every message chosen independently of the key
+pair and on delta [Ste26]. Section 7 now cites it, with the contrast that the bounds of section 5 hold only inside
+Model 2, and the references list it as read at the abstract. The [sweep] marker of section 7 is filled, and the
+dates there of the sweep record and of the check of the specification are 5 December 2026.
+
+**H-63. The first review of the candidate, and its check.** On 5 December 2026 (00:43 to 00:56 UTC) Claude Mythos
+5.2 (Anthropic) reviewed the candidate of v0.23.0: the note, the two READMEs, the records and the programs. It
+reported six major findings, nine significant ones, five minor ones and eight doubts, and left one decision to the
+author (the paragraph on merge request 20, H-57). Nothing it found moves a published number. A separate check by
+Claude tested each finding against the files, or by experiment on copies, before any change: confirmed M1 to M6, S2
+to S9, m1 to m5, D2, D3 and D6, and S1 in part; D4 confirmed in part; D5, D7 and D8 answered; D1 refuted. D1 doubted
+that step 6 of `check_all.py` rejects a changed HQC-3 certificate: of 20 copies passed through that step, the 18 with
+a recomputed field changed were rejected, and the unchanged copy and a copy changed only in `date` and `info`, which
+the verifier does not check, were accepted. H-64 to H-66 record the changes.
+
+**H-64. The bound on delta states its supposition (M1).** The Corollary cited, as a fact, that RS.Decode returns m
+whenever at most t1 inner blocks are wrong [HQC, proof of Theorem 6.1]. The specification states this for the
+bounded-distance decoder of the Reed-Solomon code; we did not check it for the pseudocode of RS.Decode, and no
+program here implements RS.Decode. The Corollary, the paragraphs of section 6 on delta and on hybrids, the Limits,
+the abstract and the changes section of the note, condition 2 and section 9 of the checker README, the top-level
+README and the Zenodo description now state it as a supposition that is not checked. Theorem 2, and every bound on
+the event of Equation (9), do not depend on it.
+
+**H-65. What `check_all.py` checks (S1, D2, D3).** The box at the head of the note and the READMEs called the upper
+bounds records that the bracket programs recompute. They are certified as the lower bounds are, by recomputation in
+integer arithmetic with every rounding in the direction that keeps them bounds, in the longer runs; the box and the
+READMEs now say so, and the title is kept. `check_all.py` did not anchor them, and it checked the two nested lists
+of hashes but not the files they list; the clean copy of the first replay held `hqc-bracket/__pycache__/` (D3).
+Step 0 now checks every file that `hqc-bracket/SHA256SUMS` and `team-code-runs/SHA256SUMS` list, refuses Python
+modules and compiled files in those folders that the lists do not name, and checks that the records of the upper
+side carry the published log2 values with the pinned SHA-256 of their numerators and their denominators, and the
+order L <= P_G_lo <= U_ds and P_G_lo <= U and, for HQC-3, P_G_lo <= U3 <= U and U3 < 2^-192, as integers. For HQC-3
+the parameters rested on the verifier's transcription alone (D2): the new program `hqc-bracket/hqc3_params_check.py`
+transcribes them a second time, by a third program, and checks them against the specification's rule for n and the Model 1 mean and
+variance of its Table 15, which a change of one unit in w, in wr or in we fails. `check_all.py` runs it as step 8,
+read and hashed like the other programs, so it has nine steps. Before the change was made final, 14 copies were
+passed through step 0 (13 with one change each, every one rejected as expected) and all nine steps passed under
+CPython 3.15.2 and 3.9.6. The longer runs of `hqc-bracket/` now carry `-B`, so that they write no `__pycache__/`.
+
+**H-66. Wording (M2 to M6, S2 to S9, m1 to m5, D4 to D8).** M2: the programs of `hqc-bracket/` need Python 3.12,
+and each refuses an earlier version (the README said 3.10), except `hqc3_params_check.py` (3.9). M3: what
+`bracket_check.py` and `stage2_check.py` decide is written as their code decides it; the first tolerates the failed
+check L > 2^claim for any set, and the second reports U3 < 2^-192 without requiring it. M4: two kinds of shipped
+record quote the team's code (73 lines in section 11 of the D1 predictions, two lines in nine build logs); the
+team's code is in the public domain, and the licensing section of the top-level README says that neither license
+of the repository applies to those lines. M5: each L is the largest of nine messages, not of its family, and the
+bit-4 symbols are named (0 to 9, 0 to 47, 0 to 49). M6: `PROVENANCE.md` explains the section numbers of its earlier
+rows, names the messages given to the HQC team on 2026-11-10, and says question 8.5. S2: the enclosure value is
+above P_G_lo by 1.67 x 10^-7, 1.06 x 10^-15 and 1.72 x 10^-7 bits; "agrees to six decimals" was not true for
+HQC-1. S3: the proof of the third-order bound in one sentence (its right side is the expectation of f(nu), with
+f(0) = 0). S4: [VNP+26], of 1 June 2026 (section 11 of the sweep record), states the tie rule and that another
+choice among tied coefficients may change the decoded output, with nothing on the failure rate or the message;
+section 7 cites it, and says that the specification and [BDMPRW25] bound the failure rate under the premise that
+failure does not depend on the message. S5: P8 was judged on the second-order
+U; the third-order U then decided HQC-3 from above, an outcome to which the predictions gave at most 15 percent
+(the note, the checker README and `RESULTS-bracket.md`). S6: prediction 7.3 is reported also in the terms fixed
+with the predictions, under which the second defect was not reproduced. S7: `CITATION.cff` no longer attaches the
+scope of v0.23.0 to the DOI of v0.21.0. S8: the paragraph on hybrids says that honest decapsulation uses the uniform
+analysis of Section 6.1. S9: "the abstract of [Ste26] states". m1: "for both". m2: the run on the head of merge
+request 20 is named in the box and at the head of section 8 of the checker README. m3: in `RESULTS-bracket.md`, the
+review at 23:44 UTC on 3 December, before the runner check of HQC-5 had ended, and the design at 19:02 UTC. m4: the
+IP boundary: the messages of v0.21.0 were found by 2026-11-10. m5: the order of the table, the byte of the small
+codes, the values of delta as powers of 2, the decoder in 8.1, the family in 8.3, one defect reproduced and the
+other consistent (the note, both READMEs, `PROVENANCE.md`, the Zenodo description), and "in Model 2" in the title
+of `CITATION.cff`. D4: the stored logs are judged again with Python 3.10 or later and `cmp`, and the checks of the
+model alone need a full git clone that holds tag v0.21.1. D5: the slack sentence says how the tuner measured it and
+that it enters no bound. D6: 8.3 states the open question as the bracket for HQC-3. D7: section 7 gives the sources
+of the two upper bounds as slides by E. Boros [Bor] name them; the original papers were not read. D8: the IP
+comparison was run again with the new program (IP boundary).
+
+**H-67. The second review, its check and the changes.** On 5 December 2026 (05:07 to 05:20 UTC) Claude Mythos
+5.2 (Anthropic) reviewed candidate 2, with the first review and the record of its check among the inputs. It found
+the changes of H-64 to H-66 right, gave two findings it called must-fix (N1, N2), seven to fix (N3 to N9), four
+minor ones and three doubts, and left the paragraph on merge request 20 to the author (H-57). It found no published
+number wrong in what it could recompute; it ran nothing. A separate check by Claude tested each finding against the
+files before any change: N1 to N9 and the four minor ones confirmed, N2 wider than stated, the three doubts
+refuted. N1: section 1 of the note bounded the probability from above, and from below, without naming the decoder;
+both sentences now name the decoder of Section 3.5. N2: besides section 11 of `d1/D1-PREDICTIONS-v1.md` and nine
+build logs, the predictions quote four lines of the team's code in field F4 and short fragments in fields F2 and
+F8; the checker README and the licensing section of the top-level README now name them. N3: section 5 of the note
+and of the checker README add what `hqc-bracket/NOTE-stage2-expectation.md`, hashed before any stage 2 program
+ran, says of the outcome that stage 2 had: 25 percent in the design, about two in three after the second-order
+result. N4: the top-level README counts twelve programs in `hqc-bracket/` and twenty-two new Part Q files; an AST
+scan of the 22 on 2026-12-05 found no import outside the standard library and their own modules. N5: for HQC-3,
+`tie_rule_check.py` transcribes nothing, so `hqc3_params_check.py` is the second transcription, by a third program
+(checker README sections 2 and 5, and H-65); the docstrings of `check_all.py` and `hqc3_params_check.py`, which say
+"a third time", are hashed and stay as they are. N6: the box names the job of 3 December 2026 as the one that also
+built the tree of merge request 20. N7: the changes section and section 6 credit the AVX2 defect to pq-verify
+(N. C. Maino) and T. Ahmadieh, as section 8.5 does. N8: the Zenodo description says what the nine steps recompute
+and what they do not. N9 is H-68. The minor ones: Theorem 2 and the checker README say that the six-decimal log2 U
+are rounded to nearest and give the two-decimal values as the bounds; `PROVENANCE.md` counts two sources read; the
+acknowledgments add `hqc3_params_check.py` and step 0 of `check_all.py`; the path of the tamper log is complete.
+A remark of the review without a number was confirmed and is stated as a limit in section 9 of the checker README:
+step 0 does not search folders reached through symbolic links. The doubts: every program of `hqc-bracket/` but
+`hqc3_params_check.py` refuses Python before 3.12; the commands of section 8 write no compiled file inside the
+archive; `.gitattributes` (`* -text`) keeps git from changing line endings on checkout. No hashed file changed.
+
+**H-68. `check_all.py` on a second machine (N9).** On 5 December 2026 (05:33 to 05:47 UTC) a GitHub-hosted runner
+(Linux x86_64, image ubuntu24 20261129.29.1, 2 CPUs, Intel Xeon 6975P-C), started by hand and with no model call,
+checked the SHA-256 of a `git archive` of `hqc-dfr-certificates/` at candidate 3 (572,497 bytes, SHA-256
+0ef33cbc6816b1188407292f027f023250e8e2b4431bd46e8c2e9ed7db13e980) and unpacked it: 654 files, no compiled file.
+`sha256sum -c` on the three lists: 14, 76 and 519 OK, none failed; sha256(SHA256SUMS) is
+484878f39733e03814c3edebbf5f3d7c467187f2e60454c16f93e5464e394007, as in candidates 2 and 3. `python -I check_all.py`
+under CPython 3.9.25, 3.12.3, 3.14.10 and 3.15.2, and `sh check_all.sh` under CPython 3.15.2: all five exited 0 with
+all nine steps passed (139.4 s to 178.7 s), and the copy held no compiled file after them. Their logs agree with one
+another and with the laptop's logs of section 3 of the checker README line for line once the interpreter versions
+and the times are masked; the one other difference is the spacing before a time with one more digit. The five logs
+and `exits.txt` ship in `hqc-dfr-certificates/logs/runner/` as the runner wrote them; the job's own header, which
+names the job, does not ship, and the facts it records are given here. Changed: section 3 of the checker README,
+where the sentence "`check_all.py` has run on one machine only." is replaced by the record of this run; its section
+9, where the bullet keeps the run on Windows; its sections 10 and 11, for `logs/runner/`; the Part Q entry of the
+top-level README; item 3 of the entry of v0.23.0 in `CORRECTIONS.md`; and section 4 of the note, one sentence after
+the laptop's times. No hashed file changed.
+
+**H-69. Delta gate of v0.23.0 (2026-12-08 UTC).** A session of Claude Fable 5.2 (Anthropic) that had made none of the
+changes gated candidate 4 against the published head, from 09:57 to 11:21 UTC, on copies made with `git archive`. It
+ran `check_all.py` under CPython 3.9.6, 3.14.7 and 3.15.2 and through `check_all.sh` (all nine steps passed; the logs
+equal the shipped ones once times and versions are masked), the tamper battery (31 rejected, 2 accepted), the rebuild
+of the five certificates (equal outside `info`), `block_s3.py --selftest`, `s3_recount.py`, `bracket_check.py` for
+the three sets and `stage2_check.py` (the recorded bounds recomputed on the laptop, equal to the records as
+integers), the six commands of section 8 of the checker README that judge the stored logs again (identical output
+under three interpreters), and every earlier test case of the checker: the cases of the check of 2026-12-02, of the
+second review and of the gate of v0.21.1, the certificate variants A5 and A7, and the experiments of the two checks
+of this revision (377 rows of a harness and the cases beside it; every earlier case gave its required result). The
+harness, and the cases it adds for this revision, were written by an earlier gate session (Claude Opus 5.5) that was
+stopped before a verdict; this session read them in full and ran them again. It found no defect in a hashed file and
+reported five in texts. A separate check by Claude confirmed four, which are fixed: the Platforms line of the
+top-level README said that `check_all.py` had run on macOS only (H-68 had recorded the run on a Linux runner); the
+file tree of that README indexed the correction rounds without v0.23.0; the IP boundary said that no common run other
+than the longest is longer than three lines (two files share runs of four import lines); and `PROVENANCE.md` said
+that the comparison of the encoders ran on the three messages of section 4 (195, 258 and 323 cases), which are those
+three messages and others. The separate check refuted the fifth: `PROVENANCE.md` gives 09:37 UTC for the tests of the
+second run of the decoder tests, whose shipped logs begin with the preparation step at 09:36:30 UTC; the tests began
+at 09:37:01 UTC. Taken from the gate's advisories: section 8.4 of the note says "for every message" where it said
+"for the worst message"; section 4 says that the verifier also ran inside `check_all.py` on the runner; the summaries
+of the changes in the note, the top-level README and `CORRECTIONS.md` name the decoder of Section 3.5 with Model 2;
+the sentence that replaces the paragraph on merge request 20 names the folder by its full path; and the PDF carries
+the note's title in its metadata again, as in v0.21.0 and v0.21.1. Its three questions were answered from the
+records: the first review, like the second, was one model call without tools; the four times of `PROVENANCE.md` that
+the shipped files do not show agree with the record of the jobs; and the run numbers in shipped records other than
+the build logs are named in H-61. Closed with it: the markers of H-57 and H-61 and of the IP boundary, on the
+author's decisions, and the markers of the review loop in the note, the top-level README, `CORRECTIONS.md` and
+`PROVENANCE.md`. Disclosed, not changed, since a change would alter hashed files (section 2 of the checker README):
+`bracket_check.py`, `bracket_upper.py`, `msg_search.py`, `hqc3_config.py` and `forced_bit4.py` import standard
+modules before they reach the test for `-I`, which is in `bracket_lib.py`, so without `-I` a module of the same name
+placed in `hqc-bracket/` runs before the refusal; with `-I`, as the README gives every command, it does not, except
+in `forced_bit4.py`, which puts the folder it is given first on the module path; step 0 of `check_all.py` reports any
+such module. Noted for the next version that changes `check_all.py`: step 0 reads `den_log2` of the upper records
+through `int()`, so 2048.0 or "2048" would pass once the lists were refreshed; the value is pinned by the hash lists
+all the same. No hashed file changed. Propagation: see the table below.
+
+**H-70. The second gate, the checks of the texts of notice, the third review, and candidate 6 (2026-12-08 UTC).** On
+8 December 2026 (11:43 to 11:57 UTC) a second session of Claude Fable 5.2 (Anthropic), which had made none of the
+changes, gated candidate 5 and the staged release: the release notes, the commit message, the release script and the
+script that stages them. It checked the three hash lists, applied the edit script of candidate 5 to a copy of
+candidate 4 and obtained its six changed texts byte for byte, agreed with the separate check that had refuted one
+finding of the first gate, and ran the release script three times on copies, with the steps that reach the network
+replaced. It found no defect in a hashed file or in a text of candidate 5, and one in the staging: the guard of the
+release script against an unfilled marker searched five text files and not the PDF. The script now reads the text of
+the PDF before it changes anything, with a control that the text could be read. Taken from its advisories: the
+release date is tested before the release clone is touched, a failed search for markers stops the script, the staging
+script compares the text of the PDF with the note, and the release notes and the commit message give the counts of
+the separate checks. The same session then checked, sentence by sentence against the note, the two texts that give
+notice of the results: the private notice to the HQC team, and a comment for public posting (11:58 to 12:07 UTC). It
+reported nine findings: six changed the texts, two the working record of how they are sent, and one was a question
+for the author, who answered it the same day (the run numbers ship as they are; H-61). Its second pass, on the fixed
+texts (12:09 to 12:13 UTC), found nothing.
+
+On 8 December 2026 (22:20 to 22:32 UTC) Claude Mythos 5.2 (Anthropic) reviewed candidate 5 a third time, with the
+release notes, the commit message, the release script, the records of the two gates and the two texts of notice among
+the inputs. It read the files and ran nothing. It found every confirmed finding of the second review fixed, and no
+published number wrong in what it could recompute. It gave five findings that it called must-fix (three sentences of
+the texts of notice; the record of the reviews, which said "twice"; a full trial run of the release script as
+staged), eleven more to fix and seven doubts. A separate check by Claude tested each against the files before any
+change: the 16 findings confirmed; of the seven doubts, three taken, one confirmed, two refuted and one left
+unchanged. The two refuted: the fragment quoted from the head of merge request 20 is under the same licence file as
+release v5.1.0 (the file LICENSE has the same SHA-256 at both commits in
+`team-code-runs/d1/harness/data/SHA256-by-commit.json`); and the archive of candidate 3 that the runner checked
+(H-68) was made again from its commit, with the recorded size and SHA-256, and that commit is dated 05:31:47 UTC on 5
+December 2026, before the run began.
+
+Changed in the repository (candidate 6). The note said, in section 6 under "Not claimed" and in questions 8.1 and
+8.3, that each lower bound is for the best message found in its family; each is the largest of nine that were
+computed, for the top eight messages of the family and for an earlier message (H-66, M5), and the three sentences now
+say so. The record of the reviews in the acknowledgments of the note, the top-level README, `CORRECTIONS.md` and
+`PROVENANCE.md` names the three reviews, the two gates and the checks of the texts of notice, with what each read,
+ran and found. The description in `.zenodo.json` says that the job of 3 December 2026 also built and ran the AVX2
+tree at the head of the team's merge request 20, as the box of the note and section 8 of the checker README do. In
+this log: the dates in the heading of this revision, and in H-61 the run numbers "of its jobs" (one of the runs that
+`team-code-runs/d1/run1/NOTE.md` names is a review, not a runner job) with the author's decision of 8 December 2026.
+The other findings concern the two texts of notice and the release script, which are not in the repository, and were
+fixed there; the notes of the release and its commit message carry the same record of the reviews.
+
+The edits of candidates 1 to 5 were made in sessions of Claude Opus 5.5 (Anthropic). Those of candidate 6 were made
+by a session of Claude Fable 5.2 (Anthropic), with a script that replaces a string only where it occurs exactly once.
+No hashed file changed: sha256(SHA256SUMS) is 484878f39733e03814c3edebbf5f3d7c467187f2e60454c16f93e5464e394007, as in
+candidates 2 to 5. Propagation: see the table below.
+
+**H-71. The check of candidate 6, the notice of the revision, and the last changes (2026-12-08 and 2026-12-09 UTC).**
+From 23:35 UTC on 8 December 2026 to 00:14 UTC on 9 December a fresh agent of Claude Fable 5.2 (Anthropic) that had
+made none of the changes, started and briefed by the session that had made candidate 6, checked candidate 6, the
+staged release and the texts of notice. It applied the edit script to copies of the files of candidate 5 and
+obtained the changed texts byte for byte; found seven files changed and none of them hashed; checked the three hash
+lists; ran `check_all.py` from a clean copy (all nine steps passed) and once more inside its trial run of the
+release; compared the text of the PDF with the note; read the comment and the private notice, in its two versions
+(with the archive, and with the PDF alone), sentence by sentence against the note, the rows of `PROVENANCE.md`, the
+sweep record, the checker README and our copy of NIST's message; compared the release notes, the commit message and
+the record of the reviews with their sources; and tested each of the 23 verdicts of the separate check of the third
+review. On copies of the release clone, with every step that reaches the network replaced, it ran the release
+script to its end from a variant of the candidate in which the two open markers were filled, and through about
+forty cases in which that script, or the script that stages the release, must stop; each stopped. It found no
+defect in the tree, the PDF, the guards of the two scripts, the release notes, the commit message, the comment or
+the private notice. It found two in a working description of the staged release, which is not in the repository:
+the recipe it gave for a trial run (an empty configuration folder for the GitHub command-line program) did not by
+itself keep a missed step from reaching the network; and its sentence that every stop of the release script prints
+a message did not hold for commands that fail on their own, the last query of the script among them. Both sentences
+were corrected, and that last query now prints a note if it fails. The same agent read these corrections and ran
+the last lines of the script again (00:17 to 00:24 UTC), and passed the release as staged; in that second look the
+script was not run as a whole again. Taken from its advisories: the dates of the reviews in the release notes carry
+"(UTC)", and the pointer to this log has its own sentence in the note and in the release notes.
+
+The private notice of the revision had been planned for 10 December 2026, and the comment for public posting, which
+the notice contains, gave that day. On the author's decision the notice went earlier, on the evening of 8 December
+2026 in New York, which is 9 December in UTC and in central European time. The day in the comment was changed to 9
+December 2026, and the notice was built again from the comment. Before the send a fresh agent of Claude Fable 5.2
+that had made none of these changes compared the three texts with the checked ones byte for byte (one difference in
+each: "10" became "9" in that date), the files to be sent with the checked files, and the digest of `SHA256SUMS`
+inside the archive with the one the notice prints, and read every date and phrase about time in the notice and its
+attachments for a send on 9 December 2026 UTC (01:16 to 01:29 UTC on 9 December). It had no finding on what was
+sent, and two outside it: the release script and the script that stages the release accepted a notice day from 10
+to 14 December only, and the working instructions for the send still named the 10th. The notice was sent on 9
+December 2026 at 01:31 UTC, as a reply in the thread of the earlier messages, with the PDF of the note and an
+archive of `hqc-dfr-certificates/`, both of candidate 6 (`PROVENANCE.md` gives their SHA-256). It says what changes
+before the release: the date of the notice in section 7 of the note, its row in `PROVENANCE.md`, and the record of
+the last checks; and that no number, program or certificate changes.
+
+Changed in the repository after the notice (candidate 7). Section 7 of the note gives the date of the notice, and
+the PDF is rebuilt from it. `PROVENANCE.md` has the row of the notice in place of its marker, and before it the rows
+of the check of candidate 6 and of the check of the date. The acknowledgments of the note, the top-level README and
+`CORRECTIONS.md` record the check of candidate 6, the change of the date with its check, and the notice. Section 9
+of the top-level `PROVENANCE.md` names the notice of the revision, which the third review had found missing there
+(the one of its seven doubts that the separate check confirmed, left until the notice was sent). In this log: the
+dates in the heading of this revision, this entry, and the row of the table below. Not in the repository: the
+release script and the script that stages the release now require 9 December 2026 as the day of the notice in the
+PDF, in the note and in the row of `PROVENANCE.md`; the release notes and the commit message carry the same record.
+
+These changes were made by the session of Claude Fable 5.2 that made candidate 6, with a script that replaces a
+string only where it occurs exactly once. They came after the check of candidate 6 and are outside it. No file of
+`hqc-dfr-certificates/` changed: sha256(SHA256SUMS) is 484878f39733e03814c3edebbf5f3d7c467187f2e60454c16f93e5464e394007,
+as in candidates 2 to 6 and as the notice told the HQC team. Propagation: see the table below.
+
 ## IP boundary
 
 Public (staged): the certificates, `verify_hqc_lb.py`, `tie_rule_check.py`, `check_all.py`, `check_all.sh`,
@@ -646,11 +996,24 @@ Public (staged): the certificates, `verify_hqc_lb.py`, `tie_rule_check.py`, `che
 written for this finding (2026-11-11 and 2026-11-17), and the programs were changed for v0.21.1 (2026-12-03);
 none derives from the private method (comparison above).
 Not staged: the builder's floating-point studies of 2026-11-11 (numpy), the floating-point and Monte Carlo
-programs of 2026-11-10, the review session's code, the builder's tools of 2026-11-17. The note does not describe
-how the messages were found.
+programs of 2026-11-10, the review session's code, the builder's tools of 2026-11-17. The note of v0.21.0 does not
+describe how its messages were found.
+
+Added in v0.23.0: `hqc-dfr-certificates/hqc-bracket/` and `hqc-dfr-certificates/team-code-runs/` (H-61). All
+were written for this revision, from 3 to 5 December 2026. Compared on 2026-12-05 with the private method (its
+55 source files in Python, C and shell against the 34 program files of `hqc-dfr-certificates/`, 32 in Python, C
+and shell and the two workflow files, the 29 of the two folders among them, by runs of identical non-blank
+lines), the longest common run is five lines, all imports of standard modules (in three files; two more files share
+runs of four lines, also imports of standard modules), and no other common run is longer than three lines of
+generic code (imports, `#include` lines, the closing lines of a main program).
+Section 5 of the note of v0.23.0 states the families that were searched and how the messages were ranked, and
+`hqc-bracket/msg_search.py` performs the search; the messages of v0.21.0 were found by 2026-11-10, when they were
+given to the HQC team in private (`PROVENANCE.md`), with programs that stay unstaged. The search program and its
+description, which the boundary of v0.21.0 kept out, are published with v0.23.0 on the author's decision of
+8 December 2026.
 
 ## Propagation counts (script output, 2026-11-17; the H-30 row and the rows from H-41 on, 2026-12-02; the rows of
-H-49 to H-54, 2026-12-03)
+H-49 to H-54, 2026-12-03; the rows of H-55 to H-62, of H-64 to H-66, of H-67 and of H-68, 2026-12-05; the rows of H-69 and of H-70, 2026-12-08; the row of H-71, 2026-12-09)
 
 Every text file of this candidate except this log, and the added lines of the four patches, 32 files in all
 (the PDF is left out; its text equals `note.md`). The rows of H-49 to H-54 count the Part Q text files of v0.21.1 except
@@ -732,3 +1095,82 @@ certificate README that discloses the other four.
 | H-53 | "the offsets of the suggested test", "has run the same file", "at the commit that pq-verify audited", "They were not found in the sources", "review of the released programs" | 0 each | none |
 | H-53 | "under review" | 2 | `hqc-dfr-paper/PROVENANCE.md`, the row of the third review, which quotes the phrase; the top-level `PROVENANCE.md`, on another part (Part A) |
 | H-54 | "which the audit names as the team's next-release branch", "found no such difference", "his comment", "with the reports on the optimized decoder", "added on 19 October 2026", "reported with pq-verify", "issues 39, 46, 51 and 56 and merge request 20 of gitlab" | 0 each | none |
+
+The rows of H-55 to H-62 count, on text whose white space is collapsed, the Part Q text files of v0.23.0 except this
+log and the logs of v0.21.0 and v0.21.1 (the records of `hqc-bracket/` and `team-code-runs/` included), with the
+entry of v0.23.0 in `CORRECTIONS.md`, `CITATION.cff`, `.zenodo.json`, `PROVENANCE.md`, the sweep record and the
+Part Q passages of the top-level README: 581 files. The phrases of H-56 to H-58 are those of the draft that were
+replaced; those of H-59, of v0.21.1.
+
+| decision | superseded phrase | hits | where |
+|---|---|---|---|
+| H-56 | "returned what our model of the specification's decoder returns", "Only the team's encoding functions", "wrote the first text of the report", "its decoders on the example of section 3 and on constructed" | 0 each | none |
+| H-57 | "was not reproduced as predicted" | 0 | none |
+| H-58 | "to report a build failure and a configuration added" | 0 | none |
+| H-59 | "not compiled or run" | 5 | quotations of the replaced sentences: the changes section of the note, section 11 of the checker README, `CORRECTIONS.md`; section 12 of the checker README, the record of v0.21.1, which keeps its sentence with a dated note; section 1 of the sweep record, on the files read on 2026-11-10 (true of that day) |
+| H-59 | "did not compile or run", "3.8 by inspection" | 0 each | none |
+| H-59 | "The C code was not compiled" | 1 | section 7 of the checker README: "for that check", the emulation of 2026-11-17, followed by the later runs |
+| H-59 | "HQC-3 is not covered", "All runs so far were made on one machine" | 2 each | quotations in section 11 of the checker README and in `CORRECTIONS.md` |
+| H-59 | "HQC-3 is not decided" | 1 | the quotation in `CORRECTIONS.md` |
+| H-59 | "has run on one machine only" | 2 | the quotation in `CORRECTIONS.md`; section 3 of the checker README, said of `check_all.py`, which is true |
+| H-59 | "Python 3.8 or later" | 1 | section 12 of the checker README, which quotes the statement corrected in v0.21.1 |
+| title | "HQC v5.1 for fixed messages" | 2 | `CITATION.cff`, the title of v0.21.0 in the description of its DOI; the title of the sweep record (the subject of the search; kept, as in H-29) |
+| title | "a certified lower bound in Model 2 on the probability" | 0 | none |
+| H-62 | "brought up to date on 3 December 2026", "On 2 December 2026 the specification still stood", "[sweep:" | 0 each | none |
+
+The rows of H-64 to H-66 (H-63 records the review and replaces no phrase) count, on text whose white space is
+collapsed, the same set of files in candidate 2 after its replay: 600 files (the 581 counted above, with the 18
+logs of that replay and `hqc3_params_check.py`; compiled caches skipped). Counted again on these 600 files, the
+phrases of the rows of H-56 to H-62 give the hits of those rows, except the title row: "HQC v5.1 for fixed
+messages" now has 3 hits, since the message of `CITATION.cff` names v0.21.0 by its title (H-66, S7).
+
+| decision | superseded phrase | hits | where |
+|---|---|---|---|
+| H-64 | "RS.Decode returns m whenever at most t1 blocks are wrong [HQC", "because the Reed-Solomon decoder corrects up to t1 wrong inner blocks", "which is at most Pr[F] and is not bounded from below here" | 0 each | none |
+| H-64 | "so inside Model 2 they also bound the delta" | 1 | the abstract of the note, where the sentence now ends with the supposition on the outer decoder |
+| H-65 | "are records that the bracket programs", "They are records that the bracket programs", "checks the two lists, not the files they list", "eight steps", "ALL 8 STEPS", "all 8 steps", "import the two programs", "only the verifier transcribes", "against the verifier's transcription of Tables 6, 7 and 8 alone" | 0 each | none |
+| H-66 | "3.10 or later (they call", "it allows one failed check", "checks U3 < 2^-192 and", "No code of the team is in this", "best of a stated family", "the best found in a stated family", "found by a search of a stated family", "bit 4 also set on 10 symbols", "the two messages of section 4", "question 7.5 of the note", "agrees with the direct chain to six decimals", "the excess of the right side over 1", "reproduce findings of", "reproduces findings of", "Stehlé proves", "we did not search for where", "In each column the values are in increasing order", "the byte with low 7 bits 127 fails exactly on G", "at most 4.78 bits above the Table 8 value for HQC-1, at most 8.01 bits above it", "whether any message brings the probability above", "reviewed these results on 4 December", "19:03 UTC", "builder's tools of 2026-11-17, which stay unstaged", "The slack of the windows", "Anywhere, with Python 3.10 or later", "they share only imports of standard modules" | 0 each | none |
+| title | "HQC v5.1 for fixed messages" | 3 | `CITATION.cff`, the title of v0.21.0 in its message and in the description of its DOI; the title of the sweep record (the subject of the search; kept, as in H-29) |
+
+The rows of H-67 count, the same way, the same 600 files in candidate 3 (`tools/propagation_v0230r3.py` of the work
+folder).
+
+| decision | superseded phrase | hits | where |
+|---|---|---|---|
+| H-67 | "the Table 8 value inside Model 2 (section 4)", "from above inside Model 2 (section 5)", "Two kinds of shipped record quote it: section 11", "quoted in Part Q** (section 11 of", "the eleven programs of", "twenty-one new files", "the second also built and ran", "a defect that others reported", "has a reported defect in its", "(nine steps); the longer runs are listed", "one source read states part of them", "(`logs/step9-tamper-HQC-1.txt`)" | 0 each | none |
+| H-67 | "transcribed a third time" | 1 | the docstring of `check_all.py`, which is hashed and stays (H-67) |
+
+The rows of H-68 count, the same way, the 606 files of candidate 4: the 600 above and the six files of
+`hqc-dfr-certificates/logs/runner/` (`tools/propagation_v0230r4.py` of the work folder). Counted again on these 606
+files, the phrases of the rows of H-67 give the hits of those rows.
+
+| decision | superseded phrase | hits | where |
+|---|---|---|---|
+| H-68 | "has run on one machine (macOS", "on a second machine and on Windows", "counts the result as a conjecture", "[runner:" | 0 each | none |
+| H-68 | "has run on one machine only" | 1 | the quotation in item 3 of the entry of v0.23.0 in `CORRECTIONS.md` |
+
+The rows of H-69 count, the same way, the 606 files of candidate 5, but with the whole of the top-level README, since
+the file tree that indexes the correction rounds is not among its Part Q passages (`tools/propagation_v0230r5.py` of
+the work folder). Counted again on these 606 files as before, the phrases of the rows of H-67 and H-68 give the hits
+of those rows.
+
+| decision | superseded phrase | hits | where |
+|---|---|---|---|
+| H-69 | "`check_all.py` has been run on macOS only", "v0.18.0, v0.21.1)", "all imports of standard modules, and no other common run", "section 4 (195, 258 and 323 cases)", "On the lead's yes only", "delta for the worst message", "Both are the author's runs", "inside Model 2 (Theorem 2)", "inside Model 2, three certificates", "follows inside Model 2, under a supposition", "[review:", "[fixlog:", "[open:" | 0 each | none |
+
+The rows of H-70 count, the same way and with the whole of the top-level README, the 606 files of candidate 6
+(`tools/propagation_v0230r6.py` of the work folder). Counted again on these files as before, the phrases of the rows
+of H-67, H-68 and H-69 give the hits of those rows.
+
+| decision | superseded phrase | hits | where |
+|---|---|---|---|
+| H-70 | "the best found in the family", "the best messages found in the families", "the best message found in the family", "reviewed twice before its release", "the candidate of this revision twice", "reviewed the candidate twice", "gated the release", "H-63 to H-69", "H-55 to H-69", "Written 2026-12-05 (UTC), for the release", "The run numbers of its runner jobs", "**Delta gate** of v0.23.0, by a session" | 0 each | none |
+
+The row of H-71 counts, the same way and with the whole of the top-level README, the 606 files of candidate 7
+(`tools/propagation_v0230r7.py` of the work folder), and also the release notes, the commit message and the texts
+of notice. Counted again on these files as before, the phrases of the rows of H-67 to H-70 give the hits of those
+rows.
+
+| decision | superseded phrase | hits | where |
+|---|---|---|---|
+| H-71 | "[date of notice]", "[notice:", "H-63 to H-70", "H-55 to H-70", "with additions of 2026-12-08 on its reviews,", "of this revision on 10 December" | 0 each | none |

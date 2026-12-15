@@ -1,0 +1,36 @@
+{
+ "m=3 V (W = 64) mismatches of D_W against M": {
+  "K": 0,
+  "A1": 0,
+  "A2": 0,
+  "A3": 0,
+  "A4": 32512,
+  "T": 2015744
+ },
+ "m=3 P (W = 128) mismatches of D_W against M": {
+  "K": 0,
+  "A1": 0,
+  "A2": 0,
+  "A3": 0,
+  "A4": 0,
+  "T": 0
+ },
+ "m=5 V (W = 128) mismatches of D_W against M": {
+  "K": 0,
+  "A1": 0,
+  "A2": 0,
+  "A3": 0,
+  "A4": 32512,
+  "T": 2015744
+ },
+ "m=5 P (W = 256) mismatches of D_W against M": {
+  "K": 0,
+  "A1": 0,
+  "A2": 0,
+  "A3": 0,
+  "A4": 0,
+  "T": 0
+ },
+ "HQC-1 5.3a: e in one block, every block i = 0..n1-1, note message: blocks decoded wrongly": "46 of 46",
+ "HQC-5 5.3a: e in one block, every block i = 0..n1-1, note message: blocks decoded wrongly": "90 of 90"
+}

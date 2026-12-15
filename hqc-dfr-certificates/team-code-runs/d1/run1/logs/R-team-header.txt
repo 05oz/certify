@@ -1,0 +1,10 @@
+config R-team arch ref flags team column git-06567cc
+date 2026-12-03 09:32:46 UTC
+runner ubuntu24 20261122.23.1
+compiler gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Model name:                              AMD EPYC 9V74 80-Core Processor
+C0 avx2 yes
+C2_PASSED hqc-1
+C2_PASSED hqc-3
+C2_PASSED hqc-5
+done 2026-12-03 09:33:51 UTC

@@ -1,0 +1,5 @@
+started 2026-12-03 21:46:41 UTC, commit 40436e2
+HQC-1 start configuration: {"KS": 1257, "P_dp": 512, "P_phi": 512, "Q": 512, "QF": 512, "Q_hg": 512, "block_window": [0, 384], "c_centre": {"c0": 6071, "den": 4096, "half": 762, "num": 2291, "sigma0": 7786}, "c_shift": 1, "dp_window": {"H0": 8, "Kb": 17, "delta": 0, "sig2": 92}, "m_window": [3276, 4510], "tilt": [1413, 12], "u_window": [5192, 6994]}
+HQC-1 after 0 widenings: A lost 2^-190.08 ; B lost 2^-288.03 ; slack 2^-189.02 (target 2^-139) ; terms 138677643 ; seconds {"A": 6.8, "B": 3.3, "C": 59.9}
+HQC-1: slack 2^-189.02 <= 2^-139 as integers; written HQC-1.upper.config.json
+exit 0 at 21:47:51 UTC

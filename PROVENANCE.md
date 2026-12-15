@@ -225,6 +225,13 @@ auditing it years from now:
 - v0.21.1 corrects Part Q after a review of the released files by Claude Mythos 5.2 (Anthropic) on 2026-12-03
   (UTC): the checks of `hqc-dfr-certificates/` are hardened and six statements are corrected; the certificates
   and the numbers are unchanged. The external timestamp of the corrected text begins at the release of v0.21.1.
+- v0.23.0 revises Part Q: an upper bound for every message, three new certificates and runs on release v5.1.0
+  of the HQC team's code, all made after the release of v0.21.1; the verifier, the two certificates of v0.21.1
+  and their numbers are unchanged. The bracket and the text of the revision were drafted by Claude Mythos 5.2
+  (Anthropic) and checked by Claude; `hqc-dfr-paper/PROVENANCE.md` dates each step. The HQC team was told of the
+  results of the revision in private on 2026-12-09 (01:31 UTC), before its release; that file has the row, with
+  the SHA-256 of the text and of its two attachments. The external timestamp of the revised text begins at the
+  release of v0.23.0.
 - The specification is not stored in this repository. The part cites it by its address and its SHA-256.
 
 ---

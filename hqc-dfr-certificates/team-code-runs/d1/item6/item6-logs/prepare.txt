@@ -1,0 +1,10 @@
+prepare 2026-12-04 23:08:13 UTC, run 47444189400, runner ubuntu24 20261129.29.1
+v5.1.0 -> 06567ccbad10580d78dd7863b15d23f41076d57f
+compiler gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Model name:                              AMD EPYC 7763 64-Core Processor
+cases.json sha256 536b2e08aa411fd951f556ac5db910cd19ca302cb9c7f32cd6ae1409820e4a33
+cw_m3.bin 12288 bytes sha256 09820cf1cc61a577034bd8fbb03a2d034e2d9b67b75c8f72463d41a78689e41d
+cw_m5.bin 20480 bytes sha256 9b23e7ccb2df6a6f0f09b1c6015f38cd9189b87553fb3dfdaf5bb1c74dc2768a
+cases-hqc-1.txt 195 cases sha256 453305e31e864a1932b15bf337efdef3ad2666224b78d8be37d84da0fa70a192
+cases-hqc-3.txt 258 cases sha256 d387ee97b2c597a414c406d4600b83d97bebd231e0235d852db3e1184f539e56
+cases-hqc-5.txt 323 cases sha256 3c6802b4217cb8722003d561f95c7d310d36f25dcc75111ba5309c5e2f3acc90

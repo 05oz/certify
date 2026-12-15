@@ -1,0 +1,43 @@
+{
+ "config": {
+  "KS": 1503,
+  "P_dp": 256,
+  "P_phi": 512,
+  "Q": 256,
+  "QF": 256,
+  "Q_hg": 256,
+  "block_window": [
+   103,
+   400
+  ],
+  "c_centre": {
+   "c0": 13276,
+   "den": 1024,
+   "half": 824,
+   "num": 537,
+   "sigma0": 17062
+  },
+  "c_shift": 8,
+  "dp_window": {
+   "H0": 35840,
+   "Kb": 0,
+   "delta": 0,
+   "sig2": 0
+  },
+  "m_window": [
+   8208,
+   9660
+  ],
+  "tilt": [
+   25823,
+   16
+  ],
+  "u_window": [
+   13030,
+   15214
+  ]
+ },
+ "date": "",
+ "message_hex": "7bf7fd7878fefaf87ff27270fef0f0f86c69e360eff3ebf7",
+ "notes": "derived by hqc3_config.py, 0 widenings"
+}

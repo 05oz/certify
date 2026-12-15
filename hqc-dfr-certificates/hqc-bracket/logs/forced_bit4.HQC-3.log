@@ -1,0 +1,12 @@
+# forced_bit4.py HQC-3, 2026-12-04 23:03:05 UTC, 3.15.2, sha256 eab7fbf5992290c032a373ba82d98e83fe2d16a57ed9d443c01bcc6ca1a51944
+rank 160 bit-4 rows new: 48 skipped: [48, 49, 50, 51, 52, 53, 54, 55]
+symbol 48: row bad -> bit 4 forced to 0 on the family
+symbol 49: row bad -> bit 4 forced to 0 on the family
+symbol 50: row bad -> bit 4 forced to 0 on the family
+symbol 51: row bad -> bit 4 forced to 0 on the family
+symbol 52: row bad -> bit 4 forced to 0 on the family
+symbol 53: row dep -> bit 4 forced to 1 on the family
+symbol 54: row bad -> bit 4 forced to 0 on the family
+symbol 55: row dep -> bit 4 forced to 1 on the family
+checked on the 64 recorded top messages: bits 6 and 5 set on all 56 symbols, skipped bit-4 values as forced
+exit 0

@@ -1,0 +1,14 @@
+  src/common/code.c c207b7708c2e7b894c31b1d31166534af73bc07d855b4d99d3e956862c7626af OK
+  src/common/code.h afbd3a2e0baf952a5a0d08175deb94e6f89236c207132f3ce6ff613064cbe8d3 OK
+  src/common/crypto_memset.c 906d712f2e4b67f172c7cc5596c23d618c3004eb9173e1f4f94cc8bbf2b89c24 OK
+  src/common/crypto_memset.h 95094245695db2847fc591523467f7005c0c32f1d663d52737a48a29b39bda6d OK
+  src/common/hqc-1/hqc-kem.h 3cc0127e99dbc043bb7ca1c5ed79a17d336ac79327bf61cb87236abbf4a1fa3f OK
+  src/common/reed_muller.h 05a4f24eee801f55507f41e1f9e4550b81c35710227fa8ca8faf7918595cd18b OK
+  src/ref/data_structures.h 6e1deef25f3954ff74ffe25551fa3d353e8a5dfd707e9dc3941a520fd461360b OK
+  src/ref/gf.c 6e69e615458a2f623b020f71e8881b0eed6ed8a876bf8b604494b439e98e26b9 OK
+  src/ref/gf.h 0dbcd4bf7c47ca40f021ca0d589b80948f9e58f94d17bbdb3a7f7e135dc306e5 OK
+  src/ref/hqc-1/parameters.h 0b3f455661d4adfc165554f96c0524a6bff8a21251db91a0f0d0c7954a2e4d0e OK
+  src/ref/hqc-1/reed_solomon.h 6ffef0c7c75aae8b9aecd9a3e9712149531cc99cc074060c4af8e26078ea7da3 OK
+  src/ref/reed_muller.c 944cd1fcea047b1d0da32a02d63e15969d7546511925862ceec58c417a46bd24 OK
+  src/ref/reed_solomon.c 3f3acc8c1df4f45ed5267ebc0569ddde982a5731962590192bd6de415fe21aae OK
+C2 column git-06567cc files 13 mismatched 0

@@ -1,0 +1,15 @@
+started 2026-12-03 22:35:07 UTC
+  [PASS] code: linear, 0x80 = all-ones      
+  [PASS] code: 127 words of weight 64       
+  [PASS] code: 8001 pairs meet in 32        so each of x_k, ~x_k meets each of x_l, ~x_l (k != l) in d/2 positions
+  [PASS] decoder: Hadamard[i] = dist - d    checked on the 128 unit vectors; the transform is linear
+  [PASS] decoder: 256 noiseless words       mult 5
+  [PASS] decoder: port agrees with events   160 random blocks (mult 5): 111 wrong (7 only through a lost tie), 6 right with a tie won, 0 mismatches; at least one block is decided by a tie
+  [PASS] decoder: smallest index wins a tie constructed exact two-way ties, each sent both ways, at offsets 0x7F, 0x01 (in both halves) and 0x3F, mult 5
+      (U_ds: 17 s so far)
+      (U: 2335 s so far)
+      (three tables: 4050 s)
+HQC-5 P_G_lo: log2 = -253.848752
+HQC-5 U_ds: log2 = -253.848752
+HQC-5 U: log2 = -247.997270
+exit 0 at 23:42:37 UTC

@@ -1,0 +1,4 @@
+META mult 3 n1 46 n2 384 k 16 mode c1k
+C1 blocks_checked 276 bad 0 first_bad -1
+K cases 256 wrong_vs_x 0 eq_x_or_80 128
+END

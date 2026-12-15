@@ -1,0 +1,449 @@
+{
+ "brute_force_subfamily_log2": 10,
+ "family_log2": 26,
+ "kernel_sha256": "f7e45110f37efffc8244c22b4f58b953f3342a43d5e0f683197151ab15ddd786",
+ "rank": 230,
+ "set": "HQC-5",
+ "system": {
+  "bit_4_symbols": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49
+  ],
+  "bits_6_and_5": "all 90 symbols",
+  "unknowns": 256
+ },
+ "top": [
+  {
+   "mean_low7": 120.53333333333333,
+   "message_hex": "f16ee7f1fbfb78edf7ff78fb6bfb74776c75f4fe7fff777ffd7e6cfffdfeff7e",
+   "min_low7": 100,
+   "sum_low7": 10848
+  },
+  {
+   "mean_low7": 119.82222222222222,
+   "message_hex": "e2fd76fe7ded7d6fea7d777075ed76fcfd7af67fedfcfefcfe7e70ff767e6a70",
+   "min_low7": 98,
+   "sum_low7": 10784
+  },
+  {
+   "mean_low7": 119.81111111111112,
+   "message_hex": "607a61f370f6fcfef164e7f97a7f74687cfc7b6f7e7bf97675f4f9f676f77e7d",
+   "min_low7": 96,
+   "sum_low7": 10783
+  },
+  {
+   "mean_low7": 119.81111111111112,
+   "message_hex": "7d797ffe77e8f0effdf9fe7ce8fa77f4f7f87be9fceef97e7de17b7979f3ffee",
+   "min_low7": 97,
+   "sum_low7": 10783
+  },
+  {
+   "mean_low7": 119.8,
+   "message_hex": "797ffdf6fc7feef3fdfb667de1f06f75ed76707a76f1e9f87c797b747ef563f7",
+   "min_low7": 97,
+   "sum_low7": 10782
+  },
+  {
+   "mean_low7": 119.8,
+   "message_hex": "eb6ffdfaeef9fb7d797beefdf0e47afe7bfaf6777ffbf870fbf3f27f7efd67e5",
+   "min_low7": 96,
+   "sum_low7": 10782
+  },
+  {
+   "mean_low7": 119.78888888888889,
+   "message_hex": "fdfe7a7af7f4f877f9f369ee6963f56eff7d7e787f7aff7a7375f4f66efdfffc",
+   "min_low7": 99,
+   "sum_low7": 10781
+  },
+  {
+   "mean_low7": 119.77777777777777,
+   "message_hex": "7670ff746876f3f97afb7afefafc6ff368e2767bedfbfc637c6e60f77a7bf9fe",
+   "min_low7": 96,
+   "sum_low7": 10780
+  },
+  {
+   "mean_low7": 119.77777777777777,
+   "message_hex": "f67becfb797dfc72e5fefdf17afefef87ffbf2fd7dfbff7dfae4e86df164e37c",
+   "min_low7": 99,
+   "sum_low7": 10780
+  },
+  {
+   "mean_low7": 119.72222222222223,
+   "message_hex": "7c7cf8f37beaeeff7af1746b787df2fa76e67fe0f77cfafdf27ceffffe78e0f9",
+   "min_low7": 96,
+   "sum_low7": 10775
+  },
+  {
+   "mean_low7": 119.72222222222223,
+   "message_hex": "f97aed7dff6f74637e7e7c6476fd67f6fff9f6ffeb6478737cfb7fe97dec7d77",
+   "min_low7": 99,
+   "sum_low7": 10775
+  },
+  {
+   "mean_low7": 119.71111111111111,
+   "message_hex": "7c6069f6f67afffafbffec6f7ef678e6fe7cf3fe7ffdfbef7d62f9e67077e17c",
+   "min_low7": 96,
+   "sum_low7": 10774
+  },
+  {
+   "mean_low7": 119.67777777777778,
+   "message_hex": "7fe6fcff7b63ed76f77ffeecf4f67a7a7168767cfce27f76fe76ff7e7b7f66f6",
+   "min_low7": 98,
+   "sum_low7": 10771
+  },
+  {
+   "mean_low7": 119.67777777777778,
+   "message_hex": "fdff76e9787dfff6ef7d73e6f2f0f879756a6579f4fa6de8f4fdfe7e73e47e76",
+   "min_low7": 100,
+   "sum_low7": 10771
+  },
+  {
+   "mean_low7": 119.67777777777778,
+   "message_hex": "fff96ce6eff3f16cfffe68fbf9ef7e73fef6fcfc79f474667dfdeb7178637efd",
+   "min_low7": 99,
+   "sum_low7": 10771
+  },
+  {
+   "mean_low7": 119.66666666666667,
+   "message_hex": "6f7cf17effff70ec7e7b796d77fef7fff6f870fb7cebea7f65f17afc657eeff1",
+   "min_low7": 98,
+   "sum_low7": 10770
+  },
+  {
+   "mean_low7": 119.65555555555555,
+   "message_hex": "71e6fc68f9f37cfbfb78fe7973ecf9667fff7b7f7a64f7eb77fb6a7b7f6eedee",
+   "min_low7": 100,
+   "sum_low7": 10769
+  },
+  {
+   "mean_low7": 119.65555555555555,
+   "message_hex": "fd7fe2fefa7ff8ecfb6c677d7cfb647c67fbf9ec7e73737dfd7fff777b7676f2",
+   "min_low7": 98,
+   "sum_low7": 10769
+  },
+  {
+   "mean_low7": 119.63333333333334,
+   "message_hex": "78fefd7b7ef56df8f6e3f9ee7e627a77fefdfd6dfbf8fef8e56ffdf87ef17bf0",
+   "min_low7": 98,
+   "sum_low7": 10767
+  },
+  {
+   "mean_low7": 119.63333333333334,
+   "message_hex": "f9fc756df1fe78f8fd7af77e7bfaf4ee6b6ef874f6fc7ee779f6fa7b77f5fbef",
+   "min_low7": 101,
+   "sum_low7": 10767
+  },
+  {
+   "mean_low7": 119.63333333333334,
+   "message_hex": "fa7ff6767d6df7f9feff756f68797c72f2ff6dfce7f4efe47dfeffed7a757ef1",
+   "min_low7": 100,
+   "sum_low7": 10767
+  },
+  {
+   "mean_low7": 119.63333333333334,
+   "message_hex": "fe6afdff7b6c797ff9f2647d74f37a787de9fafefcf97ffbfbf27c6dfff7fd7b",
+   "min_low7": 98,
+   "sum_low7": 10767
+  },
+  {
+   "mean_low7": 119.6,
+   "message_hex": "7c7a6aeb7ef9f4f279fe7b777fffff7568fb657cfa7ffa77e16bfb79f9f6f3ef",
+   "min_low7": 97,
+   "sum_low7": 10764
+  },
+  {
+   "mean_low7": 119.6,
+   "message_hex": "f472faf573ef7f76796efbfffd79726276fbfdfafd7b74687c72fae76f79fee8",
+   "min_low7": 96,
+   "sum_low7": 10764
+  },
+  {
+   "mean_low7": 119.58888888888889,
+   "message_hex": "7c6c7d7e797d74ed7fe6fe7776f0fef879607f62f876ec70fffe787d6ffeee7a",
+   "min_low7": 96,
+   "sum_low7": 10763
+  },
+  {
+   "mean_low7": 119.58888888888889,
+   "message_hex": "7ff2697a7879767cf7fffd7b7c6cfbfd74747dfdf8787ee2e0fbffe675f0e472",
+   "min_low7": 96,
+   "sum_low7": 10763
+  },
+  {
+   "mean_low7": 119.58888888888889,
+   "message_hex": "7ff469fb7bff7bfefb69f271ecfe7f74ff737cf3fa6bff7f7f677271f47eec73",
+   "min_low7": 103,
+   "sum_low7": 10763
+  },
+  {
+   "mean_low7": 119.58888888888889,
+   "message_hex": "f1f0f9f5756fff6e7bfaf26decec7474fcf77ce8fe6dfff46a7f7d7d7bfd7872",
+   "min_low7": 104,
+   "sum_low7": 10763
+  },
+  {
+   "mean_low7": 119.56666666666666,
+   "message_hex": "72fe757f6b68fe74f66bebe07a78fbf97bfc7dfd74e174edfe776c737bfcfbfc",
+   "min_low7": 96,
+   "sum_low7": 10761
+  },
+  {
+   "mean_low7": 119.56666666666666,
+   "message_hex": "f27e72fcf476fefaedf87874e97778f96efce36dfc72fcffecfe60fe757f77ec",
+   "min_low7": 96,
+   "sum_low7": 10761
+  },
+  {
+   "mean_low7": 119.55555555555556,
+   "message_hex": "6f7a7a77fa757afd78ee7e7d69f77ae2fff1fb787cf7697c76ef7b78f0faef7d",
+   "min_low7": 98,
+   "sum_low7": 10760
+  },
+  {
+   "mean_low7": 119.55555555555556,
+   "message_hex": "75eff3e47e787be07dfe7f6875f977f064fc737b7c77637ffafffc7a756d7ff9",
+   "min_low7": 96,
+   "sum_low7": 10760
+  },
+  {
+   "mean_low7": 119.55555555555556,
+   "message_hex": "7c70797eff747dfcfd79f170fc74ff76fee471f0f76ff6f47f7c6ef1f9fdff77",
+   "min_low7": 100,
+   "sum_low7": 10760
+  },
+  {
+   "mean_low7": 119.55555555555556,
+   "message_hex": "ea7ceaeaf1fa7a7feefc787ff56c71f96a66fcfee97f7afe78ea797bfe7b7ffa",
+   "min_low7": 102,
+   "sum_low7": 10760
+  },
+  {
+   "mean_low7": 119.55555555555556,
+   "message_hex": "edf8f67a7dfafff872617cf970f9ff7b7e767df2f46c7bf76c6afdfd7f7df271",
+   "min_low7": 96,
+   "sum_low7": 10760
+  },
+  {
+   "mean_low7": 119.55555555555556,
+   "message_hex": "fa77fe707cf27bf5e4f27e77f5f6fc7d72787973feed76fe7f7ee06079f07bed",
+   "min_low7": 96,
+   "sum_low7": 10760
+  },
+  {
+   "mean_low7": 119.54444444444445,
+   "message_hex": "7b7d7c79fff87f7a7877706179f469796efef66e7979ee72fc747c72fff2fbfe",
+   "min_low7": 97,
+   "sum_low7": 10759
+  },
+  {
+   "mean_low7": 119.53333333333333,
+   "message_hex": "7f7075e6fef8f37efaf17aeb706a6ffbecfbf9fd767c7e7e7269746c73fef8fe",
+   "min_low7": 102,
+   "sum_low7": 10758
+  },
+  {
+   "mean_low7": 119.53333333333333,
+   "message_hex": "fb7ef77c7de5ebf8fdf3f6f3ebfdf86f717a7dfd79feeef7f6fcf976757bfdfb",
+   "min_low7": 99,
+   "sum_low7": 10758
+  },
+  {
+   "mean_low7": 119.52222222222223,
+   "message_hex": "7df3fcf47c7cef6c74fa7d6e7ff8f97ff0ec7ffd767b6f797e7574f97ef36676",
+   "min_low7": 97,
+   "sum_low7": 10757
+  },
+  {
+   "mean_low7": 119.5111111111111,
+   "message_hex": "6f746ef2fcfeeae86f7e7bfde7787efd6ff5f0fe7b69ff7477fefc7de97973f8",
+   "min_low7": 102,
+   "sum_low7": 10756
+  },
+  {
+   "mean_low7": 119.5111111111111,
+   "message_hex": "717cfd7566f7fc7e78f7797471f16bfbecffe2fefaf5fd72f1fafdfe6b7c627e",
+   "min_low7": 98,
+   "sum_low7": 10756
+  },
+  {
+   "mean_low7": 119.5111111111111,
+   "message_hex": "72f9f5feee7dfdfb7aecee7ff57f7e6365f47f666bed6dfe7b7c7e79e5ff7f79",
+   "min_low7": 98,
+   "sum_low7": 10756
+  },
+  {
+   "mean_low7": 119.5111111111111,
+   "message_hex": "7bf3fc73f0fc69f87d7e77fef36becfafe7efbfff96269736eee7b7af2fa786e",
+   "min_low7": 98,
+   "sum_low7": 10756
+  },
+  {
+   "mean_low7": 119.5111111111111,
+   "message_hex": "eff7fe7ffbe6f8f6737e7bec7d7d6e79fbf1f8fd78f7fe766c6777f47b6d7ff9",
+   "min_low7": 102,
+   "sum_low7": 10756
+  },
+  {
+   "mean_low7": 119.5,
+   "message_hex": "79f67b7d6b7673e27dfefbfbfc73fd75eefa78e8f7677d6cfef6f8fe62fd6afd",
+   "min_low7": 98,
+   "sum_low7": 10755
+  },
+  {
+   "mean_low7": 119.5,
+   "message_hex": "fee6f074f5f4ff7cee61f5e766fb7bf97ff66b717e6f6d7bfb7f6f7e7c71fe70",
+   "min_low7": 97,
+   "sum_low7": 10755
+  },
+  {
+   "mean_low7": 119.4888888888889,
+   "message_hex": "72f975707f77f9fa71fffefff86a7ff877fffbfdfafdff7f6ff3f66a7d6df07f",
+   "min_low7": 96,
+   "sum_low7": 10754
+  },
+  {
+   "mean_low7": 119.47777777777777,
+   "message_hex": "66eaf972f7657cfb77e8f97978edf8fd7b716ef1f67968ff7efd687ef8eeff6f",
+   "min_low7": 101,
+   "sum_low7": 10753
+  },
+  {
+   "mean_low7": 119.47777777777777,
+   "message_hex": "7372f9fce6f57cf8f97afd7f7c7fed73f668ed75ecfa77fe7efc7cf9e6fe77f1",
+   "min_low7": 102,
+   "sum_low7": 10753
+  },
+  {
+   "mean_low7": 119.47777777777777,
+   "message_hex": "7e796379ff7e787a70f6fe707dfded7f71f26ef9ffec74fdfdfaf6777678fee2",
+   "min_low7": 98,
+   "sum_low7": 10753
+  },
+  {
+   "mean_low7": 119.47777777777777,
+   "message_hex": "fb7a727e72fbe5fe79766f64fdf2f76c726bff6c7f7076fa75fff4e9fff4756c",
+   "min_low7": 100,
+   "sum_low7": 10753
+  },
+  {
+   "mean_low7": 119.46666666666667,
+   "message_hex": "667f7af9fd7073656e79ef7e75fc7ffef06164fbf6fc6ef96e76726e6dfdfcfb",
+   "min_low7": 97,
+   "sum_low7": 10752
+  },
+  {
+   "mean_low7": 119.46666666666667,
+   "message_hex": "79f37a7d7d76f872ff77f9eef9787afd617a787e77f6646a7779ee7af77f7cf3",
+   "min_low7": 97,
+   "sum_low7": 10752
+  },
+  {
+   "mean_low7": 119.46666666666667,
+   "message_hex": "7effeeed6e767ffe79f375f6edf7fd7afee56d7b7e7a6ffc7c746173f175f3ec",
+   "min_low7": 97,
+   "sum_low7": 10752
+  },
+  {
+   "mean_low7": 119.46666666666667,
+   "message_hex": "f079f8e96bf278f6f4f97d6f74ff7cf4f7eb75f4fc7566f979ed7ef2fd7ffdf6",
+   "min_low7": 102,
+   "sum_low7": 10752
+  },
+  {
+   "mean_low7": 119.46666666666667,
+   "message_hex": "f2e2fc727af87e78e8777ffa73e9f378ff7eea7feaf3637cf3f3f37de870fd7c",
+   "min_low7": 98,
+   "sum_low7": 10752
+  },
+  {
+   "mean_low7": 119.45555555555555,
+   "message_hex": "697f7b7fe578f778797fef7df5fffde8f5f4fcf26e7ee6f078f8e17f7bec7d77",
+   "min_low7": 97,
+   "sum_low7": 10751
+  },
+  {
+   "mean_low7": 119.45555555555555,
+   "message_hex": "79fdfdebe473e47b75fd7e7fff7a7f7cf3fa76eafe7475ecf4ecff75fcfb7a7e",
+   "min_low7": 98,
+   "sum_low7": 10751
+  },
+  {
+   "mean_low7": 119.45555555555555,
+   "message_hex": "7c67fb7b737273fe7de2776af8feeff9eaf5e973fbfbf469727df7f476f27bf9",
+   "min_low7": 98,
+   "sum_low7": 10751
+  },
+  {
+   "mean_low7": 119.44444444444444,
+   "message_hex": "79f1777976ff67f4fc71ef6e787e76f57fec7d7f7af36f7474e2e4fefe76f4ea",
+   "min_low7": 98,
+   "sum_low7": 10750
+  },
+  {
+   "mean_low7": 119.44444444444444,
+   "message_hex": "eef9fe737efbe5fef9eeedf2797e6d69fcf7f17ff8efedfe687f79fb6de8747f",
+   "min_low7": 101,
+   "sum_low7": 10750
+  },
+  {
+   "mean_low7": 119.44444444444444,
+   "message_hex": "f27a73fbfef1ef697b7c6aff7879ff7eee7bfcf7f9617cff6ff9eb7d6de1fe7d",
+   "min_low7": 97,
+   "sum_low7": 10750
+  },
+  {
+   "mean_low7": 119.43333333333334,
+   "message_hex": "65e97b7d7cfefc7a767e6bfefa7f7276fc7bfe7cfeecff76ef7865fd7d6e647c",
+   "min_low7": 99,
+   "sum_low7": 10749
+  }
+ ]
+}

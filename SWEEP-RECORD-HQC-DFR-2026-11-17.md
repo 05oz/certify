@@ -251,3 +251,85 @@ check of 2026-12-02 had looked at what was new after 2026-11-17, so issues 39, 4
   failure of an inner block or the decryption failure depends on the message, and give no failure probability
   for a fixed message; in that form the result of section 8 stands. The note now cites the audit (FIXLOG H-52 to
   H-54).
+
+## 10. 2026-12-05: recency sweep for v0.23.0 (00:09 to 00:27 UTC), and the local corpus
+
+Made for the revision v0.23.0 (bounds for every message; the runs on the HQC team's code) by a separate session,
+read-only: public pages and public APIs, no login, no file downloaded. The question was extended to bounds for
+every message (worst case, delta) on the failure probability of HQC or of its inner blocks, besides the earlier
+ones (the tie rule; the failure probability of a fixed message).
+
+- The specification: pqc-hqc.org lists Version 5.1 of 2026-11-09 only; `doc/hqc_specifications_v5.1.pdf`
+  answers a HEAD request with the length (2,027,078 bytes), entity tag and Last-Modified (Mon 09 Nov 2026 14:39:03
+  GMT) of 2026-11-10 and 2026-12-02; the addresses of a Version 5.1.1 or 5.2 return 404.
+- The repository of the HQC team (gitlab.com/pqc-hqc/hqc, public API): tags v5.1.0 and v5.0.0 only; main and
+  next-release at 06567cc. Merge request 20 is open and not merged, its head 85777a6 one commit on 06567cc, in the
+  milestone v5.1.1, last updated on 2026-11-09; it does not touch `src/ref/reed_muller.c`. A commit d426240,
+  titled as a merge of its branch into next-release (2026-11-09), is on no branch or tag. Since 2026-11-16 the only
+  activity is four new issues: 58, 59 and 60 (2026-11-27: a meta issue, decoding performance, AVX-512) and 61
+  (2026-12-04, "CT issues detected in the liboqs integration": constant-time findings of the liboqs tests in the
+  AVX2 find_peaks, in gf_carryless_mul and in the reference support sampler). None concerns ties, the failure rate
+  or the message. Comments not read (the API asks for a login).
+- pq-verify (N. C. Maino): four commits after d695f19872, to 8468684f (2026-12-04), none touching HQC;
+  `pq_verify/hqc.py` and `pq_verify/hqc_audit.py` unchanged; the latest release is 2.21.0 (2026-11-28), on Zenodo
+  too; its HQC vendor audits are still pinned at v5.0.0 (f46e542) and next-release 71090d4, with no run at v5.1.0.
+- PHOENIX-PQ (T. Ahmadieh): two commits after bef6354ee1 (2026-12-04), which add `reports/hqc-work-summary.md`
+  (dated 18 November 2026 inside) and reword a figure; `paper/` unchanged. The summary, read in full: builds of
+  v5.0.0 and v5.1.0 (36 of 40 builds per version pass the known-answer tests; the AVX2 builds with GCC at -O2 and
+  -Os fail through the strict aliasing defect, issues 39 and 46), and an estimate of the effect of the width
+  defect on the failure rate, judged negligible. Nothing on ties, on the message or on a bound for every message.
+- The literature. ePrint: the listing of the last 31 days (649 entries) scanned, and about 20 searches (HQC with
+  tie, tie-breaking, FindPeaks, inner decoder, DFR, failure rate, worst-case message, every message,
+  message-dependent, delta-correct); the HQC papers of the window (2026/3001, 2026/946 as revised, 2026/739,
+  2026/1906; 2026/2994 is on another scheme) read at the abstract, none on ties or on a bound for every message.
+  One adjacent paper, on ML-KEM: 2026/3104 (D. Stehlé, received 2026-11-28, approved 2026-12-01) proves, in the
+  (quantum) random oracle model, bounds on the failure probability of every message chosen independently of the
+  key pair and on delta, formally verified in Lean 4. Its abstract was read again from the ePrint page at about
+  00:32 UTC by the session that prepares the release, and section 7 of the note cites it as [Ste26] (FIXLOG H-62).
+  arXiv: the newest HQC entry is 2610.36808 (2026-10-27); the cs.CR and cs.IT listings of 30 November to 4 December
+  hold no HQC title. Zenodo: four HQC records in the window (24576927, 24836717, 24405914, 24405462), none on the
+  failure probability or on ties.
+- Older items met on the way and not recorded before: arXiv 2606.01968 (2026-06-01) states the decoder's tie rule
+  (largest magnitude, the smallest index on ties) and that another tie choice can change the decoded output, with
+  nothing on the failure rate or the message; arXiv 2610.11107v2 (2026-10-20) rewrites the AVX2 and AVX-512
+  find_peaks, with nothing on ties, the defects or the failure rate.
+- liboqs (met through issue 61): it updated HQC to v5.1.0 on 2026-11-24 (pull request 2692), with a patch that
+  fixes the aliasing of the AVX2 find_peaks and not the width; its main branch of 2026-12-04 still starts the
+  search at the old width. Its issue 2727 lists two constant-time advisories that are not public.
+- NIST and the pqc-forum: the 15 threads with activity since 2026-11-17 were opened and searched; none discusses
+  the failure rate of HQC, HQC-3 or its decoder. HQC is named in a thread of 2026-12-04 on a hybrid of X25519,
+  ML-KEM and HQC (combiners), in a thread on syndrome-decoding records and in a thread on an attack that compares
+  sizes with HQC. csrc.nist.gov answered HTTP 503 with a challenge page and was not read; a web search restricted
+  to nist.gov found no announcement of a draft of FIPS 207 (not checked at the source).
+- Not read: the comments on GitLab (login); csrc.nist.gov (blocked); Google Scholar (blocked); the full texts of
+  the papers named above (abstracts only, except where said); the Internet-Draft
+  draft-preussmattsson-tls-hqckem-03.
+- Local corpus (PROTOCOL 18), 2026-12-05 00:33 UTC: the files added since 2026-12-03 to the live folder and to the
+  SSD archive (mounted) are the program's own (the bracket, the runs on the team's code, reviews, drafts and
+  mirrors); no external source on HQC was added.
+- Result: nothing found states a bound for every message on the failure probability of HQC or on its delta, or
+  ties the failure of an inner block of HQC to the message through the tie rule. No claim of the note changes; it
+  cites [Ste26] as context.
+
+## 11. 2026-12-05: reads for the first review of v0.23.0
+
+Made by the session that checked the first review of the revision (FIXLOG H-63), read-only: public pages, no login.
+
+- arXiv 2606.01968 (Vu Minh Chau, Nguyen Ngoc Kiet, Pham Quang Minh, Mai Xuan Ngoc, Nguyen Duc Anh and Hoang Ta,
+  *Implementation and Optimization of HQC Decoding on NPU-Integrated Devices*, 2026-06-01), read in full (HTML of
+  version 1): it states the tie rule of the inner decoder (the transform coefficient of largest absolute value, the
+  smallest index on ties; its Sections 3.1 and 3.2.3), says that another choice among coefficients of equal absolute
+  value may change the decoded output, keeps the rule in its vectorised decoder, and tests on 256 random fixtures per
+  parameter set. It follows the specification of 2025-08-22 and says nothing on the failure rate, on the message or on
+  translation invariance. Section 7 of the note cites it as [VNP+26].
+- The sources of the two upper bounds of section 5 of the note. E. Boros, *Polynomially computable sharp probability
+  bounds*, slides, RUTCOR, Rutgers University, undated (https://rutcor.rutgers.edu/Boros.pdf), read in full through
+  a text extraction: it credits S1 - (2/n) S2 to Kwerel (1975), Sathe, Pradhan and Shah (1980) and Platz (1985), and
+  the upper bound in S1, S2 and S3 to Kwerel (1975) and Boros and Prékopa (1989), with the index printed as
+  1 + floor(3 S3 / S2). For the bound as the note writes it, the algebra gives the best index as 1 + ceil(3 S3 / S2)
+  (the two agree when 3 S3 / S2 is an integer), and every index i >= 1 gives a valid bound; the programs of the
+  bracket check their index against enumeration on small cases. Section 7 of the note cites the slides as [Bor]. The
+  original papers were not read. J. Yang, F. Alajaji and G. Takahara, *A short survey on bounding the union
+  probability using partial information*, arXiv:1710.07576v1 (2017-10-20), read in full: it derives S1 - 2 S2 / N
+  from a linear programme (its equation (40)) and gives no source for it.
+- Result: no claim of the note changes; it cites [VNP+26] and [Bor].

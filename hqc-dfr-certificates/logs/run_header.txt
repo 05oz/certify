@@ -1,22 +1,32 @@
-start 2026-12-02 23:20:27 EST
-23:20  up 20:48, 1 user, load averages: 2.19 7.47 7.82
-commit b08766a of the v0.21.1 work clone (git archive; not a public commit)
+start 2026-12-05 01:57:56 UTC
+20:57  up  9:24, 2 users, load averages: 1.54 1.69 2.28
+commit c16d345 of the v0.23.0 work clone (git archive; not a public commit)
 build/config_HQC-1.json: OK
 build/config_HQC-5.json: OK
 cert/HQC-1.cert.json: OK
 cert/HQC-5.cert.json: OK
 check_all.py: OK
 check_all.sh: OK
+hqc-bracket/HQC-1.best.cert.json: OK
+hqc-bracket/HQC-3.best.cert.json: OK
+hqc-bracket/HQC-5.best.cert.json: OK
+hqc-bracket/SHA256SUMS: OK
 tamper/run_tamper_tests.py: OK
+team-code-runs/SHA256SUMS: OK
 tie_rule_check.py: OK
 verify_hqc_lb.py: OK
-checks done 2026-12-02 23:20:27 EST
-23:20  up 20:48, 1 user, load averages: 2.19 7.47 7.82
-end 2026-12-02 23:27:43 EST
-23:27  up 20:55, 1 user, load averages: 17.28 10.88 8.96
+hqc-bracket: files OK: 76
+team-code-runs: files OK: 519
+checks done 2026-12-05 01:57:56 UTC
+20:57  up  9:24, 2 users, load averages: 1.54 1.69 2.28
+short runs done 2026-12-05 02:00:31 UTC
+end 2026-12-05 02:06:12 UTC
+21:06  up  9:33, 2 users, load averages: 1.46 2.41 2.64
 Python 3.15.2
 Python 3.14.7
 Python 3.9.6
 Apple M4
 26.2
       31
+__pycache__ folders and compiled files in the archive after all runs (none expected):
+(end of that list)

@@ -1,0 +1,6 @@
+META mult 3 n1 46 n2 384 k 16 mode a
+A A1 cases 65024 mismatch_M 0 mismatch_V 0 mismatch_P 0 out_a 32512 out_b 32512 out_c 0 out_other 0 vs_reversed 65024 vs_fullbyte 16256
+A A2 cases 65024 mismatch_M 0 mismatch_V 0 mismatch_P 0 out_a 32512 out_b 32512 out_c 0 out_other 0 vs_reversed 0 vs_fullbyte 0
+A A3 cases 65024 mismatch_M 0 mismatch_V 0 mismatch_P 0 out_a 16256 out_b 16256 out_c 16256 out_other 16256 vs_reversed 0 vs_fullbyte 0
+A A4 cases 65024 mismatch_M 0 mismatch_V 32512 mismatch_P 0 out_a 32512 out_b 32512 out_c 0 out_other 0 vs_reversed 0 vs_fullbyte 0
+END

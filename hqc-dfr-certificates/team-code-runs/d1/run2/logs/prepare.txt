@@ -1,0 +1,10 @@
+prepare 2026-12-03 09:36:30 UTC, run 47077663156, runner ubuntu24 20261129.29.1
+v5.1.0 -> 06567ccbad10580d78dd7863b15d23f41076d57f
+main -> 06567ccbad10580d78dd7863b15d23f41076d57f
+merge request 20 head -> 85777a6933af6884a89e9dae318de55997d59784
+m=3: family outputs and the D_W mismatch counts equal the hashed results: {'V': {'K': 0, 'A1': 0, 'A2': 0, 'A3': 0, 'A4': 32512, 'T': 2015744}, 'P': {'K': 0, 'A1': 0, 'A2': 0, 'A3': 0, 'A4': 0, 'T': 0}}
+m=5: family outputs and the D_W mismatch counts equal the hashed results: {'V': {'K': 0, 'A1': 0, 'A2': 0, 'A3': 0, 'A4': 32512, 'T': 2015744}, 'P': {'K': 0, 'A1': 0, 'A2': 0, 'A3': 0, 'A4': 0, 'T': 0}}
+HQC-1: part (b) data written; B = 30..45
+HQC-5: part (b) data written; B = 60..89
+files: 14
+data manifest sha256 b70164119d682d648e6960d9c02ffbb88e6c3ba9c8b536997bb8148a8d90840e

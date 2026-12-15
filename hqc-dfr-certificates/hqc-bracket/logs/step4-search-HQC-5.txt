@@ -1,0 +1,3 @@
+brute-force test on the 2^10 subfamily: PASS
+P1 HQC-5: rank 230, family 2^26 ; bit 4 on 50 symbols
+P2 HQC-5: best message f16ee7f1fbfb78edf7ff78fb6bfb74776c75f4fe7fff777ffd7e6cfffdfeff7e, mean low 7 bits 120.5333, min 100 ; written search-HQC-5.json

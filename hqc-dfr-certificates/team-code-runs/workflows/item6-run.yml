@@ -1,0 +1,55 @@
+name: item6-run
+# Item 6 (task 12 fix 6 of the HQC bracket): the HQC team's reed_solomon_encode and code_encode at v5.1.0 (06567cc),
+# src/ref, compiled with the team's flags (D1 configuration R-team), on the cases of d1/item6/cases.json. Predictions:
+# d1/item6/PREDICTIONS-item6-v1.md, hash checked first. Started by hand only. Read-only token, used only by the
+# checkout and never written to disk; no secrets, no OIDC token. Logs come back as an artifact.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Predictions hash, the team's tree at v5.1.0, the data
+        run: |
+          set -eu
+          echo "03adbf887f1387eb577fc18e0165c8eb8de27ba60a5d0ba9ec1ddfedd2aa0ba3  d1/item6/PREDICTIONS-item6-v1.md" | sha256sum -c
+          echo "536b2e08aa411fd951f556ac5db910cd19ca302cb9c7f32cd6ae1409820e4a33  d1/item6/cases.json" | sha256sum -c
+          F1=06567ccbad10580d78dd7863b15d23f41076d57f
+          W=$RUNNER_TEMP/work; G=$RUNNER_TEMP/hqc.git; L=$RUNNER_TEMP/logs
+          mkdir -p "$W/tree" "$W/data" "$L"
+          git clone --quiet --bare https://gitlab.com/pqc-hqc/hqc.git "$G"
+          {
+            echo "prepare $(date -u '+%Y-%m-%d %H:%M:%S UTC'), run $GITHUB_RUN_ID, runner ${ImageOS:-?} ${ImageVersion:-?}"
+            echo "v5.1.0 -> $(git -C "$G" rev-parse 'v5.1.0^{commit}')"
+            echo "compiler $(gcc-13 --version | head -1)"
+            lscpu | grep -E '^Model name:' || true
+          } | tee "$L/prepare.txt"
+          [ "$(git -C "$G" rev-parse 'v5.1.0^{commit}')" = "$F1" ] || { echo "STOP: v5.1.0 is not $F1"; exit 1; }
+          git -C "$G" archive "$F1" | tar -x -C "$W/tree"
+          python3 -I d1/item6/item6_data.py d1/item6/cases.json "$W/data" | tee -a "$L/prepare.txt"
+      - name: Build and run the three sets (R-team), twice each
+        run: |
+          set -u
+          W=$RUNNER_TEMP/work; L=$RUNNER_TEMP/logs
+          for SET in hqc-1 hqc-3 hqc-5; do
+            B=$W/build/$SET
+            if ! sh d1/harness/build.sh "$W/tree" ref "$SET" team "$B" "$PWD/d1/item6/item6.c" > "$L/$SET-build.txt" 2>&1; then
+              echo "BUILD_FAILED $SET" | tee -a "$L/prepare.txt"; continue
+            fi
+            python3 -I d1/harness/check_deps.py "$B" "$W/tree" d1/harness/data/SHA256-by-commit.json git-06567cc > "$L/$SET-C2.txt" 2>&1 || echo "C2_FAILED $SET" | tee -a "$L/prepare.txt"
+            for RUN in 1 2; do
+              "$B/harness" "$W/data" "$SET" > "$L/$SET-run$RUN.txt" 2>&1 || echo "EXIT $? $SET run$RUN" | tee -a "$L/prepare.txt"
+            done
+          done
+          python3 -I d1/item6/item6_eval.py "$L" d1/item6/cases.json | tee "$L/RESULT.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: item6-logs
+          path: ${{ runner.temp }}/logs

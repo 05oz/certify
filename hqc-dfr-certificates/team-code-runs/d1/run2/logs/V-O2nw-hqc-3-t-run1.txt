@@ -1,0 +1,9 @@
+META mult 5 n1 56 n2 640 k 24 mode t
+SAMPLE T id 0 out 80 M 00 V 00 P 00
+SAMPLE T id 1 out 81 M 01 V 01 P 01
+SAMPLE T id 2 out 82 M 02 V 02 P 02
+SAMPLE T id 3 out 83 M 03 V 03 P 03
+SAMPLE T id 4 out 84 M 04 V 04 P 04
+SAMPLE T id 5 out 85 M 05 V 05 P 05
+T cases 20872704 mismatch_M 11444224 mismatch_V 10436352 mismatch_P 11444224
+END
