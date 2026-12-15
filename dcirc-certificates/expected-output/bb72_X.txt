@@ -1,0 +1,19 @@
+LRAT checker <dir>/lrat_check.py sha256 66674c545f34e102e666fc536e348255edc78cad38091dfeab3003c702717220
+circuit circuits/bb72_X.stim sha256 f21c1395413338c305e8592b64c93505de8c5392f7b07edfe71107ca4d247333
+full DEM (stdlib re-derivation): detectors 432 observables 12 distinct mechanisms 16200
+witness: PASS weight 6, flips observables [6, 7, 9, 11]
+relaxed DEM: kept detectors 252 (x parity 0), columns 2232
+verified: 2 translation generators are DEM automorphisms preserving the logical predicate
+time-shift partial map defined on 1872 columns; non-shiftable set S has 360 columns in 10 orbits
+  step 0: rep column 0, 1440 columns, 15943 vars, 56761 clauses: VERIFIED: empty clause derived after 33786 checked steps
+  step 1: rep column 1, 1404 columns, 15487 vars, 55297 clauses: VERIFIED: empty clause derived after 31934 checked steps
+  step 2: rep column 5, 1368 columns, 15156 vars, 54007 clauses: VERIFIED: empty clause derived after 26931 checked steps
+  step 3: rep column 12, 1692 columns, 18685 vars, 66431 clauses: VERIFIED: empty clause derived after 32240 checked steps
+  step 4: rep column 13, 1656 columns, 18315 vars, 65527 clauses: VERIFIED: empty clause derived after 30283 checked steps
+  step 5: rep column 14, 1620 columns, 17933 vars, 64243 clauses: VERIFIED: empty clause derived after 3713 checked steps
+  step 6: rep column 15, 1584 columns, 17496 vars, 62769 clauses: VERIFIED: empty clause derived after 1781 checked steps
+  step 7: rep column 16, 1548 columns, 17113 vars, 60931 clauses: VERIFIED: empty clause derived after 8458 checked steps
+  step 8: rep column 18, 1512 columns, 16699 vars, 59451 clauses: VERIFIED: empty clause derived after 632 checked steps
+  step 9: rep column 19, 1476 columns, 16265 vars, 57881 clauses: VERIFIED: empty clause derived after 1 checked steps
+lower bound: PASS -- no set of <= 5 DEM mechanisms flips no detector and flips an observable
+PASS: d_circ = 6

@@ -1,12 +1,12 @@
 # Certify: replayable certificates for machine-checked mathematics
 
-**Archival records (Zenodo):** all versions [doi:10.5281/zenodo.21799111](https://doi.org/10.5281/zenodo.21799111) · Part A (v0.1.x) [doi:10.5281/zenodo.21799112](https://doi.org/10.5281/zenodo.21799112), erratum (v0.1.2) [doi:10.5281/zenodo.21831894](https://doi.org/10.5281/zenodo.21831894) · Part B (v0.2.0) [doi:10.5281/zenodo.21799780](https://doi.org/10.5281/zenodo.21799780), update (v0.2.1) [doi:10.5281/zenodo.21831995](https://doi.org/10.5281/zenodo.21831995) · Part C (v0.3.0) [doi:10.5281/zenodo.21816010](https://doi.org/10.5281/zenodo.21816010) · Part D (v0.4.0) [doi:10.5281/zenodo.21816018](https://doi.org/10.5281/zenodo.21816018) · Part E (v0.5.0) [doi:10.5281/zenodo.21831896](https://doi.org/10.5281/zenodo.21831896) · Part F (v0.6.0) [doi:10.5281/zenodo.21832028](https://doi.org/10.5281/zenodo.21832028) · Part G (v0.7.0) [doi:10.5281/zenodo.21890619](https://doi.org/10.5281/zenodo.21890619) · Part H (v0.8.0) [doi:10.5281/zenodo.21895825](https://doi.org/10.5281/zenodo.21895825) · Part I (v0.9.0) [doi:10.5281/zenodo.21897011](https://doi.org/10.5281/zenodo.21897011) · Part J (v0.10.0) [doi:10.5281/zenodo.21898266](https://doi.org/10.5281/zenodo.21898266) · Part K (v0.11.0) [doi:10.5281/zenodo.21898343](https://doi.org/10.5281/zenodo.21898343) · Part L (v0.12.0) [doi:10.5281/zenodo.21898722](https://doi.org/10.5281/zenodo.21898722) · [erratum v0.12.1: doi:10.5281/zenodo.21910159](https://doi.org/10.5281/zenodo.21910159) · Part M (v0.13.0) [doi:10.5281/zenodo.21898996](https://doi.org/10.5281/zenodo.21898996) · Part N (v0.16.0) [doi:10.5281/zenodo.23792064](https://doi.org/10.5281/zenodo.23792064) · Part L correction and addendum (v0.17.0) [doi:10.5281/zenodo.24123940](https://doi.org/10.5281/zenodo.24123940) · Part O (v0.19.0) [doi:10.5281/zenodo.24550669](https://doi.org/10.5281/zenodo.24550669) · Part P (v0.20.0) [doi:10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984) · Part Q (v0.21.0) [doi:10.5281/zenodo.24763552](https://doi.org/10.5281/zenodo.24763552), revision (v0.23.0) [doi:10.5281/zenodo.25228847](https://doi.org/10.5281/zenodo.25228847) · Part R (v0.22.0) [doi:10.5281/zenodo.24807564](https://doi.org/10.5281/zenodo.24807564) · correction rounds v0.14.0 [doi:10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), v0.15.0 [doi:10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031), v0.18.0 [doi:10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538) and v0.21.1 [doi:10.5281/zenodo.24770244](https://doi.org/10.5281/zenodo.24770244) (a correction of Part Q)
+**Archival records (Zenodo):** all versions [doi:10.5281/zenodo.21799111](https://doi.org/10.5281/zenodo.21799111) · Part A (v0.1.x) [doi:10.5281/zenodo.21799112](https://doi.org/10.5281/zenodo.21799112), erratum (v0.1.2) [doi:10.5281/zenodo.21831894](https://doi.org/10.5281/zenodo.21831894) · Part B (v0.2.0) [doi:10.5281/zenodo.21799780](https://doi.org/10.5281/zenodo.21799780), update (v0.2.1) [doi:10.5281/zenodo.21831995](https://doi.org/10.5281/zenodo.21831995) · Part C (v0.3.0) [doi:10.5281/zenodo.21816010](https://doi.org/10.5281/zenodo.21816010) · Part D (v0.4.0) [doi:10.5281/zenodo.21816018](https://doi.org/10.5281/zenodo.21816018) · Part E (v0.5.0) [doi:10.5281/zenodo.21831896](https://doi.org/10.5281/zenodo.21831896) · Part F (v0.6.0) [doi:10.5281/zenodo.21832028](https://doi.org/10.5281/zenodo.21832028) · Part G (v0.7.0) [doi:10.5281/zenodo.21890619](https://doi.org/10.5281/zenodo.21890619) · Part H (v0.8.0) [doi:10.5281/zenodo.21895825](https://doi.org/10.5281/zenodo.21895825) · Part I (v0.9.0) [doi:10.5281/zenodo.21897011](https://doi.org/10.5281/zenodo.21897011) · Part J (v0.10.0) [doi:10.5281/zenodo.21898266](https://doi.org/10.5281/zenodo.21898266) · Part K (v0.11.0) [doi:10.5281/zenodo.21898343](https://doi.org/10.5281/zenodo.21898343) · Part L (v0.12.0) [doi:10.5281/zenodo.21898722](https://doi.org/10.5281/zenodo.21898722) · [erratum v0.12.1: doi:10.5281/zenodo.21910159](https://doi.org/10.5281/zenodo.21910159) · Part M (v0.13.0) [doi:10.5281/zenodo.21898996](https://doi.org/10.5281/zenodo.21898996) · Part N (v0.16.0) [doi:10.5281/zenodo.23792064](https://doi.org/10.5281/zenodo.23792064) · Part L correction and addendum (v0.17.0) [doi:10.5281/zenodo.24123940](https://doi.org/10.5281/zenodo.24123940) · Part O (v0.19.0) [doi:10.5281/zenodo.24550669](https://doi.org/10.5281/zenodo.24550669) · Part P (v0.20.0) [doi:10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984) · Part Q (v0.21.0) [doi:10.5281/zenodo.24763552](https://doi.org/10.5281/zenodo.24763552), revision (v0.23.0) [doi:10.5281/zenodo.25228847](https://doi.org/10.5281/zenodo.25228847) · Part R (v0.22.0) [doi:10.5281/zenodo.24807564](https://doi.org/10.5281/zenodo.24807564) · Part S (stand-alone record of 2026-12-09) [doi:10.5281/zenodo.25005673](https://doi.org/10.5281/zenodo.25005673) · Part T (stand-alone record of 2026-12-10) [doi:10.5281/zenodo.25034804](https://doi.org/10.5281/zenodo.25034804) · Part U (stand-alone record of 2026-12-10) [doi:10.5281/zenodo.25070833](https://doi.org/10.5281/zenodo.25070833) · correction rounds v0.14.0 [doi:10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), v0.15.0 [doi:10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031), v0.18.0 [doi:10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538) and v0.21.1 [doi:10.5281/zenodo.24770244](https://doi.org/10.5281/zenodo.24770244) (a correction of Part Q)
 
 Author: Daniel Kirtchakov (Independent researcher, Half Ounce Research) — daniel@halfounce.io. Repository: https://github.com/05oz/certify. Date of this snapshot: 2026-12-15.
 
 > **Part A erratum — v0.1.2 (2026-08-06).** The Theorem D fiber count of the note over the pullback of `{Δ₂ = 0}` was wrong (stated as 2). The correct set-theoretic fiber sizes are **{3, 1, 0}**; over `{Δ₂ = 0}` the fiber has **three distinct** points (an *apparent* branch locus). No other claim depended on it. v0.1.2 supersedes v0.1.0/v0.1.1 on this point only. Details and independent re-verification: [`paper/ERRATUM-v0.1.2.md`](paper/ERRATUM-v0.1.2.md), scripts in [`scripts/erratum-check/`](scripts/erratum-check/).
 
-Eighteen parts, A to R, live here, sharing a method rather than a subject: **produce an artifact a skeptic can re-check without trusting the tool that made it, then say exactly what still has to be believed.** The two parts that came first are compared in the table below; every part is listed in the parts index further down.
+Twenty-one parts, A to U, live here, sharing a method rather than a subject: **produce an artifact a skeptic can re-check without trusting the tool that made it, then say exactly what still has to be believed.** The two parts that came first are compared in the table below; every part is listed in the parts index further down.
 
 | | Part A — Alpöge Keller map (v0.1.2) | Part B — quantum code distances (v0.2.1) |
 |---|---|---|
@@ -25,8 +25,8 @@ Every mathematical claim in either preprint maps to a script whose `assert` stat
 
 ## Parts index
 
-Dates are the Zenodo publication dates of the records. Each part's folders hold its note (PDF and Markdown, and the LaTeX source for every part but N, P and Q), its
-certificates and its checkers; the dated novelty sweep of each part is the `SWEEP-RECORD-*.md` file at the top level (for Part O, section 6 of `k36/note.md`; for Part R, section 5.4 of `ssm/note.md`).
+Dates are the Zenodo publication dates of the records. Each part's folders hold its note (PDF and Markdown, and the LaTeX source for every part but N, P, Q, S, T and U), its
+certificates and its checkers; the dated novelty sweep of each part is the `SWEEP-RECORD-*.md` file at the top level (for Part O, section 6 of `k36/note.md`; for Part R, section 5.4 of `ssm/note.md`; for Part S, `k42/SWEEP-RECORD.md` and section 5 of `k42/NOTE.md`; for Part T, `dcirc-certificates/SWEEP-RECORD.md` and section 5 of `dcirc-certificates/NOTE.md`; for Part U, `ml-d3-certificates/SWEEP-RECORD.md` and section 5 of `ml-d3-certificates/NOTE.md`).
 
 | Part | Subject | Releases: version, DOI, date | Folders |
 |---|---|---|---|
@@ -48,6 +48,9 @@ certificates and its checkers; the dated novelty sweep of each part is the `SWEE
 | P | Minimum distances of 5G NR LDPC codes of base graph 1, a check of arXiv:2607.04716 | v0.20.0, [10.5281/zenodo.24737984](https://doi.org/10.5281/zenodo.24737984), 2026-12-02 | `nr-ldpc-paper/`, `nr-ldpc-certificates/`, `nr-ldpc-scripts/` |
 | Q | HQC v5.1: certified bounds in Model 2 on the probability that more than t1 inner blocks fail, from below for fixed messages and from above for every message | v0.21.0, [10.5281/zenodo.24763552](https://doi.org/10.5281/zenodo.24763552), 2026-12-02; corrected in v0.21.1, [10.5281/zenodo.24770244](https://doi.org/10.5281/zenodo.24770244), 2026-12-03; revised in v0.23.0, [10.5281/zenodo.25228847](https://doi.org/10.5281/zenodo.25228847), 2026-12-15 | `hqc-dfr-paper/`, `hqc-dfr-certificates/` |
 | R | The dimer singlet state of the spin-1/2 Shastry–Sutherland model is a ground state for 0 ≤ J'/J ≤ 1217/2000 | v0.22.0, [10.5281/zenodo.24807564](https://doi.org/10.5281/zenodo.24807564), 2026-12-04 | `ssm/` |
+| S | A 5-colouring of K₄₂ with no monochromatic K₂,₃: R₅(K₂,₃) ≥ 43, a bound in one case of Erdős Problem #558 | first published as a stand-alone record, version 1.0, [10.5281/zenodo.25005673](https://doi.org/10.5281/zenodo.25005673), 2026-12-09; in Certify from v0.24.0 | `k42/` |
+| T | Circuit-level distances of six bivariate-bicycle memory circuits from the Tesseract test data | first published as a stand-alone record, version 1.0, [10.5281/zenodo.25034804](https://doi.org/10.5281/zenodo.25034804), 2026-12-10; in Certify from v0.24.0 | `dcirc-certificates/` |
+| U | The maximum-likelihood decoder for the distance-3 model of Part K (an addendum to Part K) | first published as a stand-alone record, version 1.0, [10.5281/zenodo.25070833](https://doi.org/10.5281/zenodo.25070833), 2026-12-10; in Certify from v0.24.0 | `ml-d3-certificates/` |
 | Corrections | Correction rounds across the parts, indexed in [CORRECTIONS.md](CORRECTIONS.md) | v0.14.0, [10.5281/zenodo.21922469](https://doi.org/10.5281/zenodo.21922469), 2026-08-13; v0.15.0, [10.5281/zenodo.21933031](https://doi.org/10.5281/zenodo.21933031), 2026-08-14; v0.18.0, [10.5281/zenodo.24547538](https://doi.org/10.5281/zenodo.24547538), 2026-11-25 | top level |
 
 Zenodo archived release v0.2.1 twice: [10.5281/zenodo.21832017](https://doi.org/10.5281/zenodo.21832017) is a
@@ -880,6 +883,152 @@ with an older estimate of 0.7 ± 0.01 (section 5.2 of the note). Paper: [`ssm/no
   independent mathematics review took place: the argument from the certificate checks to the Theorem has
   had no reader outside this project.
 
+## Part S: a 5-colouring of K₄₂ with no monochromatic K₂,₃, R₅(K₂,₃) ≥ 43, a bound in one case of Erdős Problem #558 (v0.24.0)
+
+**R₅(K₂,₃) ≥ 43.** The 42 maps x ↦ ux + a of the integers modulo 7, with u ≠ 0, form a group of order 42 that is
+not abelian. A table of five colours on its 41 elements other than the identity, which gives each map and its
+inverse the same colour, colours the edge {g, h} of K₄₂, whose vertices are these maps, by its entry at g⁻¹h. In
+no colour do two vertices have three common neighbours, so no copy of K₂,₃ has its six edges in one colour. The
+survey Small Ramsey Numbers (S. P. Radziszowski, revision 18, 24 April 2026) has no entry for K₂,₃ with five
+colours; the best lower bound the sources read give, by steps made in the note, is 34; a higher lower bound, or a
+colouring of a complete graph on 34 or more vertices with five colours and no monochromatic K₂,₃, was not found in
+the sources read, as of 2026-12-09. A repeat of the same searches on 2026-12-15 found nothing more; its log is
+not part of this release. With the upper bound 56 of Theorem 1 of a paper by Omar in the GitHub
+repository omar7550/math-open-problems (2026-12-07), 43 ≤ R₅(K₂,₃) ≤ 56. Not claimed: the value of R₅(K₂,₃), or
+anything about K₄₃. Paper: [`k42/NOTE.pdf`](k42/NOTE.pdf), with its Markdown twin [`k42/NOTE.md`](k42/NOTE.md).
+
+- **First published on 2026-12-09** as a stand-alone Zenodo record, version 1.0,
+  [doi:10.5281/zenodo.25005673](https://doi.org/10.5281/zenodo.25005673). The seven files of `k42/` are the files
+  of that record, byte for byte: the SHA-256 of `k42/SHA256SUMS` is
+  `7e7d89b2c1b706dc246e9170b57e1525079c50d2ac688eca6fe7219780a37a7e`, the value published in the record's
+  description. To cite the result, cite the stand-alone record, doi:10.5281/zenodo.25005673 (version 1.0,
+  2026-12-09). In `k42/README.md` and `k42/NOTE.md`, "the record", "this record" and "the release", where no other
+  is named, mean the stand-alone Zenodo record 25005673 and its seven files, not a version of Certify; `README.md`
+  and `SWEEP-RECORD.md` there mean the files of `k42/`.
+- **Credit.** The upper bound 56 is Theorem 1 of a paper by Omar in the GitHub repository
+  omar7550/math-open-problems (2026-12-07); section 4 of the note repeats its argument for five colours. For three
+  colours, the bracket 20 to 22, with the colouring of K₁₉ by cubic residues and the same kind of upper-bound
+  argument, is in the Erdős Problem a Day report on problem 558 (dated 2026-07-27), and the value 20 is claimed by
+  R. Kawane (Zenodo, first version 2026-12-05); R₄(K₂,₃) ≥ 33 is due to F. Lazebnik and D. Mubayi (2002).
+  Colouring the edge {x, y} of a group by a function of x + y or of x − y is classical (Chung and Graham 1975; Ling
+  2003; Dong and Li 2010). Section 5 of the note lists what was read in full, in part and not at all;
+  `k42/SWEEP-RECORD.md` gives dates, files and queries.
+- **Replay now:** from `k42/`, `python3 -I check_k42.py` (standard-library Python 3; on Windows
+  `py -I check_k42.py`); the runs on the machine of the next bullet took between 7 and 21 seconds. The program
+  requires its folder to hold exactly the files that `SHA256SUMS` lists and `SHA256SUMS` itself (names beginning
+  with a dot are ignored); they are the seven files of the record when the SHA-256 it prints for `SHA256SUMS` is
+  the value above. Its expected output is in `k42/README.md`.
+- **One machine.** The shipped program passed under Python 3.9.6, 3.12.14, 3.14.7 and 3.15.2 on one machine on
+  2026-12-09; a replay on a second machine has not been made.
+- **Review.** The colouring, the program and the note were produced with Claude (Anthropic), directed by the
+  author. Two separate checks by Claude Opus instances that built none of the files they checked, both on
+  2026-12-09 (UTC): one of the record before it was published, which asked for eight corrections of text and
+  suggested one more, and one of the patch that brought it into Certify, which asked for nine fixes; all were
+  applied after each check. On 2026-12-10 (UTC) Claude Mythos 5.2 (claude-mythos-5-2, Anthropic) reviewed this
+  integration once. It read the four text edits of the patch with their context, `k42/NOTE.md`, `k42/README.md`,
+  `k42/SHA256SUMS`, `k42/check_k42.py`, `k42/K42_5col.txt`, the release instructions, the go record, the test log
+  and the fixes of the second check, in copies with the author's name and contact replaced; it did not see
+  `k42/NOTE.pdf`, `k42/SWEEP-RECORD.md` or the program that builds the patch, opened no source and ran nothing. It
+  reported checking by hand that the table gives each map and its inverse one colour, the sizes of the five
+  classes, parts of the matrix against the table, the common neighbours of three pairs of vertices and the
+  agreement of the published counts, and it read the whole checker and found no input that it accepts wrongly.
+  Its verdict was FIX, with five points to correct, all in the Certify texts and the release instructions, none in
+  the seven files of the record. A separate check by a Claude Opus instance on 2026-12-10 (UTC) confirmed the five
+  points, by runs and at the sources, and refuted four of its doubts; the corrections that this check asked for were
+  applied on 2026-12-10 (UTC) and were not checked again by a separate party. `k42/README.md` is a file of the
+  record of 2026-12-09 and still says that no such review was made and that the first check is the only
+  examination by a model that did not build the record; both were true on that date. No human referee has read
+  the note, and there is no formal proof.
+
+## Part T: circuit-level distances of six bivariate-bicycle memory circuits from the Tesseract test data (v0.24.0)
+
+**d_circ = 6 for the [[72,12,6]] circuits and 8 for the [[90,8,10]] and [[108,8,10]] circuits, in both memory
+bases.** The six circuits ship as test data with the Tesseract decoder (quantumlib/tesseract-decoder at commit
+8ea54e29, `testdata/bivariatebicyclecodes/`, the files with p = 0.001 and SI1000 noise, with 6 and 10 rounds); each
+is pinned by its SHA-256. Every value is two-sided: a set of d_circ fault mechanisms that flips no detector and flips a
+logical observable, and LRAT proofs that no smaller set does. A standard-library checker derives the detector error
+model from the circuit text without Stim, checks the premises of six reduction lemmas, regenerates every formula and
+replays every proof. All six values were public before. For the [[90,8,10]] and [[108,8,10]] files, a complete
+public proof object tied to the files' bytes, or to a circuit for which its author states that circuit-distance
+results carry over to these files, was not found in the parts of the sources that were read, as of 2026-12-09 (UTC);
+for the [[72,12,6]] files, M. Kornstein's DRAT proofs cover IBM's depth-8 cycle, for which Kornstein states that
+circuit-distance results carry over to these files at T = d. Paper: [`dcirc-certificates/NOTE.pdf`](dcirc-certificates/NOTE.pdf), with
+its Markdown twin [`dcirc-certificates/NOTE.md`](dcirc-certificates/NOTE.md).
+
+- **First published on 2026-12-10** as a stand-alone Zenodo record, version 1.0,
+  [doi:10.5281/zenodo.25034804](https://doi.org/10.5281/zenodo.25034804). The files of `dcirc-certificates/` are the files of that record, byte
+  for byte, without 18 proofs (217 MB together), which are in the record only;
+  [`dcirc-certificates/REGENERATE.md`](dcirc-certificates/REGENERATE.md), added here, lists them with their SHA-256.
+  The SHA-256 of `dcirc-certificates/SHA256SUMS` is `4fdcf5a4b4395a4abe8ef180dfb0ade918df62d6963ec1629a942e6d646889e8`, the value published in the record's description.
+- **Credit.** The circuits are the Tesseract authors' (Apache License 2.0). The six values were stated before on the
+  same files by F. Pan's tropidist; some of them were also computed by Aghababaie Beni, Higgott and Shutty, by
+  C. Crocker and by Cheng, Guo and Pan (section 5 of the note says which); M. Kornstein's DRAT proofs cover IBM's
+  depth-8 cycle, which Kornstein relates to the [[72,12,6]] and [[108,8,10]] files. Section 5 of the note lists what was
+  read in full, in part and not at all;
+  `dcirc-certificates/SWEEP-RECORD.md` gives dates, files and queries. Part N applies the same kind of certificate to
+  a colour-code circuit.
+- **A staged version.** A staged, unreleased version of this folder was prepared in October 2026, and Kornstein's
+  paper cites it. Its README's wording on novelty is withdrawn, and its checker is replaced by one that also rejects
+  the forged manifest of `dcirc-certificates/controls/forged-bb72/`; the six manifests are unchanged (PROVENANCE.md
+  §12).
+- **Replay now:** from `dcirc-certificates/`, `python3 -I check_dcirc.py bb108_Z.manifest.json`, and the same for
+  `bb108_X`, about 10 to 50 seconds each on one core; the four other manifests need the 18 proofs of
+  `REGENERATE.md` first. `python3 -I tamper/run_tamper.py` runs the 16 tamper controls (about one to two minutes).
+  Standard-library Python 3; the checker passed on all six manifests under Python 3.9.6, 3.14.7 and 3.15.2 on one
+  machine.
+- **Review.** On 2026-10-14 a separate Claude agent that had not read the search code checked the six values by its
+  own route. On 2026-12-10 (UTC) one separate check was made by a Claude Opus instance that built none
+  of the files. On the same day Claude Mythos 5.2 reviewed the record by reading it, without running anything
+  (verdict FIX, with three must-fix points, all in the texts), and a separate Claude agent checked each of its
+  findings by runs and against the sources. The corrections were made after these checks and were not checked again
+  by a separate party. A replay on a second machine and a human review were not made, and the six lemmas are
+  pen-and-paper arguments, not formal proofs.
+
+## Part U: the maximum-likelihood decoder for the distance-3 model of Part K (v0.24.0)
+
+**P_L of the maximum-likelihood decoder = 2.862084619110e-4 at p = 1/1000 and 2.350829737225e-2 at p = 1/100, as exact
+rationals, for the two distance-3 certificates of Part K**, against 3.358965645735e-4 and 2.714610979781e-2 for Part
+K's lookup decoder (13 significant digits). The two decoders decide differently at 54 of the 256 syndromes, the same
+54 at both values of p, and no syndrome is a tie. Part K's Question 7.2 asked for this value at distance 5, where Z.
+He answered it (see Credit). A standard-library checker computes the joint law of syndrome and observable flip exactly
+from each certificate's mechanism list, rebuilds both decoders, checks the lookup decoder's value against Part K's, and compares every field of the claim files with
+the value it computes or with a fixed text. Paper: [`ml-d3-certificates/NOTE.pdf`](ml-d3-certificates/NOTE.pdf), with its
+Markdown twin [`ml-d3-certificates/NOTE.md`](ml-d3-certificates/NOTE.md).
+
+- **First published on 2026-12-10** as a stand-alone Zenodo record, version 1.0,
+  [doi:10.5281/zenodo.25070833](https://doi.org/10.5281/zenodo.25070833). The files of `ml-d3-certificates/` are the files of that record,
+  byte for byte; `partK/` in it holds copies of the two certificates of `wedge2-certificates/` that it reads. The
+  SHA-256 of `ml-d3-certificates/SHA256SUMS`, the value published in the record's description, is
+  `e4f22c73e84651703c52184126eba2769d57e64057d78a9d25f71882011c4510`.
+- **Credit.** The lookup decoder is the lookup-table decoder of Y. Tomita and K. M. Svore (Phys. Rev. A 90 (2014),
+  062320), as Part K credits it, and its values are Part K's. Choosing the likelier value of the observable at each
+  syndrome is the standard optimal rule (Bravyi, Suchara and Vargo, 2014). Z. He
+  ([doi:10.5281/zenodo.24701997](https://doi.org/10.5281/zenodo.24701997), Zenodo publication date 2026-12-01) answered Part K's Question 7.2
+  at distance 5, with the exact maximum-likelihood values of both distance-5 models of Part K from a certified sign
+  table and an integer Walsh transform, and states that these distance-3 models were run as arithmetic controls,
+  giving the full sign tables and exact scalars, without printing any distance-3 value; Part U does not claim the
+  first computation of these values. Z. He ([doi:10.5281/zenodo.24699438](https://doi.org/10.5281/zenodo.24699438))
+  shows that independent mechanisms with the ideal probabilities give the circuit's law exactly (crediting the exact
+  treatment at the ideal probabilities to the documentation of Stim's `analyze_errors` command and to Tinelli, Lázaro
+  and García Herrero, arXiv:2611.26395, neither read for Part U), and bounds the difference between the
+  circuit law and the archived independent-mechanism law for these same models. The exact maximum-likelihood values of
+  the two distance-3 models, the syndromes at which the two decoders decide differently, and a standard-library
+  checker for them were not found in the sources read, as of 2026-12-10 (UTC). Section 5 of the note lists what was read;
+  `ml-d3-certificates/SWEEP-RECORD.md` gives dates, files and queries.
+- **Not compared:** any decoder other than Part K's lookup decoder, in particular weighted matching; the values say
+  nothing about what a decoder in use would gain.
+- **Replay now:** from `ml-d3-certificates/`, `python3 -I check_ml_d3.py claims/ml_d3_p1over1000.json` and the same
+  for `claims/ml_d3_p1over100.json`, under a second each; `python3 -I tamper/run_tamper.py` runs 48 cases (2 must
+  pass, 46 must fail). The README of the folder gives the one-line comparison of the two claim files that, with the two
+  PASS runs, decides the statements that compare the two values of p. Standard-library Python 3.
+- **Review.** The second program, `second-program/ml_d3_b.py`, was written by a separate Claude agent that did not open
+  the first program or the checker; on 2026-12-10 (UTC) one separate check by a Claude Opus instance that
+  built none of the files, whose corrections were made after it and were not checked again by a separate party. Then
+  a review by Claude Mythos 5.2 (model claude-mythos-5-2, Anthropic) was made on 2026-12-10 (UTC) by
+  reading, with nothing run, verdict FIX; a separate Claude agent checked each of its findings by runs and against the
+  sources; the corrections, which include a stricter checker and 32 more tamper cases, were made after these checks and
+  were not checked again by a separate party. A replay on a second machine and a human review were not made.
+
 ## Layout
 
 ```
@@ -1047,6 +1196,24 @@ ssm/                          note (Markdown, LaTeX, PDF); certificates/ (cert_c
                               cert_b32.json, a 12-spin control, not claimed); scripts/
                               (check_ssm.py, checker2.py, tamper_test.py, tamper2.py, structure.py,
                               float_crosscheck.py)
+
+  -- Part S: a 5-colouring of K_42 with no monochromatic K_{2,3}, R_5(K_{2,3}) >= 43 (v0.24.0) --
+k42/                          the seven files of Zenodo record 25005673, byte for byte: NOTE.md, NOTE.pdf,
+                              README.md, K42_5col.txt (the colouring, a 42 x 42 matrix), check_k42.py
+                              (standard library only), SWEEP-RECORD.md, SHA256SUMS
+
+  -- Part T: circuit-level distances of six Tesseract bivariate-bicycle circuits (v0.24.0) --
+dcirc-certificates/           the files of the stand-alone record of Part T, byte for byte, without 18 proofs,
+                              and REGENERATE.md, added here, which lists them: NOTE.md, NOTE.pdf, README.md,
+                              SWEEP-RECORD.md, LICENSE, SHA256SUMS; check_dcirc.py and lrat_check.py (standard
+                              library only); six manifests; circuits/, witnesses/, certs/, proofs/ (105 of the
+                              123 LRAT proofs, gzip); expected-output/, tamper/, controls/forged-bb72/, figure/
+
+  -- Part U: the maximum-likelihood decoder for the distance-3 model of Part K (v0.24.0) --
+ml-d3-certificates/           the files of the stand-alone record of Part U, byte for byte: NOTE.md, NOTE.pdf,
+                              README.md, SWEEP-RECORD.md, LICENSE, SHA256SUMS; check_ml_d3.py (standard library
+                              only); partK/ (copies of two wedge2-certificates/ files), claims/, expected-output/,
+                              second-program/, tamper/, figure/
 ```
 
 For Part A, the reduction library and the system generators are intentionally not part of this repository; the published claims are the certificates themselves plus the verification scripts, which are self-contained. For Part B, the generating pipeline **is** included (`qec-scripts/certify.py`, `qec_lib.py`, `run_all.sh`) precisely because it is *not* trusted: it can be deleted and every certificate still verifies.
@@ -1058,6 +1225,7 @@ Dual license by content type:
 - **Code and machine-readable certificate files** — everything under `scripts/`, `certificates/`, `qec-scripts/`, `qec-certificates/`, and the corresponding `*-scripts/` and `*-certificates/` directories of the later parts (`tt3-`, `qec1435-`, `cfr-`, `mps-`, `k34-`, `wedge-`, `kelmans-`, `k34add-`, `wedge2-`, `demag-`, `zefoz-`, `colorcode-dcirc-`, `nr-ldpc-`, `hqc-dfr-`), and `k36/scripts/` and `k36/certificates/` of Part O — are licensed under the **Apache License 2.0** ([LICENSE-CODE](LICENSE-CODE)).
 - **Documentation and the paper** — `paper/`, `README.md`, `PROVENANCE.md`, and all other prose — are licensed under **CC BY 4.0** ([LICENSE-DOCS](LICENSE-DOCS)).
 - **Lines of the HQC team's code quoted in Part Q** (in `hqc-dfr-certificates/team-code-runs/d1/D1-PREDICTIONS-v1.md`: field F4, the fragments in fields F2 and F8, and section 11; and the messages of GCC in the build logs of `hqc-dfr-certificates/team-code-runs/`) are the team's code, in the public domain according to the file LICENSE of its release v5.1.0; neither license above applies to them.
+- **Parts S, T and U are also exceptions to both:** every file of `k42/`, of `dcirc-certificates/` and of `ml-d3-certificates/`, notes and READMEs included, is licensed under the **Apache License 2.0** ([LICENSE-CODE](LICENSE-CODE)), the license under which these files were first published in the stand-alone records of Parts S, T and U (`dcirc-certificates/REGENERATE.md`, added here, was in neither record). The six circuit files of `dcirc-certificates/circuits/` are unmodified copies from quantumlib/tesseract-decoder, under the same license.
 
 ## Platforms
 
@@ -1065,7 +1233,7 @@ The **trusted base is operating-system-independent**: every checker in this repo
 with no OS-specific calls on any default verification path — the one opt-in exception is noted
 below — and verification requires nothing else. **Part A** (`scripts/`) is the one part whose
 checkers need a third-party package — standard library plus SymPy. **The checkers of every other
-part, B through R, are standard library only**, with one optional engine noted below. Checked import-by-import: Part B
+part, B through U, are standard library only**, with one optional engine noted below. Checked import-by-import: Part B
 `qec-scripts/check_witness.py`, `check_lower.py`, `check_duality.py`, `check_prof.py`,
 `verify_manifest.py`; Part C `tt3-scripts/verify_minimizer.py`, `verify_sweep.py`; Part D
 `qec1435-scripts/verify_1435.py`; Part E `cfr-certificates/verify_cfr525.py`; Part F
@@ -1082,10 +1250,10 @@ Part K `wedge2-certificates/check_wedge2.py`; Part L `demag-certificates/check_d
 `hqc-dfr-certificates/verify_hqc_lb.py`, `tie_rule_check.py`, `check_all.py`, the twelve programs of
 `hqc-dfr-certificates/hqc-bracket/` (which also import one another) and the ten Python scripts of
 `hqc-dfr-certificates/team-code-runs/`; Part R
-`ssm/scripts/check_ssm.py`, `checker2.py`, `tamper_test.py`, `tamper2.py`, `structure.py`. Between
+`ssm/scripts/check_ssm.py`, `checker2.py`, `tamper_test.py`, `tamper2.py`, `structure.py`; Part S `k42/check_k42.py`; Part T `dcirc-certificates/check_dcirc.py`, `lrat_check.py`, `tamper/run_tamper.py`, `figure/make_figure_1.py`; Part U `ml-d3-certificates/check_ml_d3.py`, `second-program/ml_d3_b.py`, `tamper/run_tamper.py`, `figure/make_figure_1.py`. Between
 them they import nothing outside the Python standard library (re-confirmed by AST scan over all
 23 files, 2026-08-12; Part N's six on 2026-10-29; Part L's `check_remainder_bound.py` and
-`series_terms.py` on 2026-11-10; Part P's twelve and Part Q's three on 2026-11-17; Part R's five on 2026-12-04; Part Q's twenty-two new files on 2026-12-05), with one optional exception: Part R's `checker2.py` imports python-flint when it is installed and then uses its exact integer matrix products; without it, or with `--engine stdlib`, it computes the same products with Python integers.
+`series_terms.py` on 2026-11-10; Part P's twelve and Part Q's three on 2026-11-17; Part R's five on 2026-12-04; Part Q's twenty-two new files on 2026-12-05; Part S's one on 2026-12-09; Part T's four on 2026-12-09; Part U's four on 2026-12-10), with one optional exception: Part R's `checker2.py` imports python-flint when it is installed and then uses its exact integer matrix products; without it, or with `--engine stdlib`, it computes the same products with Python integers.
 
 Outside Part A, and apart from the optional python-flint engine of Part R's `checker2.py` described
 above, six scripts use third-party packages, and none is in any trusted base. Three are

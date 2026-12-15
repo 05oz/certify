@@ -1,0 +1,155 @@
+ml_d3_b.py: program B, exact P(s, o), lookup and maximum-likelihood P_L for the d = 3 certificates
+certificate_d3_r1_p1over1000_exact.json, 8405 bytes
+  sha256 = 5e298ab837f578c3746340f26a143bbdcbaa17f5a9f4ff69381115b48c5a1360: equal to the pinned value
+  model: 8 detectors, 1 observable, 23 mechanisms; p = 1/1000 as stated; every p_den a power of 2: yes
+  file order is the canonical order (ascending by (det, obs)): yes; (det, obs) pairs distinct: yes
+  (g) mechanism list SHA-256 by mechanism_hash_spec = 46728ec1d7b20307e7fa5783b4df67d15a20971d9f89b798d5286613c1f53c06: equal to the certificate's value
+  (a), (b) P(s, o): convolution and Walsh-Hadamard equal on 512 of 512 values; sum 1: yes; every value > 0: yes
+  (c) lookup decoder: 256 of 256 syndromes assigned by the BFS
+      syndromes by BFS depth: 0: 1, 1: 23, 2: 114, 3: 106, 4: 12
+  (1) lookup decoder's P_L = 3.358965645735e-04 (13 significant digits)
+      equal to the certificate's P_L_exact: yes; P_L_exact given in lowest terms: yes
+      control (4): P_L_exact to 13 digits = 3.358965645735e-04; certificate's decimal_shadow 3.358965645735e-04: equal
+  (2) ML decoder's P_L = 2.862084619110e-04 (13 significant digits)
+      as a reduced fraction, denominator 2^964:
+      numerator   = 44627061344676944705145759071923759204300567857375927517298205597787123246368666800546346260904001712956000605907028906779084514713927898178898104376052451058297315941652401255077087737863428887444432286674890034155209290317687220070460599724961581489698493166230545501989788836989665825
+      denominator = 155925024182399985285654118206003012974019629721520120429886503315407179052262817639449841054112164147604878659702538690935346717843249504745247796741002454712500443199303568477932634487840858373644793495667494061978969566806317999131941817847503449805243820849668440753309257439870625775616
+      lookup P_L - ML P_L = 4.968810266248e-05; ML P_L <= lookup P_L: yes
+      ML P_L / lookup P_L = 8.520732037686e-01
+  (3) syndromes decided differently (D(s) != D_ML(s), D_ML(s) = [q(s) < 0]): 54 of 256; ties (q(s) = 0): 0; syndromes where D(s) is strictly the less likely value: 54
+      s =  19 (detectors 0,1,4), BFS depth 2: D = 0, D_ML = 1; P(s,0) = 3.861699376376e-06, P(s,1) = 1.197583498230e-05
+      s =  22 (detectors 1,2,4), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 5.277028634857e-06, P(s,1) = 2.580698074026e-06
+      s =  27 (detectors 0,1,3,4), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 4.802138438799e-08, P(s,1) = 8.722078632895e-09
+      s =  28 (detectors 2,3,4), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 4.025520212610e-06, P(s,1) = 1.168261818284e-06
+      s =  31 (detectors 0,1,2,3,4), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 1.075101917036e-08, P(s,1) = 4.534683527947e-08
+      s =  33 (detectors 0,5), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 1.071301839958e-05, P(s,1) = 6.188819698640e-06
+      s =  35 (detectors 0,1,5), BFS depth 2: D = 0, D_ML = 1; P(s,0) = 5.725861981154e-06, P(s,1) = 6.205415863264e-06
+      s =  38 (detectors 1,2,5), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 1.378951644261e-05, P(s,1) = 1.125276500055e-05
+      s =  44 (detectors 2,3,5), BFS depth 2: D = 0, D_ML = 1; P(s,0) = 2.450254483221e-06, P(s,1) = 1.100678536387e-05
+      s =  49 (detectors 0,4,5), BFS depth 2: D = 0, D_ML = 1; P(s,0) = 3.854211058552e-06, P(s,1) = 8.125254762104e-06
+      s =  59 (detectors 0,1,3,4,5), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 2.339941078640e-09, P(s,1) = 3.135958555848e-08
+      s =  61 (detectors 0,2,3,4,5), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 1.722593896467e-08, P(s,1) = 2.806984858602e-08
+      s =  87 (detectors 0,1,2,4,6), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 3.245308208074e-08, P(s,1) = 3.705018116180e-08
+      s =  91 (detectors 0,1,3,4,6), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 2.281900990466e-09, P(s,1) = 6.639299121035e-09
+      s =  94 (detectors 1,2,3,4,6), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 8.108343115462e-09, P(s,1) = 5.117873641824e-09
+      s =  98 (detectors 1,5,6), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 1.065493827114e-05, P(s,1) = 6.016444232260e-06
+      s = 100 (detectors 2,5,6), BFS depth 2: D = 0, D_ML = 1; P(s,0) = 9.367843095089e-06, P(s,1) = 9.881313034950e-06
+      s = 105 (detectors 0,3,5,6), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 9.561419964388e-09, P(s,1) = 8.657916736832e-09
+      s = 107 (detectors 0,1,3,5,6), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 6.827598610138e-09, P(s,1) = 8.620532480804e-09
+      s = 118 (detectors 1,2,4,5,6), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 4.217116586580e-08, P(s,1) = 3.875787653652e-08
+      s = 121 (detectors 0,3,4,5,6), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 6.906464207352e-09, P(s,1) = 1.124637014448e-08
+      s = 132 (detectors 2,7), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 1.036120499556e-05, P(s,1) = 5.677024771806e-06
+      s = 133 (detectors 0,2,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 2.016556403108e-08, P(s,1) = 1.730432222951e-08
+      s = 135 (detectors 0,1,2,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 2.014163463631e-08, P(s,1) = 1.564858585149e-08
+      s = 147 (detectors 0,1,4,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.536269876512e-08, P(s,1) = 4.972979951149e-09
+      s = 149 (detectors 0,2,4,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 2.632476285835e-08, P(s,1) = 1.568442602893e-08
+      s = 155 (detectors 0,1,3,4,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 9.805702709829e-09, P(s,1) = 3.043531021004e-08
+      s = 158 (detectors 1,2,3,4,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.343076213580e-08, P(s,1) = 8.365181692063e-09
+      s = 161 (detectors 0,5,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 1.342070120694e-08, P(s,1) = 1.369785768187e-08
+      s = 163 (detectors 0,1,5,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.341177338416e-08, P(s,1) = 7.347258619093e-09
+      s = 169 (detectors 0,3,5,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 2.721247037185e-08, P(s,1) = 1.697826127842e-08
+      s = 171 (detectors 0,1,3,5,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 1.454957613271e-08, P(s,1) = 1.701865790290e-08
+      s = 177 (detectors 0,4,5,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.755628531850e-08, P(s,1) = 4.945625159259e-09
+      s = 180 (detectors 2,4,5,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 2.519424314490e-08, P(s,1) = 1.383174976838e-08
+      s = 183 (detectors 0,1,2,4,5,7), BFS depth 4: D = 1, D_ML = 0; P(s,0) = 1.802437493134e-10, P(s,1) = 8.650204109789e-11
+      s = 185 (detectors 0,3,4,5,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 9.792479997110e-09, P(s,1) = 2.228653200517e-08
+      s = 200 (detectors 3,6,7), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 8.760334007237e-06, P(s,1) = 3.332300501596e-06
+      s = 201 (detectors 0,3,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.711318930631e-08, P(s,1) = 6.544943965330e-09
+      s = 203 (detectors 0,1,3,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.705709629173e-08, P(s,1) = 6.536623865485e-09
+      s = 211 (detectors 0,1,4,6,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 4.956650138721e-09, P(s,1) = 1.525776972002e-08
+      s = 214 (detectors 1,2,4,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 6.750972118285e-09, P(s,1) = 5.342183822319e-09
+      s = 216 (detectors 3,4,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 2.698005281777e-08, P(s,1) = 5.233991080100e-09
+      s = 217 (detectors 0,3,4,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 2.227427240187e-08, P(s,1) = 8.463273287690e-09
+      s = 218 (detectors 1,3,4,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 4.857999671321e-09, P(s,1) = 1.952696745512e-09
+      s = 219 (detectors 0,1,3,4,6,7), BFS depth 4: D = 1, D_ML = 0; P(s,0) = 1.851582750957e-10, P(s,1) = 1.239273800405e-10
+      s = 220 (detectors 2,3,4,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 2.132069808825e-08, P(s,1) = 1.947902988101e-09
+      s = 223 (detectors 0,1,2,3,4,6,7), BFS depth 4: D = 0, D_ML = 1; P(s,0) = 9.620079321987e-11, P(s,1) = 1.555539223724e-10
+      s = 225 (detectors 0,5,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.364941421962e-08, P(s,1) = 1.089285942386e-08
+      s = 227 (detectors 0,1,5,6,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 7.319801916789e-09, P(s,1) = 1.088711183743e-08
+      s = 236 (detectors 2,3,5,6,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 2.693590794669e-08, P(s,1) = 4.591436491165e-08
+      s = 241 (detectors 0,4,5,6,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 4.941218287844e-09, P(s,1) = 1.424508901022e-08
+      s = 247 (detectors 0,1,2,4,5,6,7), BFS depth 4: D = 0, D_ML = 1; P(s,0) = 8.627545616408e-11, P(s,1) = 9.450066815818e-11
+      s = 248 (detectors 3,4,5,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 2.389373601731e-08, P(s,1) = 6.980854623262e-09
+      s = 253 (detectors 0,2,3,4,5,6,7), BFS depth 4: D = 0, D_ML = 1; P(s,0) = 1.156205036594e-10, P(s,1) = 1.170183558863e-10
+  (e) identity of Theorem 2.2 equal to the direct sum: lookup yes, ML yes
+  control (1): first 12 mechanisms, all 4096 fault sets summed: equal to (a) and (b) on 512 values: yes
+  control (3): P_L_exact numerator + 1 rejected: yes; first p_num + 1 changes the hash: yes
+  checks passed: 14 of 14
+certificate_d3_r1_p1over100_exact.json, 8308 bytes
+  sha256 = 92b01298e42e73b9183eaae5fd1a7d24bda1d09cb54cc81bc44c008e29936ff6: equal to the pinned value
+  model: 8 detectors, 1 observable, 23 mechanisms; p = 1/100 as stated; every p_den a power of 2: yes
+  file order is the canonical order (ascending by (det, obs)): yes; (det, obs) pairs distinct: yes
+  (g) mechanism list SHA-256 by mechanism_hash_spec = 7bbfeaaad60c1451c58631bb3c1da340ec80416559d777a799346cb965c5a502: equal to the certificate's value
+  (a), (b) P(s, o): convolution and Walsh-Hadamard equal on 512 of 512 values; sum 1: yes; every value > 0: yes
+  (c) lookup decoder: 256 of 256 syndromes assigned by the BFS
+      syndromes by BFS depth: 0: 1, 1: 23, 2: 114, 3: 106, 4: 12
+  (1) lookup decoder's P_L = 2.714610979781e-02 (13 significant digits)
+      equal to the certificate's P_L_exact: yes; P_L_exact given in lowest terms: yes
+      control (4): P_L_exact to 13 digits = 2.714610979781e-02; certificate's decimal_shadow 2.714610979781e-02: equal
+  (2) ML decoder's P_L = 2.350829737225e-02 (13 significant digits)
+      as a reduced fraction, denominator 2^918:
+      numerator   = 52090340378966817642428789380773274436484739030370058894366509704092213972365944586120927869309349753488355066605016151883149599540805470054138867470131960485208933238889371426394782472068630923131626880227319334535468030355541842840563758387360902108293802888426675006195717
+      denominator = 2215827865120445285436604169234485268788427414982608644747394113713414456189281304992986194038624093815384393617798347846350945898212351959632084639523021319185153902243763020549247279516306127414463752183841820368271691660401046407456843466086176161485977628013706077372678144
+      lookup P_L - ML P_L = 3.637812425561e-03; ML P_L <= lookup P_L: yes
+      ML P_L / lookup P_L = 8.659913905655e-01
+  (3) syndromes decided differently (D(s) != D_ML(s), D_ML(s) = [q(s) < 0]): 54 of 256; ties (q(s) = 0): 0; syndromes where D(s) is strictly the less likely value: 54
+      s =  19 (detectors 0,1,4), BFS depth 2: D = 0, D_ML = 1; P(s,0) = 2.851058206436e-04, P(s,1) = 8.182476517442e-04
+      s =  22 (detectors 1,2,4), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 3.935948205823e-04, P(s,1) = 2.146767230963e-04
+      s =  27 (detectors 0,1,3,4), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 3.367740766453e-05, P(s,1) = 7.910920489056e-06
+      s =  28 (detectors 2,3,4), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 2.823355616239e-04, P(s,1) = 1.082677355331e-04
+      s =  31 (detectors 0,1,2,3,4), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 9.214317004883e-06, P(s,1) = 3.173509961944e-05
+      s =  33 (detectors 0,5), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 7.414793615431e-04, P(s,1) = 4.323541010184e-04
+      s =  35 (detectors 0,1,5), BFS depth 2: D = 0, D_ML = 1; P(s,0) = 4.192302630345e-04, P(s,1) = 4.432767550498e-04
+      s =  38 (detectors 1,2,5), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 9.884142663343e-04, P(s,1) = 7.917021004566e-04
+      s =  44 (detectors 2,3,5), BFS depth 2: D = 0, D_ML = 1; P(s,0) = 2.093572832290e-04, P(s,1) = 7.696102197995e-04
+      s =  49 (detectors 0,4,5), BFS depth 2: D = 0, D_ML = 1; P(s,0) = 2.805521017121e-04, P(s,1) = 5.754926525118e-04
+      s =  59 (detectors 0,1,3,4,5), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 3.559050257886e-06, P(s,1) = 2.255693365028e-05
+      s =  61 (detectors 0,2,3,4,5), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 1.306999837302e-05, P(s,1) = 2.080358036193e-05
+      s =  87 (detectors 0,1,2,4,6), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 2.385758329411e-05, P(s,1) = 2.739151645099e-05
+      s =  91 (detectors 0,1,3,4,6), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 3.159082961816e-06, P(s,1) = 6.201859272094e-06
+      s =  94 (detectors 1,2,3,4,6), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 7.490442232468e-06, P(s,1) = 5.640369510031e-06
+      s =  98 (detectors 1,5,6), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 7.747626829584e-04, P(s,1) = 4.313978101857e-04
+      s = 100 (detectors 2,5,6), BFS depth 2: D = 0, D_ML = 1; P(s,0) = 6.566142442881e-04, P(s,1) = 7.280662553569e-04
+      s = 105 (detectors 0,3,5,6), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 8.479710361416e-06, P(s,1) = 7.291878710086e-06
+      s = 107 (detectors 0,1,3,5,6), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 6.270891405011e-06, P(s,1) = 7.051393822401e-06
+      s = 118 (detectors 1,2,4,5,6), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 3.104356066784e-05, P(s,1) = 2.890423864027e-05
+      s = 121 (detectors 0,3,4,5,6), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 6.081558381847e-06, P(s,1) = 8.820369951895e-06
+      s = 132 (detectors 2,7), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 7.106392974425e-04, P(s,1) = 3.963978682620e-04
+      s = 133 (detectors 0,2,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.471624769913e-05, P(s,1) = 1.297161391920e-05
+      s = 135 (detectors 0,1,2,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.456084440263e-05, P(s,1) = 1.174198147573e-05
+      s = 147 (detectors 0,1,4,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.172964510427e-05, P(s,1) = 4.244016923030e-06
+      s = 149 (detectors 0,2,4,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.856725342892e-05, P(s,1) = 1.128768451737e-05
+      s = 155 (detectors 0,1,3,4,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 7.425791179946e-06, P(s,1) = 2.141589714600e-05
+      s = 158 (detectors 1,2,3,4,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.044847978108e-05, P(s,1) = 7.096929170715e-06
+      s = 161 (detectors 0,5,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 1.001308574663e-05, P(s,1) = 1.033309329038e-05
+      s = 163 (detectors 0,1,5,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 9.953667874088e-06, P(s,1) = 6.032206325545e-06
+      s = 169 (detectors 0,3,5,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.932484824693e-05, P(s,1) = 1.217708869174e-05
+      s = 171 (detectors 0,1,3,5,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 1.096918038946e-05, P(s,1) = 1.244217893746e-05
+      s = 177 (detectors 0,4,5,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.286670101974e-05, P(s,1) = 4.055599188938e-06
+      s = 180 (detectors 2,4,5,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.802926359686e-05, P(s,1) = 1.039887744657e-05
+      s = 183 (detectors 0,1,2,4,5,7), BFS depth 4: D = 1, D_ML = 0; P(s,0) = 1.323589590799e-06, P(s,1) = 6.879913592283e-07
+      s = 185 (detectors 0,3,4,5,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 7.340380161087e-06, P(s,1) = 1.616244894867e-05
+      s = 200 (detectors 3,6,7), BFS depth 2: D = 1, D_ML = 0; P(s,0) = 6.112907721508e-04, P(s,1) = 2.382428242278e-04
+      s = 201 (detectors 0,3,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.307268510410e-05, P(s,1) = 5.370632696538e-06
+      s = 203 (detectors 0,1,3,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.269538039188e-05, P(s,1) = 5.318879562704e-06
+      s = 211 (detectors 0,1,4,6,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 4.122564131944e-06, P(s,1) = 1.102739423401e-05
+      s = 214 (detectors 1,2,4,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 5.527533170345e-06, P(s,1) = 4.760184173060e-06
+      s = 216 (detectors 3,4,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.939580590991e-05, P(s,1) = 4.588239306232e-06
+      s = 217 (detectors 0,3,4,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.607941440396e-05, P(s,1) = 6.223296308624e-06
+      s = 218 (detectors 1,3,4,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 4.633768127827e-06, P(s,1) = 2.563399190940e-06
+      s = 219 (detectors 0,1,3,4,6,7), BFS depth 4: D = 1, D_ML = 0; P(s,0) = 1.341142192285e-06, P(s,1) = 9.407898750281e-07
+      s = 220 (detectors 2,3,4,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.559228450535e-05, P(s,1) = 2.545544821232e-06
+      s = 223 (detectors 0,1,2,3,4,6,7), BFS depth 4: D = 0, D_ML = 1; P(s,0) = 7.480479117409e-07, P(s,1) = 1.152128850038e-06
+      s = 225 (detectors 0,5,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.000669901317e-05, P(s,1) = 8.120991664096e-06
+      s = 227 (detectors 0,1,5,6,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 5.836962909164e-06, P(s,1) = 8.077514229167e-06
+      s = 236 (detectors 2,3,5,6,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 1.999631030876e-05, P(s,1) = 3.333776052800e-05
+      s = 241 (detectors 0,4,5,6,7), BFS depth 3: D = 0, D_ML = 1; P(s,0) = 4.021771066831e-06, P(s,1) = 1.039566122140e-05
+      s = 247 (detectors 0,1,2,4,5,6,7), BFS depth 4: D = 0, D_ML = 1; P(s,0) = 6.725527489005e-07, P(s,1) = 7.387607946097e-07
+      s = 248 (detectors 3,4,5,6,7), BFS depth 3: D = 1, D_ML = 0; P(s,0) = 1.714240028789e-05, P(s,1) = 5.638808001893e-06
+      s = 253 (detectors 0,2,3,4,5,6,7), BFS depth 4: D = 0, D_ML = 1; P(s,0) = 8.666338107707e-07, P(s,1) = 8.965620757556e-07
+  (e) identity of Theorem 2.2 equal to the direct sum: lookup yes, ML yes
+  control (1): first 12 mechanisms, all 4096 fault sets summed: equal to (a) and (b) on 512 values: yes
+  control (3): P_L_exact numerator + 1 rejected: yes; first p_num + 1 changes the hash: yes
+  checks passed: 14 of 14
+control (2), models worked by hand: H1 as computed by hand, H2 as computed by hand
+PASS: every check passed for every certificate

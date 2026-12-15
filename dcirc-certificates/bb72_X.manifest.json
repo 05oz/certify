@@ -1,0 +1,33 @@
+{
+ "circuit": "circuits/bb72_X.stim",
+ "circuit_sha256": "f21c1395413338c305e8592b64c93505de8c5392f7b07edfe71107ca4d247333",
+ "witness": "witnesses/bb72_X_w6.json",
+ "lower_bound": {
+  "keep_x_parity": 0,
+  "LX": 12,
+  "LY": 12,
+  "gens": [
+   [
+    2,
+    0
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "w": 5,
+  "proofs": [
+   "proofs/bb72_X_w5_k0.lrat.gz",
+   "proofs/bb72_X_w5_k1.lrat.gz",
+   "proofs/bb72_X_w5_k2.lrat.gz",
+   "proofs/bb72_X_w5_k3.lrat.gz",
+   "proofs/bb72_X_w5_k4.lrat.gz",
+   "proofs/bb72_X_w5_k5.lrat.gz",
+   "proofs/bb72_X_w5_k6.lrat.gz",
+   "proofs/bb72_X_w5_k7.lrat.gz",
+   "proofs/bb72_X_w5_k8.lrat.gz",
+   "proofs/bb72_X_w5_k9.lrat.gz"
+  ]
+ }
+}

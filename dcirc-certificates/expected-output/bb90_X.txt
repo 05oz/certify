@@ -1,0 +1,15 @@
+LRAT checker <dir>/lrat_check.py sha256 66674c545f34e102e666fc536e348255edc78cad38091dfeab3003c702717220
+circuit circuits/bb90_X.stim sha256 f31c3a228b5d68f818100f9e73195f758983592a3bf8c44f57d9ed7af552d913
+full DEM (stdlib re-derivation): detectors 900 observables 8 distinct mechanisms 35010
+witness: PASS weight 8, flips observables [1, 2, 3, 4, 5, 7]
+projected DEM: 45 spatial detectors, 225 columns; 450 relaxed columns project to zero
+verified: translations act on relaxed and projected DEMs and commute with the projection
+  projected step 0: rep 0, 225 columns, 8 blocked, 3580 vars, 10663 clauses: VERIFIED: empty clause derived after 159254 checked steps
+  projected step 1: rep 2, 180 columns, 0 blocked, 2887 vars, 8921 clauses: VERIFIED: empty clause derived after 62100 checked steps
+  projected step 2: rep 5, 135 columns, 0 blocked, 2223 vars, 6795 clauses: VERIFIED: empty clause derived after 18195 checked steps
+  projected step 3: rep 6, 90 columns, 0 blocked, 1422 vars, 4233 clauses: VERIFIED: empty clause derived after 2790 checked steps
+  projected step 4: rep 7, 45 columns, 0 blocked, 678 vars, 1995 clauses: VERIFIED: empty clause derived after 585 checked steps
+  listed projected solutions: 8 (sizes [7]); projected minimum >= 7
+  8 listed projected solutions: every lift refuted (LRAT verified)
+lower bound (projection route): PASS -- no set of <= 7 DEM mechanisms flips no detector and flips an observable
+PASS: d_circ = 8

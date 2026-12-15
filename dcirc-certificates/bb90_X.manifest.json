@@ -1,0 +1,39 @@
+{
+ "circuit": "circuits/bb90_X.stim",
+ "circuit_sha256": "f31c3a228b5d68f818100f9e73195f758983592a3bf8c44f57d9ed7af552d913",
+ "witness": "witnesses/bb90_X_w8.json",
+ "lower_bound_proj": {
+  "keep_x_parity": 0,
+  "LX": 30,
+  "LY": 6,
+  "gens": [
+   [
+    2,
+    0
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "w": 7,
+  "solutions": "certs/bb90_X_proj_w7_solutions.json",
+  "proj_proofs": [
+   "proofs/proj_bb90_X_w7_blk_k0.lrat.gz",
+   "proofs/proj_bb90_X_w7_blk_k1.lrat.gz",
+   "proofs/proj_bb90_X_w7_blk_k2.lrat.gz",
+   "proofs/proj_bb90_X_w7_blk_k3.lrat.gz",
+   "proofs/proj_bb90_X_w7_blk_k4.lrat.gz"
+  ],
+  "preimage_proofs": [
+   "proofs/bb90_X_pre_w7_P0.lrat.gz",
+   "proofs/bb90_X_pre_w7_P1.lrat.gz",
+   "proofs/bb90_X_pre_w7_P2.lrat.gz",
+   "proofs/bb90_X_pre_w7_P3.lrat.gz",
+   "proofs/bb90_X_pre_w7_P4.lrat.gz",
+   "proofs/bb90_X_pre_w7_P5.lrat.gz",
+   "proofs/bb90_X_pre_w7_P6.lrat.gz",
+   "proofs/bb90_X_pre_w7_P7.lrat.gz"
+  ]
+ }
+}

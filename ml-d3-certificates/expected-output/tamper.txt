@@ -1,0 +1,49 @@
+ok  PASS expected, exit 0: genuine claim, p = 1/1000: PASS: every value field of ml_d3_p1over1000.json equals the value computed from the mechanism list of partK/certificate_d3_r1_p1over1000_exact.json, and every text field its fixed text.
+ok  PASS expected, exit 0: genuine claim, p = 1/100: PASS: every value field of ml_d3_p1over100.json equals the value computed from the mechanism list of partK/certificate_d3_r1_p1over100_exact.json, and every text field its fixed text.
+ok  FAIL expected, exit 1: ml_decision flipped at a syndrome decided differently: FAIL: ml_decision differs from the rebuilt maximum-likelihood decoder
+ok  FAIL expected, exit 1: ml_decision flipped at a syndrome decided alike: FAIL: ml_decision differs from the rebuilt maximum-likelihood decoder
+ok  FAIL expected, exit 1: lookup_decision flipped at one syndrome: FAIL: lookup_decision differs from the rebuilt lookup decoder
+ok  FAIL expected, exit 1: one syndrome dropped from the list: FAIL: syndromes_decided_differently differs from the computed list
+ok  FAIL expected, exit 1: one syndrome added to the list: FAIL: syndromes_decided_differently differs from the computed list
+ok  FAIL expected, exit 1: count_decided_differently changed: FAIL: count_decided_differently
+ok  FAIL expected, exit 1: ties changed: FAIL: ties
+ok  FAIL expected, exit 1: P_L_ml_exact numerator plus 2 (still in lowest terms): FAIL: P_L_ml_exact differs from the computed value
+ok  FAIL expected, exit 1: P_L_ml_exact not in lowest terms: FAIL: P_L_ml_exact is not in lowest terms
+ok  FAIL expected, exit 1: last digit of a decimal changed: FAIL: decimal_13_significant_digits differs from the computed decimals
+ok  FAIL expected, exit 1: source SHA-256 in the claim changed: FAIL: the SHA-256 written in the claim differs from that of the certificate
+ok  FAIL expected, exit 1: claim names the other certificate: FAIL: the SHA-256 written in the claim differs from that of the certificate
+ok  FAIL expected, exit 1: claim names the other certificate with its SHA-256 and mechanism hash: FAIL: title
+ok  FAIL expected, exit 1: mechanism_list_sha256 in the claim changed: FAIL: the mechanism_list_sha256 written in the claim differs from the certificate's
+ok  FAIL expected, exit 1: source_certificate given a fifth key: FAIL: source_certificate does not have exactly the fields file, sha256, origin, mechanism_list_sha256, with the fixed origin
+ok  FAIL expected, exit 1: source_certificate.origin changed: FAIL: source_certificate does not have exactly the fields file, sha256, origin, mechanism_list_sha256, with the fixed origin
+ok  FAIL expected, exit 1: source_certificate not an object: FAIL: source_certificate does not have exactly the fields file, sha256, origin, mechanism_list_sha256, with the fixed origin
+ok  FAIL expected, exit 1: title changed to that of the other value of p: FAIL: title
+ok  FAIL expected, exit 1: ml_decoder text changed: FAIL: ml_decoder
+ok  FAIL expected, exit 1: num_syndromes changed: FAIL: num_syndromes
+ok  FAIL expected, exit 1: num_syndromes written as 2.56e2: FAIL: num_syndromes
+ok  FAIL expected, exit 1: ties written as false: FAIL: ties
+ok  FAIL expected, exit 1: count_decided_differently written as a float: FAIL: count_decided_differently
+ok  FAIL expected, exit 1: a list entry written as a float: FAIL: syndromes_decided_differently differs from the computed list
+ok  FAIL expected, exit 1: P_L_lookup_exact numerator plus 2: FAIL: P_L_lookup_exact differs from the computed value
+ok  FAIL expected, exit 1: P_L_lookup_exact denominator doubled: FAIL: P_L_lookup_exact differs from the computed value
+ok  FAIL expected, exit 1: P_L_ml_exact denominator doubled: FAIL: P_L_ml_exact differs from the computed value
+ok  FAIL expected, exit 1: P_L_ml_exact numerator in Arabic-Indic digits: FAIL: P_L_ml_exact is not of the form {"num": digits, "den": digits}
+ok  FAIL expected, exit 1: last digit of the P_L_lookup decimal changed: FAIL: decimal_13_significant_digits differs from the computed decimals
+ok  FAIL expected, exit 1: last digit of the difference decimal changed: FAIL: decimal_13_significant_digits differs from the computed decimals
+ok  FAIL expected, exit 1: last digit of the ratio decimal changed: FAIL: decimal_13_significant_digits differs from the computed decimals
+ok  FAIL expected, exit 1: a field removed: FAIL: the claim file does not have exactly the expected fields in the expected order
+ok  FAIL expected, exit 1: two fields in the other order: FAIL: the claim file does not have exactly the expected fields in the expected order
+ok  FAIL expected, exit 1: a field added: FAIL: the claim file does not have exactly the expected fields in the expected order
+ok  FAIL expected, exit 1: a repeated key: ties 7, then ties 0 after the last field: FAIL: a JSON object in the claim file repeats a key
+ok  FAIL expected, exit 1: a repeated key: a false P_L_ml_exact before the true one: FAIL: a JSON object in the claim file repeats a key
+ok  FAIL expected, exit 1: a repeated key inside P_L_ml_exact: FAIL: a JSON object in the claim file repeats a key
+ok  FAIL expected, exit 1: a repeated key inside the decimals: FAIL: a JSON object in the claim file repeats a key
+ok  FAIL expected, exit 1: p = 1/100 claim: ml_decision flipped: FAIL: ml_decision differs from the rebuilt maximum-likelihood decoder
+ok  FAIL expected, exit 1: p = 1/100 claim: P_L_ml_exact numerator plus 2: FAIL: P_L_ml_exact differs from the computed value
+ok  FAIL expected, exit 1: p = 1/100 claim: decimals of p = 1/1000: FAIL: decimal_13_significant_digits differs from the computed decimals
+ok  FAIL expected, exit 1: p = 1/100 claim: P_L values of p = 1/1000: FAIL: P_L_lookup_exact differs from the computed value
+ok  FAIL expected, exit 1: behind the pin: one mechanism probability changed: FAIL: the certificate's mechanism_list_sha256 does not match its mechanism list
+ok  FAIL expected, exit 1: behind the pin: one mechanism probability changed and mechanism_list_sha256 updated: FAIL: the lookup decoder's P_L differs from the certificate's P_L_exact
+ok  FAIL expected, exit 1: one mechanism probability of the certificate changed: FAIL: partK/certificate_d3_r1_p1over1000_exact.json has SHA-256 3f1a3dfcf920c549463ba9e950d1bb05384c348d8a28c214be9ed14ea6252bf8, not the pinned value 5e298ab837f578c3746340f26a143bbdcbaa17f5a9f4ff69381115b48c5a1360
+ok  FAIL expected, exit 1: one byte appended to the certificate: FAIL: partK/certificate_d3_r1_p1over1000_exact.json has SHA-256 8bd42e7e31b0daa3433b0a385582b1f9aead554d4bab9d0ba3f621f3a70faec2, not the pinned value 5e298ab837f578c3746340f26a143bbdcbaa17f5a9f4ff69381115b48c5a1360
+48 cases, 48 as expected, 0 not

@@ -2,7 +2,7 @@
 
 This file states exactly who did what, when, what this repository claims as new, how each claim is verified, and what is not claimed. It is written to be checkable: every date below is either a public timestamp controlled by someone else, or a claim of ours whose external timestamp begins only when this repository is first pushed publicly or deposited with a DOI.
 
-The repository now carries **eighteen parts**, A through R (v0.1.0 through v0.22.0, with the correction rounds v0.14.0, v0.15.0, v0.17.0, v0.18.0 and v0.21.1; the parts index is in README.md). This file documents the provenance of the first four in detail; each later part's provenance is stated in its own paper directory's note and FIXLOG (for Parts N, P and Q also in a `PROVENANCE.md` there), and its dated novelty sweep ships as `SWEEP-RECORD-*.md`; Part O has no FIXLOG or sweep file, and its dated prior-art record is section 6 of `k36/note.md`; neither has Part R, whose dated prior-art record is section 5.4 of `ssm/note.md`. Part A (v0.1.0) is the Alpöge–Keller / Dixmier–Poisson material: §§1–4 below. Part B (v0.2.0) is the quantum error-correction certificate corpus: §5 below. Part C (v0.3.0, tournament packing numbers) and Part D (v0.4.0, the [[14,3,5]] automorphism exclusion) were added on 2026-08-05: see §6 below for their release-boundary facts. They share nothing but an author, a method, and a discipline about credit.
+The repository now carries **twenty-one parts**, A through U (v0.1.0 through v0.24.0, with the correction rounds v0.14.0, v0.15.0, v0.17.0, v0.18.0 and v0.21.1; the parts index is in README.md). This file documents the provenance of the first four in detail; each later part's provenance is stated in its own paper directory's note and FIXLOG (for Parts N, P and Q also in a `PROVENANCE.md` there), and its dated novelty sweep ships as `SWEEP-RECORD-*.md`; Part O has no FIXLOG or sweep file, and its dated prior-art record is section 6 of `k36/note.md`; neither has Part R, whose dated prior-art record is section 5.4 of `ssm/note.md`. Part S, first published as a stand-alone record (§11), has no FIXLOG; its record of runs and checks is in `k42/README.md`, and it keeps its sweep record with its files, as `k42/SWEEP-RECORD.md`. Part T, first published the same way (§12), keeps its sweep record as `dcirc-certificates/SWEEP-RECORD.md`. Part U, first published the same way (§13), keeps its sweep record as `ml-d3-certificates/SWEEP-RECORD.md`. Part A (v0.1.0) is the Alpöge–Keller / Dixmier–Poisson material: §§1–4 below. Part B (v0.2.0) is the quantum error-correction certificate corpus: §5 below. Part C (v0.3.0, tournament packing numbers) and Part D (v0.4.0, the [[14,3,5]] automorphism exclusion) were added on 2026-08-05: see §6 below for their release-boundary facts. They share nothing but an author, a method, and a discipline about credit.
 
 ## 1. Timeline
 
@@ -249,3 +249,93 @@ auditing it years from now:
   second round's findings on 2026-12-04. No independent mathematics review took place.
 - The replay on GitHub-hosted runners (2026-12-03) ran on the held build; the certificates and scripts it checked
   are the ones released here.
+
+---
+
+## 11. Part S: release-boundary facts (added 2026-12-15)
+
+- Part S was first published on 2026-12-09 at 10:00:28 UTC (the record's `created` time) as a stand-alone Zenodo
+  record of type technical note, [doi:10.5281/zenodo.25005673](https://doi.org/10.5281/zenodo.25005673), version
+  1.0, outside this repository's version line: the release of v0.23.0 was then staged against the state of this
+  repository's main branch, and any other release before it would have broken that staging. The seven files of
+  `k42/` are that record's files, byte for byte; the SHA-256 of `k42/SHA256SUMS` is
+  7e7d89b2c1b706dc246e9170b57e1525079c50d2ac688eca6fe7219780a37a7e, as published in the record's description.
+- The external timestamp of every statement in the seven files of `k42/` begins at that publication, not at the
+  internal dates in the note or its README.
+- The colouring was found in October 2026 by a SAT solver searching the colourings invariant under a group of order
+  42 that acts regularly on the vertices; the search program is not part of the record. The colouring, the program
+  and the note were produced with Claude (Anthropic), directed by the author.
+- The checks after the build were made by Claude models (Anthropic) in separate sessions: two separate checks by
+  Claude Opus instances that built none of the files they checked, both on 2026-12-09 (UTC), one of the record
+  before it was published, which asked for eight corrections of text and suggested one more, and one of the patch
+  that brought it into Certify, which asked for nine fixes; all were applied after each check. On 2026-12-10 (UTC)
+  Claude Mythos 5.2 (claude-mythos-5-2, Anthropic) reviewed this integration once: it read the four text edits of
+  the patch with their context, `k42/NOTE.md`, `k42/README.md`, `k42/SHA256SUMS`, `k42/check_k42.py`,
+  `k42/K42_5col.txt`, the release instructions, the go record, the test log and the fixes of the second check, in
+  copies with the author's name and contact replaced; it did not see `k42/NOTE.pdf`, `k42/SWEEP-RECORD.md` or the
+  program that builds the patch, opened no source and ran nothing. Its verdict was FIX, with five points to
+  correct, all in the Certify texts and the release instructions, none in the seven files of the record. A separate
+  check by a Claude Opus instance on 2026-12-10 (UTC) confirmed the five points, by runs and at the sources, and
+  refuted four of its doubts; the corrections that this check asked for were applied on 2026-12-10 (UTC) and were not
+  checked again by a separate party. `k42/README.md` is a file of the record of 2026-12-09 and still says that no
+  such review was made; that was true on that date. No human
+  referee has read the note, and there is no formal proof.
+
+---
+
+## 12. Part T: release-boundary facts (added 2026-12-15)
+
+- Part T was first published on 2026-12-10 as a stand-alone Zenodo record of type technical note,
+  [doi:10.5281/zenodo.25034804](https://doi.org/10.5281/zenodo.25034804), version 1.0, outside this repository's version line. The files of
+  `dcirc-certificates/` are that record's files, byte for byte, without 18 proofs, which stay in the record
+  (217,465,357 bytes together), and with `dcirc-certificates/REGENERATE.md`, added here, which lists them; the SHA-256
+  of `dcirc-certificates/SHA256SUMS` is 4fdcf5a4b4395a4abe8ef180dfb0ade918df62d6963ec1629a942e6d646889e8, as published in the record's description.
+- The external timestamp of every statement in Part T begins at that publication, not at the internal dates of the
+  note, its README or the staged version below.
+- A staged version of this folder, never released, was prepared in October 2026; M. Kornstein's paper
+  (doi:10.5281/zenodo.23762167) cites it. Its README said that a novelty audit had judged the [[108,8,10]] result new,
+  that only upper bounds had been published for that code and that the X-basis file had no published distance
+  computation. That wording is withdrawn: as of 2026-12-09 (UTC) F. Pan's tropidist states the values of all six
+  files on the same bytes, and C. Crocker and M. Kornstein give 8 for [[108,8,10]]. Its checker (SHA-256
+  986f700c255beea37593fd1c39c12327aabed1148953cb88331ca52ed1b16e15) accepted a forged manifest whose listed projected
+  sets are not all projected logical sets; the released checker
+  (8cef810318e06759deabd70023eaaf2df57d53a2c1fd63332e2c2e4fbab5f8e8) rejects it. The six manifests are unchanged.
+- The witnesses were found by SAT searches over the detector error model, the listed projected sets by enumerating
+  every model of each projected ladder step with pysat, and the proofs by CaDiCaL with LRAT output, trimmed and
+  compressed; none of these programs is part of the record. 18 proofs were regenerated in November 2026 from the same
+  formulas; 17 of them are byte-identical, as uncompressed LRAT, to the proofs first produced, and the checker replays
+  every shipped proof.
+- The checks after the build were made by Claude models (Anthropic) in separate sessions: on 2026-10-14, an
+  independent check by a separate agent that had not read the search code, with its own detector error model,
+  enumeration and proofs; the reviews of the staged checker that `dcirc-certificates/README.md` lists; on 2026-12-09,
+  a re-run of every program in a fresh folder; on 2026-12-10 (UTC), one separate check by a Claude Opus
+  instance that built none of the files, and, on the same day, a review by Claude Mythos 5.2 that read the record and
+  ran nothing (verdict FIX, with three must-fix points, all in the texts), each of whose findings a separate Claude
+  agent checked by runs and against the sources. The corrections were made after these checks and were not checked
+  again by a separate party. Part T has no FIXLOG; its record of runs and checks is in `dcirc-certificates/README.md`.
+  A replay on a second machine and a human review were not made: no human
+  referee has read the note, and the reduction lemmas are pen-and-paper arguments, not formal proofs.
+
+---
+
+## 13. Part U: release-boundary facts (added 2026-12-15)
+
+- Part U was first published on 2026-12-10 as a stand-alone Zenodo record of type technical note,
+  [doi:10.5281/zenodo.25070833](https://doi.org/10.5281/zenodo.25070833), version 1.0, outside this repository's version line. The files of
+  `ml-d3-certificates/` are that record's files, byte for byte; the SHA-256 of `ml-d3-certificates/SHA256SUMS`, as
+  published in the record's description, is
+  e4f22c73e84651703c52184126eba2769d57e64057d78a9d25f71882011c4510. The two files of `ml-d3-certificates/partK/` are byte-for-byte copies of the files of the same names in
+  `wedge2-certificates/` (Part K, unchanged since v0.11.0).
+- The external timestamp of every statement in Part U begins at that publication, not at the internal dates of the
+  note or its README.
+- The claim files were written by a program that is not part of the record; the checker recomputes every value field of
+  them from the mechanism lists and compares every text field with a fixed text. Part U has no FIXLOG; its record of runs and checks is in
+  `ml-d3-certificates/README.md`.
+- The checks were made by Claude models (Anthropic) in separate sessions: a second program written apart, by an agent
+  that did not open the first, with the same values under four Python versions; on 2026-12-10 (UTC), one
+  separate check by a Claude Opus instance that built none of the files. The corrections that check asked for were made
+  after it and were not checked again by a separate party. A review by Claude Mythos 5.2 (model claude-mythos-5-2,
+  Anthropic) was made on 2026-12-10 (UTC) by reading, with nothing run, verdict FIX; a separate Claude agent
+  checked each of its findings by runs and against the sources; the corrections, which include a stricter checker and
+  32 more tamper cases, were made after these checks and were not checked again by a separate party. A replay on a
+  second machine and a human review were not made.

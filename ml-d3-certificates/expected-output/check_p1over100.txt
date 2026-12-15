@@ -1,0 +1,10 @@
+claim ml_d3_p1over100.json: SHA-256 b5cf07e6e17268d38ba33b4f16a9ee8b7e411ffd3a23481bad77e79a75ae8ff3
+source partK/certificate_d3_r1_p1over100_exact.json: SHA-256 pinned; 23 mechanisms; mechanism_list_sha256 7bbfeaaad60c1451... matches
+joint law over 512 states (s, o): computed exactly, total 1
+lookup decoder: all 256 syndromes assigned; P_L equals the certificate's P_L_exact
+maximum-likelihood decoder: ties 0; decided differently from the lookup decoder at 54 of 256 syndromes
+P_L of the lookup decoder         = 2.714610979781e-2
+P_L of the maximum-likelihood one = 2.350829737225e-2 (exact, in lowest terms; denominator 2^918)
+difference                        = 3.637812425561e-3
+ratio maximum-likelihood / lookup = 8.659913905655e-1
+PASS: every value field of ml_d3_p1over100.json equals the value computed from the mechanism list of partK/certificate_d3_r1_p1over100_exact.json, and every text field its fixed text.

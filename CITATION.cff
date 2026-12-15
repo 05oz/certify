@@ -32,7 +32,15 @@ message: >-
   more than t1 inner blocks fail, from below for fixed messages and from
   above for every message;
   Part R (Shastry-Sutherland dimer ground state for 0 <= J'/J <= 1217/2000)
-  v0.22.0 doi:10.5281/zenodo.24807564.
+  v0.22.0 doi:10.5281/zenodo.24807564; Part S (R_5(K_{2,3}) >= 43, a bound in one
+  case of Erdős Problem #558) v0.24.0 (this release), first published on
+  2026-12-09 as the stand-alone record doi:10.5281/zenodo.25005673; Part T
+  (circuit-level distances of six bivariate-bicycle memory circuits from
+  the Tesseract test data) v0.24.0 (this release), first published
+  on 2026-12-10 as the stand-alone record doi:10.5281/zenodo.25034804; Part U (the exact
+  maximum-likelihood logical error probability of the distance-3
+  surface-code model of Part K) v0.24.0 (this release), first published
+  on 2026-12-10 as the stand-alone record doi:10.5281/zenodo.25070833.
   Correction rounds: v0.14.0
   doi:10.5281/zenodo.21922469; v0.15.0 doi:10.5281/zenodo.21933031;
   v0.18.0 doi:10.5281/zenodo.24547538.
@@ -53,11 +61,11 @@ message: >-
   {Delta_2 = 0} is an apparent branch locus. No other claim depended on
   it. v0.1.2 supersedes v0.1.0 and v0.1.1 on this point only; see
   paper/ERRATUM-v0.1.2.md and the scripts in scripts/erratum-check/.
-  For Parts B–R, credit statements are in the README and in each note.
+  For Parts B–U, credit statements are in the README and in each note.
 type: software
 title: >-
   Certify: replayable certificates for machine-checked mathematics,
-  Parts A through R (algebraic geometry, quantum code distances and
+  Parts A through U (algebraic geometry, quantum code distances and
   logical error rates, tournament and oriented-graph Ramsey results,
   combinatorial designs, an exact MPS eigenstate, Kelmans path packings,
   certified demagnetization tensors and a bound on their asymptotic
@@ -65,7 +73,10 @@ title: >-
   of a colour-code syndrome-extraction circuit, minimum distances of
   5G NR LDPC codes, for HQC v5.1 certified bounds in Model 2 on the
   probability that more than t1 inner blocks fail, and the dimer
-  ground state of the Shastry-Sutherland model)
+  ground state of the Shastry-Sutherland model, and a five-colour
+  Ramsey lower bound for K_{2,3}, and circuit-level distances of six
+  bivariate-bicycle memory circuits, and the exact maximum-likelihood
+  logical error probability of a distance-3 surface-code model)
 authors:
   - family-names: Kirtchakov
     given-names: Daniel
@@ -158,9 +169,18 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25228847"
     description: "Part Q, v0.23.0: revision, HQC v5.1, certified bounds in Model 2 on the probability that more than t1 inner blocks fail, from below for fixed messages and from above for every message"
+  - type: doi
+    value: "10.5281/zenodo.25005673"
+    description: "Part S, the stand-alone record of 2026-12-09 (version 1.0): a 5-colouring of K_42 with no monochromatic K_{2,3}, R_5(K_{2,3}) >= 43"
+  - type: doi
+    value: "10.5281/zenodo.25034804"
+    description: "Part T, the stand-alone record of 2026-12-10 (version 1.0): circuit-level distances of six bivariate-bicycle memory circuits from the Tesseract test data"
+  - type: doi
+    value: "10.5281/zenodo.25070833"
+    description: "Part U, the stand-alone record of 2026-12-10 (version 1.0): the exact logical error probability of the maximum-likelihood decoder for the distance-3 surface-code model of Part K"
 repository-code: "https://github.com/05oz/certify"
 date-released: "2026-12-15"
-version: "0.23.0"  # Part Q revised: certified bounds from both sides in Model 2; runs on the HQC team's code
+version: "0.24.0"  # Parts S, T and U
 license: Apache-2.0
 keywords:
   - Jacobian conjecture
@@ -194,6 +214,12 @@ keywords:
   - post-quantum cryptography
   - decryption failure rate
   - Reed-Muller code
+  - Ramsey number
+  - complete bipartite graph
+  - bivariate bicycle code
+  - detector error model
+  - maximum-likelihood decoding
+  - logical error rate
 references:
   - type: generic
     title: A counterexample to the Jacobian conjecture in dimension three

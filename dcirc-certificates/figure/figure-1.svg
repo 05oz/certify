@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="7in" height="3.639in" viewBox="0 0 504 262">
+<rect x="0" y="0" width="504" height="262" fill="#ffffff"/>
+<text x="4.00" y="11.00" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="9" text-anchor="start" fill="#000000" font-style="normal" font-weight="bold">(a)</text>
+<rect x="6.00" y="20.00" width="226.00" height="25.00" fill="none" stroke="#000000" stroke-width="0.6"/>
+<text x="11.00" y="30.20" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.6" text-anchor="start" fill="#000000" font-style="normal" font-weight="normal">Circuit file bb108_Z.stim (Tesseract test data)</text>
+<text x="11.00" y="40.20" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.1" text-anchor="start" fill="#333333" font-style="normal" font-weight="normal">SHA-256 55da155c…04d0b3</text>
+<line x1="119.00" y1="45.50" x2="119.00" y2="50.20" stroke="#000000" stroke-width="0.6"/>
+<path d="M 117.00 49.40 L 121.00 49.40 L 119.00 52.20 Z" fill="#000000"/>
+<rect x="6.00" y="52.60" width="226.00" height="25.00" fill="none" stroke="#000000" stroke-width="0.6"/>
+<text x="11.00" y="62.80" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.6" text-anchor="start" fill="#000000" font-style="normal" font-weight="normal">Detector error model, derived without Stim</text>
+<text x="11.00" y="72.80" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.1" text-anchor="start" fill="#333333" font-style="normal" font-weight="normal">1,080 detectors, 8 observables, 41,958 mechanisms</text>
+<line x1="119.00" y1="78.10" x2="119.00" y2="82.80" stroke="#000000" stroke-width="0.6"/>
+<path d="M 117.00 82.00 L 121.00 82.00 L 119.00 84.80 Z" fill="#000000"/>
+<rect x="6.00" y="85.20" width="226.00" height="25.00" fill="none" stroke="#000000" stroke-width="0.6"/>
+<text x="11.00" y="95.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.6" text-anchor="start" fill="#000000" font-style="normal" font-weight="normal">L1: keep the 594 Z-type detectors</text>
+<text x="11.00" y="105.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.1" text-anchor="start" fill="#333333" font-style="normal" font-weight="normal">5,508 distinct relaxed columns</text>
+<line x1="119.00" y1="110.70" x2="119.00" y2="115.40" stroke="#000000" stroke-width="0.6"/>
+<path d="M 117.00 114.60 L 121.00 114.60 L 119.00 117.40 Z" fill="#000000"/>
+<rect x="6.00" y="117.80" width="226.00" height="25.00" fill="none" stroke="#000000" stroke-width="0.6"/>
+<text x="11.00" y="128.00" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.6" text-anchor="start" fill="#000000" font-style="normal" font-weight="normal">L2: sum over time</text>
+<text x="11.00" y="138.00" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.1" text-anchor="start" fill="#333333" font-style="normal" font-weight="normal">270 columns on 54 spatial checks; 540 map to zero</text>
+<line x1="119.00" y1="143.30" x2="119.00" y2="148.00" stroke="#000000" stroke-width="0.6"/>
+<path d="M 117.00 147.20 L 121.00 147.20 L 119.00 150.00 Z" fill="#000000"/>
+<rect x="6.00" y="150.40" width="226.00" height="25.00" fill="none" stroke="#000000" stroke-width="0.6"/>
+<text x="11.00" y="160.60" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.6" text-anchor="start" fill="#000000" font-style="normal" font-weight="normal">L3 to L5: translation ladder, 5 steps, each LRAT-refuted</text>
+<text x="11.00" y="170.60" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.1" text-anchor="start" fill="#333333" font-style="normal" font-weight="normal">after blocking 4 listed projected sets of weight 7</text>
+<line x1="119.00" y1="175.90" x2="119.00" y2="180.60" stroke="#000000" stroke-width="0.6"/>
+<path d="M 117.00 179.80 L 121.00 179.80 L 119.00 182.60 Z" fill="#000000"/>
+<rect x="6.00" y="183.00" width="226.00" height="25.00" fill="none" stroke="#000000" stroke-width="0.6"/>
+<text x="11.00" y="193.20" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.6" text-anchor="start" fill="#000000" font-style="normal" font-weight="normal">Lifts of the 4 listed sets: 4 LRAT refutations</text>
+<text x="11.00" y="203.20" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.1" text-anchor="start" fill="#333333" font-style="normal" font-weight="normal">no set of at most 7 mechanisms is logical: <tspan font-style="italic">d</tspan><tspan baseline-shift="sub" font-size="5.112">circ</tspan> ≥ 8</text>
+<rect x="6.00" y="215.60" width="226.00" height="25.00" fill="none" stroke="#a8322a" stroke-width="0.9"/>
+<text x="11.00" y="225.80" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.6" text-anchor="start" fill="#000000" font-style="normal" font-weight="normal">Witness: 8 mechanisms, no detector flipped</text>
+<text x="11.00" y="235.80" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7.1" text-anchor="start" fill="#333333" font-style="normal" font-weight="normal">observables 3, 4, 5 flipped: <tspan font-style="italic">d</tspan><tspan baseline-shift="sub" font-size="5.112">circ</tspan> ≤ 8</text>
+<text x="119.00" y="251.20" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="8.2" text-anchor="middle" fill="#000000" font-style="normal" font-weight="bold">Together: <tspan font-style="italic">d</tspan><tspan baseline-shift="sub" font-size="5.904">circ</tspan> = 8</text>
+<text x="250.00" y="11.00" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="9" text-anchor="start" fill="#000000" font-style="normal" font-weight="bold">(b)</text>
+<defs><clipPath id="torus"><rect x="255.50" y="23.50" width="234.00" height="156.00"/></clipPath></defs>
+<rect x="255.50" y="23.50" width="234.00" height="156.00" fill="none" stroke="#808080" stroke-width="0.5" stroke-dasharray="2,2"/>
+<text x="262.00" y="188.50" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="middle" fill="#808080" font-style="normal" font-weight="normal">0</text>
+<text x="288.00" y="188.50" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="middle" fill="#808080" font-style="normal" font-weight="normal">2</text>
+<text x="314.00" y="188.50" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="middle" fill="#808080" font-style="normal" font-weight="normal">4</text>
+<text x="340.00" y="188.50" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="middle" fill="#808080" font-style="normal" font-weight="normal">6</text>
+<text x="366.00" y="188.50" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="middle" fill="#808080" font-style="normal" font-weight="normal">8</text>
+<text x="392.00" y="188.50" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="middle" fill="#808080" font-style="normal" font-weight="normal">10</text>
+<text x="418.00" y="188.50" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="middle" fill="#808080" font-style="normal" font-weight="normal">12</text>
+<text x="444.00" y="188.50" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="middle" fill="#808080" font-style="normal" font-weight="normal">14</text>
+<text x="470.00" y="188.50" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="middle" fill="#808080" font-style="normal" font-weight="normal">16</text>
+<text x="252.50" y="175.20" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="end" fill="#808080" font-style="normal" font-weight="normal">0</text>
+<text x="252.50" y="149.20" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="end" fill="#808080" font-style="normal" font-weight="normal">2</text>
+<text x="252.50" y="123.20" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="end" fill="#808080" font-style="normal" font-weight="normal">4</text>
+<text x="252.50" y="97.20" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="end" fill="#808080" font-style="normal" font-weight="normal">6</text>
+<text x="252.50" y="71.20" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="end" fill="#808080" font-style="normal" font-weight="normal">8</text>
+<text x="252.50" y="45.20" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.2" text-anchor="end" fill="#808080" font-style="normal" font-weight="normal">10</text>
+<text x="372.50" y="197.00" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7" text-anchor="middle" fill="#808080" font-style="italic" font-weight="normal">x</text>
+<text x="243.50" y="103.50" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7" text-anchor="middle" fill="#808080" font-style="italic" font-weight="normal">y</text>
+<circle cx="262.00" cy="173.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="262.00" cy="147.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="262.00" cy="121.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="262.00" cy="95.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="262.00" cy="69.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="262.00" cy="43.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="470.00" cy="173.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="470.00" cy="147.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="470.00" cy="121.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="470.00" cy="95.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="470.00" cy="69.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="470.00" cy="43.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="444.00" cy="173.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="444.00" cy="147.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="444.00" cy="121.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="444.00" cy="95.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="444.00" cy="69.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="444.00" cy="43.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="418.00" cy="173.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="418.00" cy="147.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="418.00" cy="121.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="418.00" cy="95.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="418.00" cy="69.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="418.00" cy="43.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="392.00" cy="173.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="392.00" cy="147.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="392.00" cy="121.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="392.00" cy="95.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="392.00" cy="69.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="392.00" cy="43.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="366.00" cy="173.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="366.00" cy="147.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="366.00" cy="121.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="366.00" cy="95.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="366.00" cy="69.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="366.00" cy="43.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="340.00" cy="173.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="340.00" cy="147.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="340.00" cy="121.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="340.00" cy="95.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="340.00" cy="69.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="340.00" cy="43.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="314.00" cy="173.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="314.00" cy="147.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="314.00" cy="121.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="314.00" cy="95.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="314.00" cy="69.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="314.00" cy="43.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="288.00" cy="173.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="288.00" cy="147.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="288.00" cy="121.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="288.00" cy="95.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="288.00" cy="69.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="288.00" cy="43.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="301.00" cy="134.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="301.00" cy="108.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="301.00" cy="82.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="301.00" cy="56.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="301.00" cy="30.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="301.00" cy="160.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="275.00" cy="134.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="275.00" cy="108.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="275.00" cy="82.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="275.00" cy="56.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="275.00" cy="30.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="275.00" cy="160.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="483.00" cy="134.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="483.00" cy="108.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="483.00" cy="82.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="483.00" cy="56.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="483.00" cy="30.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="483.00" cy="160.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="457.00" cy="134.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="457.00" cy="108.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="457.00" cy="82.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="457.00" cy="56.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="457.00" cy="30.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="457.00" cy="160.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="431.00" cy="134.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="431.00" cy="108.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="431.00" cy="82.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="431.00" cy="56.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="431.00" cy="30.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="431.00" cy="160.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="405.00" cy="134.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="405.00" cy="108.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="405.00" cy="82.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="405.00" cy="56.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="405.00" cy="30.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="405.00" cy="160.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="379.00" cy="134.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="379.00" cy="108.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="379.00" cy="82.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="379.00" cy="56.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="379.00" cy="30.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="379.00" cy="160.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="353.00" cy="134.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="353.00" cy="108.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="353.00" cy="82.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="353.00" cy="56.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="353.00" cy="30.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="353.00" cy="160.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="327.00" cy="134.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="327.00" cy="108.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="327.00" cy="82.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="327.00" cy="56.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="327.00" cy="30.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<circle cx="327.00" cy="160.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="260.20" y="132.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="260.20" y="106.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="260.20" y="80.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="260.20" y="54.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="260.20" y="28.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="260.20" y="158.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="468.20" y="132.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="468.20" y="106.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="468.20" y="80.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="468.20" y="54.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="468.20" y="28.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="468.20" y="158.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="442.20" y="132.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="442.20" y="106.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="442.20" y="80.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="442.20" y="54.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="442.20" y="28.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="442.20" y="158.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="416.20" y="132.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="416.20" y="106.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="416.20" y="80.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="416.20" y="54.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="416.20" y="28.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="416.20" y="158.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="390.20" y="132.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="390.20" y="106.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="390.20" y="80.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="390.20" y="54.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="390.20" y="28.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="390.20" y="158.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="364.20" y="132.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="364.20" y="106.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="364.20" y="80.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="364.20" y="54.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="364.20" y="28.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="364.20" y="158.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="338.20" y="132.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="338.20" y="106.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="338.20" y="80.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="338.20" y="54.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="338.20" y="28.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="338.20" y="158.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="312.20" y="132.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="312.20" y="106.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="312.20" y="80.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="312.20" y="54.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="312.20" y="28.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="312.20" y="158.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="286.20" y="132.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="286.20" y="106.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="286.20" y="80.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="286.20" y="54.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="286.20" y="28.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="286.20" y="158.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<rect x="299.20" y="171.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="299.20" y="145.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="299.20" y="119.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="299.20" y="93.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="299.20" y="67.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="299.20" y="41.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="273.20" y="171.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="273.20" y="145.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="273.20" y="119.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="273.20" y="93.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="273.20" y="67.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="273.20" y="41.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="481.20" y="171.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="481.20" y="145.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="481.20" y="119.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="481.20" y="93.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="481.20" y="67.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="481.20" y="41.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="455.20" y="171.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="455.20" y="145.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="455.20" y="119.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="455.20" y="93.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="455.20" y="67.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="455.20" y="41.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="429.20" y="171.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="429.20" y="145.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="429.20" y="119.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="429.20" y="93.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="429.20" y="67.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="429.20" y="41.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="403.20" y="171.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="403.20" y="145.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="403.20" y="119.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="403.20" y="93.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="403.20" y="67.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="403.20" y="41.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="377.20" y="171.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="377.20" y="145.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="377.20" y="119.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="377.20" y="93.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="377.20" y="67.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="377.20" y="41.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="351.20" y="171.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="351.20" y="145.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="351.20" y="119.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="351.20" y="93.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="351.20" y="67.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="351.20" y="41.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="325.20" y="171.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="325.20" y="145.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="325.20" y="119.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="325.20" y="93.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="325.20" y="67.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<rect x="325.20" y="41.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<g clip-path="url(#torus)">
+<line x1="392.00" y1="134.00" x2="314.00" y2="173.00" stroke="#a8322a" stroke-width="1.1"/>
+<line x1="392.00" y1="134.00" x2="314.00" y2="173.00" stroke="#a8322a" stroke-width="1.1"/>
+<line x1="262.00" y1="134.00" x2="184.00" y2="173.00" stroke="#a8322a" stroke-width="1.1"/>
+<line x1="496.00" y1="134.00" x2="418.00" y2="173.00" stroke="#a8322a" stroke-width="1.1"/>
+<line x1="470.00" y1="56.00" x2="392.00" y2="95.00" stroke="#a8322a" stroke-width="1.1"/>
+<line x1="470.00" y1="56.00" x2="392.00" y2="95.00" stroke="#a8322a" stroke-width="1.1"/>
+<line x1="444.00" y1="56.00" x2="366.00" y2="95.00" stroke="#a8322a" stroke-width="1.1"/>
+<line x1="444.00" y1="56.00" x2="366.00" y2="95.00" stroke="#a8322a" stroke-width="1.1"/>
+</g>
+<circle cx="392.00" cy="134.00" r="2.6" fill="#a8322a"/>
+<text x="395.40" y="131.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.6" text-anchor="start" fill="#a8322a" font-style="italic" font-weight="normal">X</text>
+<circle cx="314.00" cy="173.00" r="2.6" fill="#a8322a"/>
+<text x="317.40" y="170.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.6" text-anchor="start" fill="#a8322a" font-style="italic" font-weight="normal">Z</text>
+<circle cx="262.00" cy="134.00" r="2.6" fill="#a8322a"/>
+<text x="265.40" y="131.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.6" text-anchor="start" fill="#a8322a" font-style="italic" font-weight="normal">X</text>
+<circle cx="418.00" cy="173.00" r="2.6" fill="#a8322a"/>
+<text x="421.40" y="170.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.6" text-anchor="start" fill="#a8322a" font-style="italic" font-weight="normal">Z</text>
+<circle cx="470.00" cy="56.00" r="2.6" fill="#a8322a"/>
+<text x="473.40" y="53.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.6" text-anchor="start" fill="#a8322a" font-style="italic" font-weight="normal">X</text>
+<circle cx="392.00" cy="95.00" r="2.6" fill="#a8322a"/>
+<text x="395.40" y="92.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.6" text-anchor="start" fill="#a8322a" font-style="italic" font-weight="normal">Z</text>
+<circle cx="444.00" cy="56.00" r="2.6" fill="#a8322a"/>
+<text x="447.40" y="53.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.6" text-anchor="start" fill="#a8322a" font-style="italic" font-weight="normal">X</text>
+<circle cx="366.00" cy="95.00" r="2.6" fill="#a8322a"/>
+<text x="369.40" y="92.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.6" text-anchor="start" fill="#a8322a" font-style="italic" font-weight="normal">Z</text>
+<circle cx="301.00" cy="30.00" r="4.4" fill="none" stroke="#a8322a" stroke-width="1.1"/>
+<circle cx="327.00" cy="160.00" r="4.4" fill="none" stroke="#a8322a" stroke-width="1.1"/>
+<circle cx="457.00" cy="82.00" r="4.4" fill="none" stroke="#a8322a" stroke-width="1.1"/>
+<circle cx="405.00" cy="108.00" r="4.4" fill="none" stroke="#a8322a" stroke-width="1.1"/>
+<circle cx="262.00" cy="208.00" r="2.1" fill="none" stroke="#808080" stroke-width="0.6"/>
+<text x="268.00" y="210.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7" text-anchor="start" fill="#000000" font-style="normal" font-weight="normal">data qubit</text>
+<rect x="322.20" y="206.20" width="3.6" height="3.6" fill="#b8b8b8"/>
+<text x="330.00" y="210.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7" text-anchor="start" fill="#000000" font-style="normal" font-weight="normal">Z-check qubit</text>
+<rect x="398.20" y="206.20" width="3.6" height="3.6" fill="none" stroke="#808080" stroke-width="0.6"/>
+<text x="406.00" y="210.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="7" text-anchor="start" fill="#000000" font-style="normal" font-weight="normal">X-check qubit</text>
+<line x1="258.00" y1="219.00" x2="266.00" y2="219.00" stroke="#a8322a" stroke-width="1.1"/>
+<text x="270.00" y="221.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.8" text-anchor="start" fill="#a8322a" font-style="normal" font-weight="normal">two-qubit fault after CZ layer 6 of 7 in cycle 10 of 10</text>
+<circle cx="262.00" cy="230.00" r="4.0" fill="none" stroke="#a8322a" stroke-width="1.1"/>
+<text x="270.00" y="232.40" font-family="Charter, 'Bitstream Charter', 'XCharter', serif" font-size="6.8" text-anchor="start" fill="#a8322a" font-style="normal" font-weight="normal">flip of the final measurement of a data qubit</text>
+</svg>

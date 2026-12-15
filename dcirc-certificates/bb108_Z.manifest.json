@@ -1,0 +1,35 @@
+{
+ "circuit": "circuits/bb108_Z.stim",
+ "circuit_sha256": "55da155c20afaff05f53f4c62558a167a2ff170c4df1fdfabc0d51347104d0b3",
+ "witness": "witnesses/bb108_Z_w8.json",
+ "lower_bound_proj": {
+  "keep_x_parity": 1,
+  "LX": 18,
+  "LY": 12,
+  "gens": [
+   [
+    2,
+    0
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "w": 7,
+  "solutions": "certs/bb108_Z_proj_w7_solutions.json",
+  "proj_proofs": [
+   "proofs/proj_bb108_Z_w7_blk_k0.lrat.gz",
+   "proofs/proj_bb108_Z_w7_blk_k1.lrat.gz",
+   "proofs/proj_bb108_Z_w7_blk_k2.lrat.gz",
+   "proofs/proj_bb108_Z_w7_blk_k3.lrat.gz",
+   "proofs/proj_bb108_Z_w7_blk_k4.lrat.gz"
+  ],
+  "preimage_proofs": [
+   "proofs/bb108_Z_pre_w7_P0.lrat.gz",
+   "proofs/bb108_Z_pre_w7_P1.lrat.gz",
+   "proofs/bb108_Z_pre_w7_P2.lrat.gz",
+   "proofs/bb108_Z_pre_w7_P3.lrat.gz"
+  ]
+ }
+}
